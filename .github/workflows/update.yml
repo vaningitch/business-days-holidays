@@ -1,0 +1,41 @@
+name: Update holidays
+
+on:
+  schedule:
+    - cron: "0 1 30 11 *"   # 30 November, 09:00 Hong Kong time
+    - cron: "0 1 1 * *"     # 1st of every month, 09:00 Hong Kong time
+  workflow_dispatch:         # "Run workflow" button for a manual refresh
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install newest holiday library
+        run: pip install --upgrade holidays
+      - name: Build and check holidays.json
+        run: python make_data.py
+      - name: Publish if changed
+        run: |
+          python - <<'PY'
+          import json, subprocess
+          new = json.load(open('holidays.json'))
+          old = json.loads(subprocess.run(['git', 'show', 'HEAD:holidays.json'], capture_output=True, text=True).stdout or '{}')
+          strip = lambda d: {k: v for k, v in d.items() if k not in ('generated', 'source')}
+          if old and strip(old) == strip(new):
+              subprocess.run(['git', 'checkout', 'holidays.json'])
+              print('No holiday changes.')
+          PY
+          if ! git diff --quiet holidays.json; then
+            git config user.name "holiday-bot"
+            git config user.email "holiday-bot@users.noreply.github.com"
+            git add holidays.json
+            git commit -m "Update holidays $(date -u +%Y-%m-%d)"
+            git push
+          fi

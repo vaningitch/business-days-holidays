@@ -1,0 +1,10077 @@
+{
+"generated": "2026-12-11T12:10Z",
+"source": "python-holidays 0.110 + official announcements",
+"firstYear": 2020,
+"lastYear": 2035,
+"markets": [
+{
+"id": "HK",
+"name": "Hong Kong",
+"flag": "🇭🇰",
+"detail": "HK general holidays (bank holidays)",
+"confirmedThrough": 2027,
+"holidays": [
+{
+"d": "2020-01-01",
+"n": "The first day of January"
+},
+{
+"d": "2020-01-25",
+"n": "Lunar New Year's Day"
+},
+{
+"d": "2020-01-27",
+"n": "The third day of Lunar New Year"
+},
+{
+"d": "2020-01-28",
+"n": "The fourth day of Lunar New Year"
+},
+{
+"d": "2020-04-04",
+"n": "Ching Ming Festival"
+},
+{
+"d": "2020-04-10",
+"n": "Good Friday"
+},
+{
+"d": "2020-04-11",
+"n": "The day following Good Friday"
+},
+{
+"d": "2020-04-13",
+"n": "Easter Monday"
+},
+{
+"d": "2020-04-30",
+"n": "The Birthday of the Buddha"
+},
+{
+"d": "2020-05-01",
+"n": "Labour Day"
+},
+{
+"d": "2020-06-25",
+"n": "Tuen Ng Festival"
+},
+{
+"d": "2020-07-01",
+"n": "Hong Kong Special Administrative Region Establishment Day"
+},
+{
+"d": "2020-10-01",
+"n": "National Day"
+},
+{
+"d": "2020-10-02",
+"n": "The day following the Chinese Mid-Autumn Festival"
+},
+{
+"d": "2020-10-25",
+"n": "Chung Yeung Festival"
+},
+{
+"d": "2020-10-26",
+"n": "Chung Yeung Festival (observed); The day following Chung Yeung Festival"
+},
+{
+"d": "2020-12-25",
+"n": "Christmas Day"
+},
+{
+"d": "2020-12-26",
+"n": "The first weekday after Christmas Day"
+},
+{
+"d": "2021-01-01",
+"n": "The first day of January"
+},
+{
+"d": "2021-02-12",
+"n": "Lunar New Year's Day"
+},
+{
+"d": "2021-02-13",
+"n": "The second day of Lunar New Year"
+},
+{
+"d": "2021-02-15",
+"n": "The fourth day of Lunar New Year"
+},
+{
+"d": "2021-04-02",
+"n": "Good Friday"
+},
+{
+"d": "2021-04-03",
+"n": "The day following Good Friday"
+},
+{
+"d": "2021-04-04",
+"n": "Ching Ming Festival"
+},
+{
+"d": "2021-04-05",
+"n": "Ching Ming Festival (observed); The day following Ching Ming Festival"
+},
+{
+"d": "2021-04-06",
+"n": "The day following Easter Monday"
+},
+{
+"d": "2021-05-01",
+"n": "Labour Day"
+},
+{
+"d": "2021-05-19",
+"n": "The Birthday of the Buddha"
+},
+{
+"d": "2021-06-14",
+"n": "Tuen Ng Festival"
+},
+{
+"d": "2021-07-01",
+"n": "Hong Kong Special Administrative Region Establishment Day"
+},
+{
+"d": "2021-09-22",
+"n": "The day following the Chinese Mid-Autumn Festival"
+},
+{
+"d": "2021-10-01",
+"n": "National Day"
+},
+{
+"d": "2021-10-14",
+"n": "Chung Yeung Festival"
+},
+{
+"d": "2021-12-25",
+"n": "Christmas Day"
+},
+{
+"d": "2021-12-27",
+"n": "The first weekday after Christmas Day"
+},
+{
+"d": "2022-01-01",
+"n": "The first day of January"
+},
+{
+"d": "2022-02-01",
+"n": "Lunar New Year's Day"
+},
+{
+"d": "2022-02-02",
+"n": "The second day of Lunar New Year"
+},
+{
+"d": "2022-02-03",
+"n": "The third day of Lunar New Year"
+},
+{
+"d": "2022-04-05",
+"n": "Ching Ming Festival"
+},
+{
+"d": "2022-04-15",
+"n": "Good Friday"
+},
+{
+"d": "2022-04-16",
+"n": "The day following Good Friday"
+},
+{
+"d": "2022-04-18",
+"n": "Easter Monday"
+},
+{
+"d": "2022-05-01",
+"n": "Labour Day"
+},
+{
+"d": "2022-05-02",
+"n": "Labour Day (observed); The day following Labour Day"
+},
+{
+"d": "2022-05-08",
+"n": "The Birthday of the Buddha"
+},
+{
+"d": "2022-05-09",
+"n": "The Birthday of the Buddha (observed); The day following the Birthday of the Buddha"
+},
+{
+"d": "2022-06-03",
+"n": "Tuen Ng Festival"
+},
+{
+"d": "2022-07-01",
+"n": "Hong Kong Special Administrative Region Establishment Day"
+},
+{
+"d": "2022-09-12",
+"n": "The second day following the Chinese Mid-Autumn Festival"
+},
+{
+"d": "2022-10-01",
+"n": "National Day"
+},
+{
+"d": "2022-10-04",
+"n": "Chung Yeung Festival"
+},
+{
+"d": "2022-12-25",
+"n": "Christmas Day"
+},
+{
+"d": "2022-12-26",
+"n": "Christmas Day (observed); The first weekday after Christmas Day"
+},
+{
+"d": "2022-12-27",
+"n": "The second weekday after Christmas Day"
+},
+{
+"d": "2023-01-01",
+"n": "The first day of January"
+},
+{
+"d": "2023-01-02",
+"n": "The day following the first day of January; The first day of January (observed)"
+},
+{
+"d": "2023-01-23",
+"n": "The second day of Lunar New Year"
+},
+{
+"d": "2023-01-24",
+"n": "The third day of Lunar New Year"
+},
+{
+"d": "2023-01-25",
+"n": "The fourth day of Lunar New Year"
+},
+{
+"d": "2023-04-05",
+"n": "Ching Ming Festival"
+},
+{
+"d": "2023-04-07",
+"n": "Good Friday"
+},
+{
+"d": "2023-04-08",
+"n": "The day following Good Friday"
+},
+{
+"d": "2023-04-10",
+"n": "Easter Monday"
+},
+{
+"d": "2023-05-01",
+"n": "Labour Day"
+},
+{
+"d": "2023-05-26",
+"n": "The Birthday of the Buddha"
+},
+{
+"d": "2023-06-22",
+"n": "Tuen Ng Festival"
+},
+{
+"d": "2023-07-01",
+"n": "Hong Kong Special Administrative Region Establishment Day"
+},
+{
+"d": "2023-09-30",
+"n": "The day following the Chinese Mid-Autumn Festival"
+},
+{
+"d": "2023-10-01",
+"n": "National Day"
+},
+{
+"d": "2023-10-02",
+"n": "National Day (observed)"
+},
+{
+"d": "2023-10-03",
+"n": "The day following National Day"
+},
+{
+"d": "2023-10-23",
+"n": "Chung Yeung Festival"
+},
+{
+"d": "2023-12-25",
+"n": "Christmas Day"
+},
+{
+"d": "2023-12-26",
+"n": "The first weekday after Christmas Day"
+},
+{
+"d": "2024-01-01",
+"n": "The first day of January"
+},
+{
+"d": "2024-02-10",
+"n": "Lunar New Year's Day"
+},
+{
+"d": "2024-02-12",
+"n": "The third day of Lunar New Year"
+},
+{
+"d": "2024-02-13",
+"n": "The fourth day of Lunar New Year"
+},
+{
+"d": "2024-03-29",
+"n": "Good Friday"
+},
+{
+"d": "2024-03-30",
+"n": "The day following Good Friday"
+},
+{
+"d": "2024-04-01",
+"n": "Easter Monday"
+},
+{
+"d": "2024-04-04",
+"n": "Ching Ming Festival"
+},
+{
+"d": "2024-05-01",
+"n": "Labour Day"
+},
+{
+"d": "2024-05-15",
+"n": "The Birthday of the Buddha"
+},
+{
+"d": "2024-06-10",
+"n": "Tuen Ng Festival"
+},
+{
+"d": "2024-07-01",
+"n": "Hong Kong Special Administrative Region Establishment Day"
+},
+{
+"d": "2024-09-18",
+"n": "The day following the Chinese Mid-Autumn Festival"
+},
+{
+"d": "2024-10-01",
+"n": "National Day"
+},
+{
+"d": "2024-10-11",
+"n": "Chung Yeung Festival"
+},
+{
+"d": "2024-12-25",
+"n": "Christmas Day"
+},
+{
+"d": "2024-12-26",
+"n": "The first weekday after Christmas Day"
+},
+{
+"d": "2025-01-01",
+"n": "The first day of January"
+},
+{
+"d": "2025-01-29",
+"n": "Lunar New Year's Day"
+},
+{
+"d": "2025-01-30",
+"n": "The second day of Lunar New Year"
+},
+{
+"d": "2025-01-31",
+"n": "The third day of Lunar New Year"
+},
+{
+"d": "2025-04-04",
+"n": "Ching Ming Festival"
+},
+{
+"d": "2025-04-18",
+"n": "Good Friday"
+},
+{
+"d": "2025-04-19",
+"n": "The day following Good Friday"
+},
+{
+"d": "2025-04-21",
+"n": "Easter Monday"
+},
+{
+"d": "2025-05-01",
+"n": "Labour Day"
+},
+{
+"d": "2025-05-05",
+"n": "The Birthday of the Buddha"
+},
+{
+"d": "2025-05-31",
+"n": "Tuen Ng Festival"
+},
+{
+"d": "2025-07-01",
+"n": "Hong Kong Special Administrative Region Establishment Day"
+},
+{
+"d": "2025-10-01",
+"n": "National Day"
+},
+{
+"d": "2025-10-07",
+"n": "The day following the Chinese Mid-Autumn Festival"
+},
+{
+"d": "2025-10-29",
+"n": "Chung Yeung Festival"
+},
+{
+"d": "2025-12-25",
+"n": "Christmas Day"
+},
+{
+"d": "2025-12-26",
+"n": "The first weekday after Christmas Day"
+},
+{
+"d": "2026-01-01",
+"n": "The first day of January"
+},
+{
+"d": "2026-02-17",
+"n": "Lunar New Year's Day"
+},
+{
+"d": "2026-02-18",
+"n": "The second day of Lunar New Year"
+},
+{
+"d": "2026-02-19",
+"n": "The third day of Lunar New Year"
+},
+{
+"d": "2026-04-03",
+"n": "Good Friday"
+},
+{
+"d": "2026-04-04",
+"n": "The day following Good Friday"
+},
+{
+"d": "2026-04-05",
+"n": "Ching Ming Festival"
+},
+{
+"d": "2026-04-06",
+"n": "Easter Monday; The day following Ching Ming Festival"
+},
+{
+"d": "2026-04-07",
+"n": "Ching Ming Festival (observed); The day following Easter Monday"
+},
+{
+"d": "2026-05-01",
+"n": "Labour Day"
+},
+{
+"d": "2026-05-24",
+"n": "The Birthday of the Buddha"
+},
+{
+"d": "2026-05-25",
+"n": "The Birthday of the Buddha (observed); The day following the Birthday of the Buddha"
+},
+{
+"d": "2026-06-19",
+"n": "Tuen Ng Festival"
+},
+{
+"d": "2026-07-01",
+"n": "Hong Kong Special Administrative Region Establishment Day"
+},
+{
+"d": "2026-09-26",
+"n": "The day following the Chinese Mid-Autumn Festival"
+},
+{
+"d": "2026-10-01",
+"n": "National Day"
+},
+{
+"d": "2026-10-18",
+"n": "Chung Yeung Festival"
+},
+{
+"d": "2026-10-19",
+"n": "Chung Yeung Festival (observed); The day following Chung Yeung Festival"
+},
+{
+"d": "2026-12-25",
+"n": "Christmas Day"
+},
+{
+"d": "2026-12-26",
+"n": "The first weekday after Christmas Day"
+},
+{
+"d": "2027-01-01",
+"n": "The first day of January"
+},
+{
+"d": "2027-02-06",
+"n": "Lunar New Year's Day"
+},
+{
+"d": "2027-02-08",
+"n": "The third day of Lunar New Year"
+},
+{
+"d": "2027-02-09",
+"n": "The fourth day of Lunar New Year"
+},
+{
+"d": "2027-03-26",
+"n": "Good Friday"
+},
+{
+"d": "2027-03-27",
+"n": "The day following Good Friday"
+},
+{
+"d": "2027-03-29",
+"n": "Easter Monday"
+},
+{
+"d": "2027-04-05",
+"n": "Ching Ming Festival"
+},
+{
+"d": "2027-05-01",
+"n": "Labour Day"
+},
+{
+"d": "2027-05-13",
+"n": "The Birthday of the Buddha"
+},
+{
+"d": "2027-06-09",
+"n": "Tuen Ng Festival"
+},
+{
+"d": "2027-07-01",
+"n": "Hong Kong Special Administrative Region Establishment Day"
+},
+{
+"d": "2027-09-16",
+"n": "The day following the Chinese Mid-Autumn Festival"
+},
+{
+"d": "2027-10-01",
+"n": "National Day"
+},
+{
+"d": "2027-10-08",
+"n": "Chung Yeung Festival"
+},
+{
+"d": "2027-12-25",
+"n": "Christmas Day"
+},
+{
+"d": "2027-12-27",
+"n": "The first weekday after Christmas Day"
+},
+{
+"d": "2028-01-01",
+"n": "The first day of January",
+"e": 1
+},
+{
+"d": "2028-01-26",
+"n": "Lunar New Year's Day",
+"e": 1
+},
+{
+"d": "2028-01-27",
+"n": "The second day of Lunar New Year",
+"e": 1
+},
+{
+"d": "2028-01-28",
+"n": "The third day of Lunar New Year",
+"e": 1
+},
+{
+"d": "2028-04-04",
+"n": "Ching Ming Festival",
+"e": 1
+},
+{
+"d": "2028-04-14",
+"n": "Good Friday",
+"e": 1
+},
+{
+"d": "2028-04-15",
+"n": "The day following Good Friday",
+"e": 1
+},
+{
+"d": "2028-04-17",
+"n": "Easter Monday",
+"e": 1
+},
+{
+"d": "2028-05-01",
+"n": "Labour Day",
+"e": 1
+},
+{
+"d": "2028-05-02",
+"n": "The Birthday of the Buddha",
+"e": 1
+},
+{
+"d": "2028-05-28",
+"n": "Tuen Ng Festival",
+"e": 1
+},
+{
+"d": "2028-05-29",
+"n": "The day following Tuen Ng Festival; Tuen Ng Festival (observed)",
+"e": 1
+},
+{
+"d": "2028-07-01",
+"n": "Hong Kong Special Administrative Region Establishment Day",
+"e": 1
+},
+{
+"d": "2028-10-01",
+"n": "National Day",
+"e": 1
+},
+{
+"d": "2028-10-02",
+"n": "National Day (observed)",
+"e": 1
+},
+{
+"d": "2028-10-03",
+"n": "The day following National Day",
+"e": 1
+},
+{
+"d": "2028-10-04",
+"n": "The day following the Chinese Mid-Autumn Festival",
+"e": 1
+},
+{
+"d": "2028-10-26",
+"n": "Chung Yeung Festival",
+"e": 1
+},
+{
+"d": "2028-12-25",
+"n": "Christmas Day",
+"e": 1
+},
+{
+"d": "2028-12-26",
+"n": "The first weekday after Christmas Day",
+"e": 1
+},
+{
+"d": "2029-01-01",
+"n": "The first day of January",
+"e": 1
+},
+{
+"d": "2029-02-13",
+"n": "Lunar New Year's Day",
+"e": 1
+},
+{
+"d": "2029-02-14",
+"n": "The second day of Lunar New Year",
+"e": 1
+},
+{
+"d": "2029-02-15",
+"n": "The third day of Lunar New Year",
+"e": 1
+},
+{
+"d": "2029-03-30",
+"n": "Good Friday",
+"e": 1
+},
+{
+"d": "2029-03-31",
+"n": "The day following Good Friday",
+"e": 1
+},
+{
+"d": "2029-04-02",
+"n": "Easter Monday",
+"e": 1
+},
+{
+"d": "2029-04-04",
+"n": "Ching Ming Festival",
+"e": 1
+},
+{
+"d": "2029-05-01",
+"n": "Labour Day",
+"e": 1
+},
+{
+"d": "2029-05-20",
+"n": "The Birthday of the Buddha",
+"e": 1
+},
+{
+"d": "2029-05-21",
+"n": "The Birthday of the Buddha (observed); The day following the Birthday of the Buddha",
+"e": 1
+},
+{
+"d": "2029-06-16",
+"n": "Tuen Ng Festival",
+"e": 1
+},
+{
+"d": "2029-07-01",
+"n": "Hong Kong Special Administrative Region Establishment Day",
+"e": 1
+},
+{
+"d": "2029-07-02",
+"n": "Hong Kong Special Administrative Region Establishment Day (observed); The day following Hong Kong Special Administrative Region Establishment Day",
+"e": 1
+},
+{
+"d": "2029-09-24",
+"n": "The second day following the Chinese Mid-Autumn Festival",
+"e": 1
+},
+{
+"d": "2029-10-01",
+"n": "National Day",
+"e": 1
+},
+{
+"d": "2029-10-16",
+"n": "Chung Yeung Festival",
+"e": 1
+},
+{
+"d": "2029-12-25",
+"n": "Christmas Day",
+"e": 1
+},
+{
+"d": "2029-12-26",
+"n": "The first weekday after Christmas Day",
+"e": 1
+},
+{
+"d": "2030-01-01",
+"n": "The first day of January",
+"e": 1
+},
+{
+"d": "2030-02-04",
+"n": "The second day of Lunar New Year",
+"e": 1
+},
+{
+"d": "2030-02-05",
+"n": "The third day of Lunar New Year",
+"e": 1
+},
+{
+"d": "2030-02-06",
+"n": "The fourth day of Lunar New Year",
+"e": 1
+},
+{
+"d": "2030-04-05",
+"n": "Ching Ming Festival",
+"e": 1
+},
+{
+"d": "2030-04-19",
+"n": "Good Friday",
+"e": 1
+},
+{
+"d": "2030-04-20",
+"n": "The day following Good Friday",
+"e": 1
+},
+{
+"d": "2030-04-22",
+"n": "Easter Monday",
+"e": 1
+},
+{
+"d": "2030-05-01",
+"n": "Labour Day",
+"e": 1
+},
+{
+"d": "2030-05-09",
+"n": "The Birthday of the Buddha",
+"e": 1
+},
+{
+"d": "2030-06-05",
+"n": "Tuen Ng Festival",
+"e": 1
+},
+{
+"d": "2030-07-01",
+"n": "Hong Kong Special Administrative Region Establishment Day",
+"e": 1
+},
+{
+"d": "2030-09-13",
+"n": "The day following the Chinese Mid-Autumn Festival",
+"e": 1
+},
+{
+"d": "2030-10-01",
+"n": "National Day",
+"e": 1
+},
+{
+"d": "2030-10-05",
+"n": "Chung Yeung Festival",
+"e": 1
+},
+{
+"d": "2030-12-25",
+"n": "Christmas Day",
+"e": 1
+},
+{
+"d": "2030-12-26",
+"n": "The first weekday after Christmas Day",
+"e": 1
+},
+{
+"d": "2031-01-01",
+"n": "The first day of January",
+"e": 1
+},
+{
+"d": "2031-01-23",
+"n": "Lunar New Year's Day",
+"e": 1
+},
+{
+"d": "2031-01-24",
+"n": "The second day of Lunar New Year",
+"e": 1
+},
+{
+"d": "2031-01-25",
+"n": "The third day of Lunar New Year",
+"e": 1
+},
+{
+"d": "2031-04-05",
+"n": "Ching Ming Festival",
+"e": 1
+},
+{
+"d": "2031-04-11",
+"n": "Good Friday",
+"e": 1
+},
+{
+"d": "2031-04-12",
+"n": "The day following Good Friday",
+"e": 1
+},
+{
+"d": "2031-04-14",
+"n": "Easter Monday",
+"e": 1
+},
+{
+"d": "2031-05-01",
+"n": "Labour Day",
+"e": 1
+},
+{
+"d": "2031-05-28",
+"n": "The Birthday of the Buddha",
+"e": 1
+},
+{
+"d": "2031-06-24",
+"n": "Tuen Ng Festival",
+"e": 1
+},
+{
+"d": "2031-07-01",
+"n": "Hong Kong Special Administrative Region Establishment Day",
+"e": 1
+},
+{
+"d": "2031-10-01",
+"n": "National Day",
+"e": 1
+},
+{
+"d": "2031-10-02",
+"n": "The day following the Chinese Mid-Autumn Festival",
+"e": 1
+},
+{
+"d": "2031-10-24",
+"n": "Chung Yeung Festival",
+"e": 1
+},
+{
+"d": "2031-12-25",
+"n": "Christmas Day",
+"e": 1
+},
+{
+"d": "2031-12-26",
+"n": "The first weekday after Christmas Day",
+"e": 1
+},
+{
+"d": "2032-01-01",
+"n": "The first day of January",
+"e": 1
+},
+{
+"d": "2032-02-11",
+"n": "Lunar New Year's Day",
+"e": 1
+},
+{
+"d": "2032-02-12",
+"n": "The second day of Lunar New Year",
+"e": 1
+},
+{
+"d": "2032-02-13",
+"n": "The third day of Lunar New Year",
+"e": 1
+},
+{
+"d": "2032-03-26",
+"n": "Good Friday",
+"e": 1
+},
+{
+"d": "2032-03-27",
+"n": "The day following Good Friday",
+"e": 1
+},
+{
+"d": "2032-03-29",
+"n": "Easter Monday",
+"e": 1
+},
+{
+"d": "2032-04-04",
+"n": "Ching Ming Festival",
+"e": 1
+},
+{
+"d": "2032-04-05",
+"n": "Ching Ming Festival (observed); The day following Ching Ming Festival",
+"e": 1
+},
+{
+"d": "2032-05-01",
+"n": "Labour Day",
+"e": 1
+},
+{
+"d": "2032-05-16",
+"n": "The Birthday of the Buddha",
+"e": 1
+},
+{
+"d": "2032-05-17",
+"n": "The Birthday of the Buddha (observed); The day following the Birthday of the Buddha",
+"e": 1
+},
+{
+"d": "2032-06-12",
+"n": "Tuen Ng Festival",
+"e": 1
+},
+{
+"d": "2032-07-01",
+"n": "Hong Kong Special Administrative Region Establishment Day",
+"e": 1
+},
+{
+"d": "2032-09-20",
+"n": "The day following the Chinese Mid-Autumn Festival",
+"e": 1
+},
+{
+"d": "2032-10-01",
+"n": "National Day",
+"e": 1
+},
+{
+"d": "2032-10-12",
+"n": "Chung Yeung Festival",
+"e": 1
+},
+{
+"d": "2032-12-25",
+"n": "Christmas Day",
+"e": 1
+},
+{
+"d": "2032-12-27",
+"n": "The first weekday after Christmas Day",
+"e": 1
+},
+{
+"d": "2033-01-01",
+"n": "The first day of January",
+"e": 1
+},
+{
+"d": "2033-01-31",
+"n": "Lunar New Year's Day",
+"e": 1
+},
+{
+"d": "2033-02-01",
+"n": "The second day of Lunar New Year",
+"e": 1
+},
+{
+"d": "2033-02-02",
+"n": "The third day of Lunar New Year",
+"e": 1
+},
+{
+"d": "2033-04-04",
+"n": "Ching Ming Festival",
+"e": 1
+},
+{
+"d": "2033-04-15",
+"n": "Good Friday",
+"e": 1
+},
+{
+"d": "2033-04-16",
+"n": "The day following Good Friday",
+"e": 1
+},
+{
+"d": "2033-04-18",
+"n": "Easter Monday",
+"e": 1
+},
+{
+"d": "2033-05-01",
+"n": "Labour Day",
+"e": 1
+},
+{
+"d": "2033-05-02",
+"n": "Labour Day (observed); The day following Labour Day",
+"e": 1
+},
+{
+"d": "2033-05-06",
+"n": "The Birthday of the Buddha",
+"e": 1
+},
+{
+"d": "2033-06-01",
+"n": "Tuen Ng Festival",
+"e": 1
+},
+{
+"d": "2033-07-01",
+"n": "Hong Kong Special Administrative Region Establishment Day",
+"e": 1
+},
+{
+"d": "2033-09-09",
+"n": "The day following the Chinese Mid-Autumn Festival",
+"e": 1
+},
+{
+"d": "2033-10-01",
+"n": "Chung Yeung Festival; National Day",
+"e": 1
+},
+{
+"d": "2033-10-03",
+"n": "National Day (observed)",
+"e": 1
+},
+{
+"d": "2033-10-04",
+"n": "The day following National Day",
+"e": 1
+},
+{
+"d": "2033-12-25",
+"n": "Christmas Day",
+"e": 1
+},
+{
+"d": "2033-12-26",
+"n": "The first weekday after Christmas Day",
+"e": 1
+},
+{
+"d": "2033-12-27",
+"n": "Christmas Day (observed); The second weekday after Christmas Day",
+"e": 1
+},
+{
+"d": "2034-01-01",
+"n": "The first day of January",
+"e": 1
+},
+{
+"d": "2034-01-02",
+"n": "The day following the first day of January; The first day of January (observed)",
+"e": 1
+},
+{
+"d": "2034-02-20",
+"n": "The second day of Lunar New Year",
+"e": 1
+},
+{
+"d": "2034-02-21",
+"n": "The third day of Lunar New Year",
+"e": 1
+},
+{
+"d": "2034-02-22",
+"n": "The fourth day of Lunar New Year",
+"e": 1
+},
+{
+"d": "2034-04-05",
+"n": "Ching Ming Festival",
+"e": 1
+},
+{
+"d": "2034-04-07",
+"n": "Good Friday",
+"e": 1
+},
+{
+"d": "2034-04-08",
+"n": "The day following Good Friday",
+"e": 1
+},
+{
+"d": "2034-04-10",
+"n": "Easter Monday",
+"e": 1
+},
+{
+"d": "2034-05-01",
+"n": "Labour Day",
+"e": 1
+},
+{
+"d": "2034-05-25",
+"n": "The Birthday of the Buddha",
+"e": 1
+},
+{
+"d": "2034-06-20",
+"n": "Tuen Ng Festival",
+"e": 1
+},
+{
+"d": "2034-07-01",
+"n": "Hong Kong Special Administrative Region Establishment Day",
+"e": 1
+},
+{
+"d": "2034-09-28",
+"n": "The day following the Chinese Mid-Autumn Festival",
+"e": 1
+},
+{
+"d": "2034-10-01",
+"n": "National Day",
+"e": 1
+},
+{
+"d": "2034-10-02",
+"n": "National Day (observed)",
+"e": 1
+},
+{
+"d": "2034-10-03",
+"n": "The day following National Day",
+"e": 1
+},
+{
+"d": "2034-10-20",
+"n": "Chung Yeung Festival",
+"e": 1
+},
+{
+"d": "2034-12-25",
+"n": "Christmas Day",
+"e": 1
+},
+{
+"d": "2034-12-26",
+"n": "The first weekday after Christmas Day",
+"e": 1
+},
+{
+"d": "2035-01-01",
+"n": "The first day of January",
+"e": 1
+},
+{
+"d": "2035-02-08",
+"n": "Lunar New Year's Day",
+"e": 1
+},
+{
+"d": "2035-02-09",
+"n": "The second day of Lunar New Year",
+"e": 1
+},
+{
+"d": "2035-02-10",
+"n": "The third day of Lunar New Year",
+"e": 1
+},
+{
+"d": "2035-03-23",
+"n": "Good Friday",
+"e": 1
+},
+{
+"d": "2035-03-24",
+"n": "The day following Good Friday",
+"e": 1
+},
+{
+"d": "2035-03-26",
+"n": "Easter Monday",
+"e": 1
+},
+{
+"d": "2035-04-05",
+"n": "Ching Ming Festival",
+"e": 1
+},
+{
+"d": "2035-05-01",
+"n": "Labour Day",
+"e": 1
+},
+{
+"d": "2035-05-15",
+"n": "The Birthday of the Buddha",
+"e": 1
+},
+{
+"d": "2035-06-10",
+"n": "Tuen Ng Festival",
+"e": 1
+},
+{
+"d": "2035-06-11",
+"n": "The day following Tuen Ng Festival; Tuen Ng Festival (observed)",
+"e": 1
+},
+{
+"d": "2035-07-01",
+"n": "Hong Kong Special Administrative Region Establishment Day",
+"e": 1
+},
+{
+"d": "2035-07-02",
+"n": "Hong Kong Special Administrative Region Establishment Day (observed); The day following Hong Kong Special Administrative Region Establishment Day",
+"e": 1
+},
+{
+"d": "2035-09-17",
+"n": "The day following the Chinese Mid-Autumn Festival",
+"e": 1
+},
+{
+"d": "2035-10-01",
+"n": "National Day",
+"e": 1
+},
+{
+"d": "2035-10-09",
+"n": "Chung Yeung Festival",
+"e": 1
+},
+{
+"d": "2035-12-25",
+"n": "Christmas Day",
+"e": 1
+},
+{
+"d": "2035-12-26",
+"n": "The first weekday after Christmas Day",
+"e": 1
+}
+]
+},
+{
+"id": "NY",
+"name": "New York",
+"flag": "🇺🇸",
+"detail": "US Federal Reserve bank holidays (New York banking days)",
+"confirmedThrough": 2031,
+"holidays": [
+{
+"d": "2020-01-01",
+"n": "New Year's Day"
+},
+{
+"d": "2020-01-20",
+"n": "Birthday of Martin Luther King, Jr."
+},
+{
+"d": "2020-02-17",
+"n": "Washington's Birthday"
+},
+{
+"d": "2020-05-25",
+"n": "Memorial Day"
+},
+{
+"d": "2020-07-04",
+"n": "Independence Day"
+},
+{
+"d": "2020-09-07",
+"n": "Labor Day"
+},
+{
+"d": "2020-10-12",
+"n": "Columbus Day"
+},
+{
+"d": "2020-11-11",
+"n": "Veterans Day"
+},
+{
+"d": "2020-11-26",
+"n": "Thanksgiving Day"
+},
+{
+"d": "2020-12-25",
+"n": "Christmas Day"
+},
+{
+"d": "2021-01-01",
+"n": "New Year's Day"
+},
+{
+"d": "2021-01-18",
+"n": "Birthday of Martin Luther King, Jr."
+},
+{
+"d": "2021-02-15",
+"n": "Washington's Birthday"
+},
+{
+"d": "2021-05-31",
+"n": "Memorial Day"
+},
+{
+"d": "2021-06-19",
+"n": "Juneteenth National Independence Day"
+},
+{
+"d": "2021-07-05",
+"n": "Independence Day (observed)"
+},
+{
+"d": "2021-09-06",
+"n": "Labor Day"
+},
+{
+"d": "2021-10-11",
+"n": "Columbus Day"
+},
+{
+"d": "2021-11-11",
+"n": "Veterans Day"
+},
+{
+"d": "2021-11-25",
+"n": "Thanksgiving Day"
+},
+{
+"d": "2021-12-25",
+"n": "Christmas Day"
+},
+{
+"d": "2022-01-01",
+"n": "New Year's Day"
+},
+{
+"d": "2022-01-17",
+"n": "Birthday of Martin Luther King, Jr."
+},
+{
+"d": "2022-02-21",
+"n": "Washington's Birthday"
+},
+{
+"d": "2022-05-30",
+"n": "Memorial Day"
+},
+{
+"d": "2022-06-20",
+"n": "Juneteenth National Independence Day (observed)"
+},
+{
+"d": "2022-07-04",
+"n": "Independence Day"
+},
+{
+"d": "2022-09-05",
+"n": "Labor Day"
+},
+{
+"d": "2022-10-10",
+"n": "Columbus Day"
+},
+{
+"d": "2022-11-11",
+"n": "Veterans Day"
+},
+{
+"d": "2022-11-24",
+"n": "Thanksgiving Day"
+},
+{
+"d": "2022-12-26",
+"n": "Christmas Day (observed)"
+},
+{
+"d": "2023-01-02",
+"n": "New Year's Day (observed)"
+},
+{
+"d": "2023-01-16",
+"n": "Birthday of Martin Luther King, Jr."
+},
+{
+"d": "2023-02-20",
+"n": "Washington's Birthday"
+},
+{
+"d": "2023-05-29",
+"n": "Memorial Day"
+},
+{
+"d": "2023-06-19",
+"n": "Juneteenth National Independence Day"
+},
+{
+"d": "2023-07-04",
+"n": "Independence Day"
+},
+{
+"d": "2023-09-04",
+"n": "Labor Day"
+},
+{
+"d": "2023-10-09",
+"n": "Columbus Day"
+},
+{
+"d": "2023-11-11",
+"n": "Veterans Day"
+},
+{
+"d": "2023-11-23",
+"n": "Thanksgiving Day"
+},
+{
+"d": "2023-12-25",
+"n": "Christmas Day"
+},
+{
+"d": "2024-01-01",
+"n": "New Year's Day"
+},
+{
+"d": "2024-01-15",
+"n": "Birthday of Martin Luther King, Jr."
+},
+{
+"d": "2024-02-19",
+"n": "Washington's Birthday"
+},
+{
+"d": "2024-05-27",
+"n": "Memorial Day"
+},
+{
+"d": "2024-06-19",
+"n": "Juneteenth National Independence Day"
+},
+{
+"d": "2024-07-04",
+"n": "Independence Day"
+},
+{
+"d": "2024-09-02",
+"n": "Labor Day"
+},
+{
+"d": "2024-10-14",
+"n": "Columbus Day"
+},
+{
+"d": "2024-11-11",
+"n": "Veterans Day"
+},
+{
+"d": "2024-11-28",
+"n": "Thanksgiving Day"
+},
+{
+"d": "2024-12-25",
+"n": "Christmas Day"
+},
+{
+"d": "2025-01-01",
+"n": "New Year's Day"
+},
+{
+"d": "2025-01-20",
+"n": "Birthday of Martin Luther King, Jr."
+},
+{
+"d": "2025-02-17",
+"n": "Washington's Birthday"
+},
+{
+"d": "2025-05-26",
+"n": "Memorial Day"
+},
+{
+"d": "2025-06-19",
+"n": "Juneteenth National Independence Day"
+},
+{
+"d": "2025-07-04",
+"n": "Independence Day"
+},
+{
+"d": "2025-09-01",
+"n": "Labor Day"
+},
+{
+"d": "2025-10-13",
+"n": "Columbus Day"
+},
+{
+"d": "2025-11-11",
+"n": "Veterans Day"
+},
+{
+"d": "2025-11-27",
+"n": "Thanksgiving Day"
+},
+{
+"d": "2025-12-25",
+"n": "Christmas Day"
+},
+{
+"d": "2026-01-01",
+"n": "New Year's Day"
+},
+{
+"d": "2026-01-19",
+"n": "Birthday of Martin Luther King, Jr."
+},
+{
+"d": "2026-02-16",
+"n": "Washington's Birthday"
+},
+{
+"d": "2026-05-25",
+"n": "Memorial Day"
+},
+{
+"d": "2026-06-19",
+"n": "Juneteenth National Independence Day"
+},
+{
+"d": "2026-07-04",
+"n": "Independence Day"
+},
+{
+"d": "2026-09-07",
+"n": "Labor Day"
+},
+{
+"d": "2026-10-12",
+"n": "Columbus Day"
+},
+{
+"d": "2026-11-11",
+"n": "Veterans Day"
+},
+{
+"d": "2026-11-26",
+"n": "Thanksgiving Day"
+},
+{
+"d": "2026-12-25",
+"n": "Christmas Day"
+},
+{
+"d": "2027-01-01",
+"n": "New Year's Day"
+},
+{
+"d": "2027-01-18",
+"n": "Birthday of Martin Luther King, Jr."
+},
+{
+"d": "2027-02-15",
+"n": "Washington's Birthday"
+},
+{
+"d": "2027-05-31",
+"n": "Memorial Day"
+},
+{
+"d": "2027-06-19",
+"n": "Juneteenth National Independence Day"
+},
+{
+"d": "2027-07-05",
+"n": "Independence Day (observed)"
+},
+{
+"d": "2027-09-06",
+"n": "Labor Day"
+},
+{
+"d": "2027-10-11",
+"n": "Columbus Day"
+},
+{
+"d": "2027-11-11",
+"n": "Veterans Day"
+},
+{
+"d": "2027-11-25",
+"n": "Thanksgiving Day"
+},
+{
+"d": "2027-12-25",
+"n": "Christmas Day"
+},
+{
+"d": "2028-01-01",
+"n": "New Year's Day"
+},
+{
+"d": "2028-01-17",
+"n": "Birthday of Martin Luther King, Jr."
+},
+{
+"d": "2028-02-21",
+"n": "Washington's Birthday"
+},
+{
+"d": "2028-05-29",
+"n": "Memorial Day"
+},
+{
+"d": "2028-06-19",
+"n": "Juneteenth National Independence Day"
+},
+{
+"d": "2028-07-04",
+"n": "Independence Day"
+},
+{
+"d": "2028-09-04",
+"n": "Labor Day"
+},
+{
+"d": "2028-10-09",
+"n": "Columbus Day"
+},
+{
+"d": "2028-11-11",
+"n": "Veterans Day"
+},
+{
+"d": "2028-11-23",
+"n": "Thanksgiving Day"
+},
+{
+"d": "2028-12-25",
+"n": "Christmas Day"
+},
+{
+"d": "2029-01-01",
+"n": "New Year's Day"
+},
+{
+"d": "2029-01-15",
+"n": "Birthday of Martin Luther King, Jr."
+},
+{
+"d": "2029-02-19",
+"n": "Washington's Birthday"
+},
+{
+"d": "2029-05-28",
+"n": "Memorial Day"
+},
+{
+"d": "2029-06-19",
+"n": "Juneteenth National Independence Day"
+},
+{
+"d": "2029-07-04",
+"n": "Independence Day"
+},
+{
+"d": "2029-09-03",
+"n": "Labor Day"
+},
+{
+"d": "2029-10-08",
+"n": "Columbus Day"
+},
+{
+"d": "2029-11-12",
+"n": "Veterans Day (observed)"
+},
+{
+"d": "2029-11-22",
+"n": "Thanksgiving Day"
+},
+{
+"d": "2029-12-25",
+"n": "Christmas Day"
+},
+{
+"d": "2030-01-01",
+"n": "New Year's Day"
+},
+{
+"d": "2030-01-21",
+"n": "Birthday of Martin Luther King, Jr."
+},
+{
+"d": "2030-02-18",
+"n": "Washington's Birthday"
+},
+{
+"d": "2030-05-27",
+"n": "Memorial Day"
+},
+{
+"d": "2030-06-19",
+"n": "Juneteenth National Independence Day"
+},
+{
+"d": "2030-07-04",
+"n": "Independence Day"
+},
+{
+"d": "2030-09-02",
+"n": "Labor Day"
+},
+{
+"d": "2030-10-14",
+"n": "Columbus Day"
+},
+{
+"d": "2030-11-11",
+"n": "Veterans Day"
+},
+{
+"d": "2030-11-28",
+"n": "Thanksgiving Day"
+},
+{
+"d": "2030-12-25",
+"n": "Christmas Day"
+},
+{
+"d": "2031-01-01",
+"n": "New Year's Day"
+},
+{
+"d": "2031-01-20",
+"n": "Birthday of Martin Luther King, Jr."
+},
+{
+"d": "2031-02-17",
+"n": "Washington's Birthday"
+},
+{
+"d": "2031-05-26",
+"n": "Memorial Day"
+},
+{
+"d": "2031-06-19",
+"n": "Juneteenth National Independence Day"
+},
+{
+"d": "2031-07-04",
+"n": "Independence Day"
+},
+{
+"d": "2031-09-01",
+"n": "Labor Day"
+},
+{
+"d": "2031-10-13",
+"n": "Columbus Day"
+},
+{
+"d": "2031-11-11",
+"n": "Veterans Day"
+},
+{
+"d": "2031-11-27",
+"n": "Thanksgiving Day"
+},
+{
+"d": "2031-12-25",
+"n": "Christmas Day"
+},
+{
+"d": "2032-01-01",
+"n": "New Year's Day",
+"e": 1
+},
+{
+"d": "2032-01-19",
+"n": "Birthday of Martin Luther King, Jr.",
+"e": 1
+},
+{
+"d": "2032-02-16",
+"n": "Washington's Birthday",
+"e": 1
+},
+{
+"d": "2032-05-31",
+"n": "Memorial Day",
+"e": 1
+},
+{
+"d": "2032-06-19",
+"n": "Juneteenth National Independence Day",
+"e": 1
+},
+{
+"d": "2032-07-05",
+"n": "Independence Day (observed)",
+"e": 1
+},
+{
+"d": "2032-09-06",
+"n": "Labor Day",
+"e": 1
+},
+{
+"d": "2032-10-11",
+"n": "Columbus Day",
+"e": 1
+},
+{
+"d": "2032-11-11",
+"n": "Veterans Day",
+"e": 1
+},
+{
+"d": "2032-11-25",
+"n": "Thanksgiving Day",
+"e": 1
+},
+{
+"d": "2032-12-25",
+"n": "Christmas Day",
+"e": 1
+},
+{
+"d": "2033-01-01",
+"n": "New Year's Day",
+"e": 1
+},
+{
+"d": "2033-01-17",
+"n": "Birthday of Martin Luther King, Jr.",
+"e": 1
+},
+{
+"d": "2033-02-21",
+"n": "Washington's Birthday",
+"e": 1
+},
+{
+"d": "2033-05-30",
+"n": "Memorial Day",
+"e": 1
+},
+{
+"d": "2033-06-20",
+"n": "Juneteenth National Independence Day (observed)",
+"e": 1
+},
+{
+"d": "2033-07-04",
+"n": "Independence Day",
+"e": 1
+},
+{
+"d": "2033-09-05",
+"n": "Labor Day",
+"e": 1
+},
+{
+"d": "2033-10-10",
+"n": "Columbus Day",
+"e": 1
+},
+{
+"d": "2033-11-11",
+"n": "Veterans Day",
+"e": 1
+},
+{
+"d": "2033-11-24",
+"n": "Thanksgiving Day",
+"e": 1
+},
+{
+"d": "2033-12-26",
+"n": "Christmas Day (observed)",
+"e": 1
+},
+{
+"d": "2034-01-02",
+"n": "New Year's Day (observed)",
+"e": 1
+},
+{
+"d": "2034-01-16",
+"n": "Birthday of Martin Luther King, Jr.",
+"e": 1
+},
+{
+"d": "2034-02-20",
+"n": "Washington's Birthday",
+"e": 1
+},
+{
+"d": "2034-05-29",
+"n": "Memorial Day",
+"e": 1
+},
+{
+"d": "2034-06-19",
+"n": "Juneteenth National Independence Day",
+"e": 1
+},
+{
+"d": "2034-07-04",
+"n": "Independence Day",
+"e": 1
+},
+{
+"d": "2034-09-04",
+"n": "Labor Day",
+"e": 1
+},
+{
+"d": "2034-10-09",
+"n": "Columbus Day",
+"e": 1
+},
+{
+"d": "2034-11-11",
+"n": "Veterans Day",
+"e": 1
+},
+{
+"d": "2034-11-23",
+"n": "Thanksgiving Day",
+"e": 1
+},
+{
+"d": "2034-12-25",
+"n": "Christmas Day",
+"e": 1
+},
+{
+"d": "2035-01-01",
+"n": "New Year's Day",
+"e": 1
+},
+{
+"d": "2035-01-15",
+"n": "Birthday of Martin Luther King, Jr.",
+"e": 1
+},
+{
+"d": "2035-02-19",
+"n": "Washington's Birthday",
+"e": 1
+},
+{
+"d": "2035-05-28",
+"n": "Memorial Day",
+"e": 1
+},
+{
+"d": "2035-06-19",
+"n": "Juneteenth National Independence Day",
+"e": 1
+},
+{
+"d": "2035-07-04",
+"n": "Independence Day",
+"e": 1
+},
+{
+"d": "2035-09-03",
+"n": "Labor Day",
+"e": 1
+},
+{
+"d": "2035-10-08",
+"n": "Columbus Day",
+"e": 1
+},
+{
+"d": "2035-11-12",
+"n": "Veterans Day (observed)",
+"e": 1
+},
+{
+"d": "2035-11-22",
+"n": "Thanksgiving Day",
+"e": 1
+},
+{
+"d": "2035-12-25",
+"n": "Christmas Day",
+"e": 1
+}
+]
+},
+{
+"id": "NYSE",
+"name": "New York (NYSE)",
+"flag": "🇺🇸",
+"detail": "New York Stock Exchange trading holidays",
+"confirmedThrough": 2031,
+"holidays": [
+{
+"d": "2020-01-01",
+"n": "New Year's Day"
+},
+{
+"d": "2020-01-20",
+"n": "Martin Luther King Jr. Day"
+},
+{
+"d": "2020-02-17",
+"n": "Washington's Birthday"
+},
+{
+"d": "2020-04-10",
+"n": "Good Friday"
+},
+{
+"d": "2020-05-25",
+"n": "Memorial Day"
+},
+{
+"d": "2020-07-03",
+"n": "Independence Day (observed)"
+},
+{
+"d": "2020-09-07",
+"n": "Labor Day"
+},
+{
+"d": "2020-11-26",
+"n": "Thanksgiving Day"
+},
+{
+"d": "2020-12-25",
+"n": "Christmas Day"
+},
+{
+"d": "2021-01-01",
+"n": "New Year's Day"
+},
+{
+"d": "2021-01-18",
+"n": "Martin Luther King Jr. Day"
+},
+{
+"d": "2021-02-15",
+"n": "Washington's Birthday"
+},
+{
+"d": "2021-04-02",
+"n": "Good Friday"
+},
+{
+"d": "2021-05-31",
+"n": "Memorial Day"
+},
+{
+"d": "2021-07-05",
+"n": "Independence Day (observed)"
+},
+{
+"d": "2021-09-06",
+"n": "Labor Day"
+},
+{
+"d": "2021-11-25",
+"n": "Thanksgiving Day"
+},
+{
+"d": "2021-12-24",
+"n": "Christmas Day (observed)"
+},
+{
+"d": "2022-01-17",
+"n": "Martin Luther King Jr. Day"
+},
+{
+"d": "2022-02-21",
+"n": "Washington's Birthday"
+},
+{
+"d": "2022-04-15",
+"n": "Good Friday"
+},
+{
+"d": "2022-05-30",
+"n": "Memorial Day"
+},
+{
+"d": "2022-06-20",
+"n": "Juneteenth National Independence Day (observed)"
+},
+{
+"d": "2022-07-04",
+"n": "Independence Day"
+},
+{
+"d": "2022-09-05",
+"n": "Labor Day"
+},
+{
+"d": "2022-11-24",
+"n": "Thanksgiving Day"
+},
+{
+"d": "2022-12-26",
+"n": "Christmas Day (observed)"
+},
+{
+"d": "2023-01-02",
+"n": "New Year's Day (observed)"
+},
+{
+"d": "2023-01-16",
+"n": "Martin Luther King Jr. Day"
+},
+{
+"d": "2023-02-20",
+"n": "Washington's Birthday"
+},
+{
+"d": "2023-04-07",
+"n": "Good Friday"
+},
+{
+"d": "2023-05-29",
+"n": "Memorial Day"
+},
+{
+"d": "2023-06-19",
+"n": "Juneteenth National Independence Day"
+},
+{
+"d": "2023-07-04",
+"n": "Independence Day"
+},
+{
+"d": "2023-09-04",
+"n": "Labor Day"
+},
+{
+"d": "2023-11-23",
+"n": "Thanksgiving Day"
+},
+{
+"d": "2023-12-25",
+"n": "Christmas Day"
+},
+{
+"d": "2024-01-01",
+"n": "New Year's Day"
+},
+{
+"d": "2024-01-15",
+"n": "Martin Luther King Jr. Day"
+},
+{
+"d": "2024-02-19",
+"n": "Washington's Birthday"
+},
+{
+"d": "2024-03-29",
+"n": "Good Friday"
+},
+{
+"d": "2024-05-27",
+"n": "Memorial Day"
+},
+{
+"d": "2024-06-19",
+"n": "Juneteenth National Independence Day"
+},
+{
+"d": "2024-07-04",
+"n": "Independence Day"
+},
+{
+"d": "2024-09-02",
+"n": "Labor Day"
+},
+{
+"d": "2024-11-28",
+"n": "Thanksgiving Day"
+},
+{
+"d": "2024-12-25",
+"n": "Christmas Day"
+},
+{
+"d": "2025-01-01",
+"n": "New Year's Day"
+},
+{
+"d": "2025-01-09",
+"n": "National Day of Mourning for former President Jimmy Carter"
+},
+{
+"d": "2025-01-20",
+"n": "Martin Luther King Jr. Day"
+},
+{
+"d": "2025-02-17",
+"n": "Washington's Birthday"
+},
+{
+"d": "2025-04-18",
+"n": "Good Friday"
+},
+{
+"d": "2025-05-26",
+"n": "Memorial Day"
+},
+{
+"d": "2025-06-19",
+"n": "Juneteenth National Independence Day"
+},
+{
+"d": "2025-07-04",
+"n": "Independence Day"
+},
+{
+"d": "2025-09-01",
+"n": "Labor Day"
+},
+{
+"d": "2025-11-27",
+"n": "Thanksgiving Day"
+},
+{
+"d": "2025-12-25",
+"n": "Christmas Day"
+},
+{
+"d": "2026-01-01",
+"n": "New Year's Day"
+},
+{
+"d": "2026-01-19",
+"n": "Martin Luther King Jr. Day"
+},
+{
+"d": "2026-02-16",
+"n": "Washington's Birthday"
+},
+{
+"d": "2026-04-03",
+"n": "Good Friday"
+},
+{
+"d": "2026-05-25",
+"n": "Memorial Day"
+},
+{
+"d": "2026-06-19",
+"n": "Juneteenth National Independence Day"
+},
+{
+"d": "2026-07-03",
+"n": "Independence Day (observed)"
+},
+{
+"d": "2026-09-07",
+"n": "Labor Day"
+},
+{
+"d": "2026-11-26",
+"n": "Thanksgiving Day"
+},
+{
+"d": "2026-12-25",
+"n": "Christmas Day"
+},
+{
+"d": "2027-01-01",
+"n": "New Year's Day"
+},
+{
+"d": "2027-01-18",
+"n": "Martin Luther King Jr. Day"
+},
+{
+"d": "2027-02-15",
+"n": "Washington's Birthday"
+},
+{
+"d": "2027-03-26",
+"n": "Good Friday"
+},
+{
+"d": "2027-05-31",
+"n": "Memorial Day"
+},
+{
+"d": "2027-06-18",
+"n": "Juneteenth National Independence Day (observed)"
+},
+{
+"d": "2027-07-05",
+"n": "Independence Day (observed)"
+},
+{
+"d": "2027-09-06",
+"n": "Labor Day"
+},
+{
+"d": "2027-11-25",
+"n": "Thanksgiving Day"
+},
+{
+"d": "2027-12-24",
+"n": "Christmas Day (observed)"
+},
+{
+"d": "2028-01-17",
+"n": "Martin Luther King Jr. Day"
+},
+{
+"d": "2028-02-21",
+"n": "Washington's Birthday"
+},
+{
+"d": "2028-04-14",
+"n": "Good Friday"
+},
+{
+"d": "2028-05-29",
+"n": "Memorial Day"
+},
+{
+"d": "2028-06-19",
+"n": "Juneteenth National Independence Day"
+},
+{
+"d": "2028-07-04",
+"n": "Independence Day"
+},
+{
+"d": "2028-09-04",
+"n": "Labor Day"
+},
+{
+"d": "2028-11-23",
+"n": "Thanksgiving Day"
+},
+{
+"d": "2028-12-25",
+"n": "Christmas Day"
+},
+{
+"d": "2029-01-01",
+"n": "New Year's Day"
+},
+{
+"d": "2029-01-15",
+"n": "Martin Luther King Jr. Day"
+},
+{
+"d": "2029-02-19",
+"n": "Washington's Birthday"
+},
+{
+"d": "2029-03-30",
+"n": "Good Friday"
+},
+{
+"d": "2029-05-28",
+"n": "Memorial Day"
+},
+{
+"d": "2029-06-19",
+"n": "Juneteenth National Independence Day"
+},
+{
+"d": "2029-07-04",
+"n": "Independence Day"
+},
+{
+"d": "2029-09-03",
+"n": "Labor Day"
+},
+{
+"d": "2029-11-22",
+"n": "Thanksgiving Day"
+},
+{
+"d": "2029-12-25",
+"n": "Christmas Day"
+},
+{
+"d": "2030-01-01",
+"n": "New Year's Day"
+},
+{
+"d": "2030-01-21",
+"n": "Martin Luther King Jr. Day"
+},
+{
+"d": "2030-02-18",
+"n": "Washington's Birthday"
+},
+{
+"d": "2030-04-19",
+"n": "Good Friday"
+},
+{
+"d": "2030-05-27",
+"n": "Memorial Day"
+},
+{
+"d": "2030-06-19",
+"n": "Juneteenth National Independence Day"
+},
+{
+"d": "2030-07-04",
+"n": "Independence Day"
+},
+{
+"d": "2030-09-02",
+"n": "Labor Day"
+},
+{
+"d": "2030-11-28",
+"n": "Thanksgiving Day"
+},
+{
+"d": "2030-12-25",
+"n": "Christmas Day"
+},
+{
+"d": "2031-01-01",
+"n": "New Year's Day"
+},
+{
+"d": "2031-01-20",
+"n": "Martin Luther King Jr. Day"
+},
+{
+"d": "2031-02-17",
+"n": "Washington's Birthday"
+},
+{
+"d": "2031-04-11",
+"n": "Good Friday"
+},
+{
+"d": "2031-05-26",
+"n": "Memorial Day"
+},
+{
+"d": "2031-06-19",
+"n": "Juneteenth National Independence Day"
+},
+{
+"d": "2031-07-04",
+"n": "Independence Day"
+},
+{
+"d": "2031-09-01",
+"n": "Labor Day"
+},
+{
+"d": "2031-11-27",
+"n": "Thanksgiving Day"
+},
+{
+"d": "2031-12-25",
+"n": "Christmas Day"
+},
+{
+"d": "2032-01-01",
+"n": "New Year's Day",
+"e": 1
+},
+{
+"d": "2032-01-19",
+"n": "Martin Luther King Jr. Day",
+"e": 1
+},
+{
+"d": "2032-02-16",
+"n": "Washington's Birthday",
+"e": 1
+},
+{
+"d": "2032-03-26",
+"n": "Good Friday",
+"e": 1
+},
+{
+"d": "2032-05-31",
+"n": "Memorial Day",
+"e": 1
+},
+{
+"d": "2032-06-18",
+"n": "Juneteenth National Independence Day (observed)",
+"e": 1
+},
+{
+"d": "2032-07-05",
+"n": "Independence Day (observed)",
+"e": 1
+},
+{
+"d": "2032-09-06",
+"n": "Labor Day",
+"e": 1
+},
+{
+"d": "2032-11-25",
+"n": "Thanksgiving Day",
+"e": 1
+},
+{
+"d": "2032-12-24",
+"n": "Christmas Day (observed)",
+"e": 1
+},
+{
+"d": "2033-01-17",
+"n": "Martin Luther King Jr. Day",
+"e": 1
+},
+{
+"d": "2033-02-21",
+"n": "Washington's Birthday",
+"e": 1
+},
+{
+"d": "2033-04-15",
+"n": "Good Friday",
+"e": 1
+},
+{
+"d": "2033-05-30",
+"n": "Memorial Day",
+"e": 1
+},
+{
+"d": "2033-06-20",
+"n": "Juneteenth National Independence Day (observed)",
+"e": 1
+},
+{
+"d": "2033-07-04",
+"n": "Independence Day",
+"e": 1
+},
+{
+"d": "2033-09-05",
+"n": "Labor Day",
+"e": 1
+},
+{
+"d": "2033-11-24",
+"n": "Thanksgiving Day",
+"e": 1
+},
+{
+"d": "2033-12-26",
+"n": "Christmas Day (observed)",
+"e": 1
+},
+{
+"d": "2034-01-02",
+"n": "New Year's Day (observed)",
+"e": 1
+},
+{
+"d": "2034-01-16",
+"n": "Martin Luther King Jr. Day",
+"e": 1
+},
+{
+"d": "2034-02-20",
+"n": "Washington's Birthday",
+"e": 1
+},
+{
+"d": "2034-04-07",
+"n": "Good Friday",
+"e": 1
+},
+{
+"d": "2034-05-29",
+"n": "Memorial Day",
+"e": 1
+},
+{
+"d": "2034-06-19",
+"n": "Juneteenth National Independence Day",
+"e": 1
+},
+{
+"d": "2034-07-04",
+"n": "Independence Day",
+"e": 1
+},
+{
+"d": "2034-09-04",
+"n": "Labor Day",
+"e": 1
+},
+{
+"d": "2034-11-23",
+"n": "Thanksgiving Day",
+"e": 1
+},
+{
+"d": "2034-12-25",
+"n": "Christmas Day",
+"e": 1
+},
+{
+"d": "2035-01-01",
+"n": "New Year's Day",
+"e": 1
+},
+{
+"d": "2035-01-15",
+"n": "Martin Luther King Jr. Day",
+"e": 1
+},
+{
+"d": "2035-02-19",
+"n": "Washington's Birthday",
+"e": 1
+},
+{
+"d": "2035-03-23",
+"n": "Good Friday",
+"e": 1
+},
+{
+"d": "2035-05-28",
+"n": "Memorial Day",
+"e": 1
+},
+{
+"d": "2035-06-19",
+"n": "Juneteenth National Independence Day",
+"e": 1
+},
+{
+"d": "2035-07-04",
+"n": "Independence Day",
+"e": 1
+},
+{
+"d": "2035-09-03",
+"n": "Labor Day",
+"e": 1
+},
+{
+"d": "2035-11-22",
+"n": "Thanksgiving Day",
+"e": 1
+},
+{
+"d": "2035-12-25",
+"n": "Christmas Day",
+"e": 1
+}
+]
+},
+{
+"id": "SG",
+"name": "Singapore",
+"flag": "🇸🇬",
+"detail": "Singapore gazetted public holidays",
+"confirmedThrough": 2027,
+"holidays": [
+{
+"d": "2020-01-01",
+"n": "New Year's Day"
+},
+{
+"d": "2020-01-25",
+"n": "Chinese New Year"
+},
+{
+"d": "2020-01-26",
+"n": "Chinese New Year"
+},
+{
+"d": "2020-01-27",
+"n": "Chinese New Year (observed)"
+},
+{
+"d": "2020-04-10",
+"n": "Good Friday"
+},
+{
+"d": "2020-05-01",
+"n": "Labor Day"
+},
+{
+"d": "2020-05-07",
+"n": "Vesak Day"
+},
+{
+"d": "2020-05-24",
+"n": "Eid al-Fitr"
+},
+{
+"d": "2020-05-25",
+"n": "Eid al-Fitr (observed)"
+},
+{
+"d": "2020-07-10",
+"n": "Polling Day"
+},
+{
+"d": "2020-07-31",
+"n": "Eid al-Adha"
+},
+{
+"d": "2020-08-09",
+"n": "National Day"
+},
+{
+"d": "2020-08-10",
+"n": "National Day (observed)"
+},
+{
+"d": "2020-11-14",
+"n": "Diwali"
+},
+{
+"d": "2020-12-25",
+"n": "Christmas Day"
+},
+{
+"d": "2021-01-01",
+"n": "New Year's Day"
+},
+{
+"d": "2021-02-12",
+"n": "Chinese New Year"
+},
+{
+"d": "2021-02-13",
+"n": "Chinese New Year"
+},
+{
+"d": "2021-04-02",
+"n": "Good Friday"
+},
+{
+"d": "2021-05-01",
+"n": "Labor Day"
+},
+{
+"d": "2021-05-13",
+"n": "Eid al-Fitr"
+},
+{
+"d": "2021-05-26",
+"n": "Vesak Day"
+},
+{
+"d": "2021-07-20",
+"n": "Eid al-Adha"
+},
+{
+"d": "2021-08-09",
+"n": "National Day"
+},
+{
+"d": "2021-11-04",
+"n": "Diwali"
+},
+{
+"d": "2021-12-25",
+"n": "Christmas Day"
+},
+{
+"d": "2022-01-01",
+"n": "New Year's Day"
+},
+{
+"d": "2022-02-01",
+"n": "Chinese New Year"
+},
+{
+"d": "2022-02-02",
+"n": "Chinese New Year"
+},
+{
+"d": "2022-04-15",
+"n": "Good Friday"
+},
+{
+"d": "2022-05-01",
+"n": "Labor Day"
+},
+{
+"d": "2022-05-02",
+"n": "Labor Day (observed)"
+},
+{
+"d": "2022-05-03",
+"n": "Eid al-Fitr"
+},
+{
+"d": "2022-05-15",
+"n": "Vesak Day"
+},
+{
+"d": "2022-05-16",
+"n": "Vesak Day (observed)"
+},
+{
+"d": "2022-07-10",
+"n": "Eid al-Adha"
+},
+{
+"d": "2022-07-11",
+"n": "Eid al-Adha (observed)"
+},
+{
+"d": "2022-08-09",
+"n": "National Day"
+},
+{
+"d": "2022-10-24",
+"n": "Diwali"
+},
+{
+"d": "2022-12-25",
+"n": "Christmas Day"
+},
+{
+"d": "2022-12-26",
+"n": "Christmas Day (observed)"
+},
+{
+"d": "2023-01-01",
+"n": "New Year's Day"
+},
+{
+"d": "2023-01-02",
+"n": "New Year's Day (observed)"
+},
+{
+"d": "2023-01-22",
+"n": "Chinese New Year"
+},
+{
+"d": "2023-01-23",
+"n": "Chinese New Year"
+},
+{
+"d": "2023-01-24",
+"n": "Chinese New Year (observed)"
+},
+{
+"d": "2023-04-07",
+"n": "Good Friday"
+},
+{
+"d": "2023-04-22",
+"n": "Eid al-Fitr"
+},
+{
+"d": "2023-05-01",
+"n": "Labor Day"
+},
+{
+"d": "2023-06-02",
+"n": "Vesak Day"
+},
+{
+"d": "2023-06-29",
+"n": "Eid al-Adha"
+},
+{
+"d": "2023-08-09",
+"n": "National Day"
+},
+{
+"d": "2023-09-01",
+"n": "Polling Day"
+},
+{
+"d": "2023-11-12",
+"n": "Diwali"
+},
+{
+"d": "2023-11-13",
+"n": "Diwali (observed)"
+},
+{
+"d": "2023-12-25",
+"n": "Christmas Day"
+},
+{
+"d": "2024-01-01",
+"n": "New Year's Day"
+},
+{
+"d": "2024-02-10",
+"n": "Chinese New Year"
+},
+{
+"d": "2024-02-11",
+"n": "Chinese New Year"
+},
+{
+"d": "2024-02-12",
+"n": "Chinese New Year (observed)"
+},
+{
+"d": "2024-03-29",
+"n": "Good Friday"
+},
+{
+"d": "2024-04-10",
+"n": "Eid al-Fitr"
+},
+{
+"d": "2024-05-01",
+"n": "Labor Day"
+},
+{
+"d": "2024-05-22",
+"n": "Vesak Day"
+},
+{
+"d": "2024-06-17",
+"n": "Eid al-Adha"
+},
+{
+"d": "2024-08-09",
+"n": "National Day"
+},
+{
+"d": "2024-10-31",
+"n": "Diwali"
+},
+{
+"d": "2024-12-25",
+"n": "Christmas Day"
+},
+{
+"d": "2025-01-01",
+"n": "New Year's Day"
+},
+{
+"d": "2025-01-29",
+"n": "Chinese New Year"
+},
+{
+"d": "2025-01-30",
+"n": "Chinese New Year"
+},
+{
+"d": "2025-03-31",
+"n": "Eid al-Fitr"
+},
+{
+"d": "2025-04-18",
+"n": "Good Friday"
+},
+{
+"d": "2025-05-01",
+"n": "Labor Day"
+},
+{
+"d": "2025-05-03",
+"n": "Polling Day"
+},
+{
+"d": "2025-05-12",
+"n": "Vesak Day"
+},
+{
+"d": "2025-06-07",
+"n": "Eid al-Adha"
+},
+{
+"d": "2025-08-09",
+"n": "National Day"
+},
+{
+"d": "2025-10-20",
+"n": "Diwali"
+},
+{
+"d": "2025-12-25",
+"n": "Christmas Day"
+},
+{
+"d": "2026-01-01",
+"n": "New Year's Day"
+},
+{
+"d": "2026-02-17",
+"n": "Chinese New Year"
+},
+{
+"d": "2026-02-18",
+"n": "Chinese New Year"
+},
+{
+"d": "2026-03-21",
+"n": "Eid al-Fitr"
+},
+{
+"d": "2026-04-03",
+"n": "Good Friday"
+},
+{
+"d": "2026-05-01",
+"n": "Labor Day"
+},
+{
+"d": "2026-05-27",
+"n": "Eid al-Adha"
+},
+{
+"d": "2026-05-31",
+"n": "Vesak Day"
+},
+{
+"d": "2026-06-01",
+"n": "Vesak Day (observed)"
+},
+{
+"d": "2026-08-09",
+"n": "National Day"
+},
+{
+"d": "2026-08-10",
+"n": "National Day (observed)"
+},
+{
+"d": "2026-11-08",
+"n": "Diwali"
+},
+{
+"d": "2026-11-09",
+"n": "Diwali (observed)"
+},
+{
+"d": "2026-12-25",
+"n": "Christmas Day"
+},
+{
+"d": "2027-01-01",
+"n": "New Year's Day"
+},
+{
+"d": "2027-02-06",
+"n": "Chinese New Year"
+},
+{
+"d": "2027-02-07",
+"n": "Chinese New Year"
+},
+{
+"d": "2027-02-08",
+"n": "Chinese New Year (observed)"
+},
+{
+"d": "2027-03-10",
+"n": "Eid al-Fitr"
+},
+{
+"d": "2027-03-26",
+"n": "Good Friday"
+},
+{
+"d": "2027-05-01",
+"n": "Labor Day"
+},
+{
+"d": "2027-05-17",
+"n": "Eid al-Adha"
+},
+{
+"d": "2027-05-20",
+"n": "Vesak Day"
+},
+{
+"d": "2027-08-09",
+"n": "National Day"
+},
+{
+"d": "2027-10-28",
+"n": "Diwali"
+},
+{
+"d": "2027-12-25",
+"n": "Christmas Day"
+},
+{
+"d": "2028-01-01",
+"n": "New Year's Day",
+"e": 1
+},
+{
+"d": "2028-01-26",
+"n": "Chinese New Year",
+"e": 1
+},
+{
+"d": "2028-01-27",
+"n": "Chinese New Year",
+"e": 1
+},
+{
+"d": "2028-02-27",
+"n": "Eid al-Fitr",
+"e": 1
+},
+{
+"d": "2028-02-28",
+"n": "Eid al-Fitr (observed, estimated)",
+"e": 1
+},
+{
+"d": "2028-04-14",
+"n": "Good Friday",
+"e": 1
+},
+{
+"d": "2028-05-01",
+"n": "Labor Day",
+"e": 1
+},
+{
+"d": "2028-05-05",
+"n": "Eid al-Adha",
+"e": 1
+},
+{
+"d": "2028-05-09",
+"n": "Vesak Day",
+"e": 1
+},
+{
+"d": "2028-08-09",
+"n": "National Day",
+"e": 1
+},
+{
+"d": "2028-11-15",
+"n": "Diwali",
+"e": 1
+},
+{
+"d": "2028-12-25",
+"n": "Christmas Day",
+"e": 1
+},
+{
+"d": "2029-01-01",
+"n": "New Year's Day",
+"e": 1
+},
+{
+"d": "2029-02-13",
+"n": "Chinese New Year",
+"e": 1
+},
+{
+"d": "2029-02-14",
+"n": "Chinese New Year",
+"e": 1
+},
+{
+"d": "2029-02-15",
+"n": "Eid al-Fitr",
+"e": 1
+},
+{
+"d": "2029-03-30",
+"n": "Good Friday",
+"e": 1
+},
+{
+"d": "2029-04-25",
+"n": "Eid al-Adha",
+"e": 1
+},
+{
+"d": "2029-05-01",
+"n": "Labor Day",
+"e": 1
+},
+{
+"d": "2029-05-27",
+"n": "Vesak Day",
+"e": 1
+},
+{
+"d": "2029-05-28",
+"n": "Vesak Day (observed, estimated)",
+"e": 1
+},
+{
+"d": "2029-08-09",
+"n": "National Day",
+"e": 1
+},
+{
+"d": "2029-11-05",
+"n": "Diwali",
+"e": 1
+},
+{
+"d": "2029-12-25",
+"n": "Christmas Day",
+"e": 1
+},
+{
+"d": "2030-01-01",
+"n": "New Year's Day",
+"e": 1
+},
+{
+"d": "2030-02-03",
+"n": "Chinese New Year",
+"e": 1
+},
+{
+"d": "2030-02-04",
+"n": "Chinese New Year; Eid al-Fitr",
+"e": 1
+},
+{
+"d": "2030-02-05",
+"n": "Chinese New Year (observed, estimated)",
+"e": 1
+},
+{
+"d": "2030-04-14",
+"n": "Eid al-Adha",
+"e": 1
+},
+{
+"d": "2030-04-15",
+"n": "Eid al-Adha (observed, estimated)",
+"e": 1
+},
+{
+"d": "2030-04-19",
+"n": "Good Friday",
+"e": 1
+},
+{
+"d": "2030-05-01",
+"n": "Labor Day",
+"e": 1
+},
+{
+"d": "2030-05-16",
+"n": "Vesak Day",
+"e": 1
+},
+{
+"d": "2030-08-09",
+"n": "National Day",
+"e": 1
+},
+{
+"d": "2030-10-26",
+"n": "Diwali",
+"e": 1
+},
+{
+"d": "2030-12-25",
+"n": "Christmas Day",
+"e": 1
+},
+{
+"d": "2031-01-01",
+"n": "New Year's Day",
+"e": 1
+},
+{
+"d": "2031-01-23",
+"n": "Chinese New Year",
+"e": 1
+},
+{
+"d": "2031-01-24",
+"n": "Chinese New Year",
+"e": 1
+},
+{
+"d": "2031-01-25",
+"n": "Eid al-Fitr",
+"e": 1
+},
+{
+"d": "2031-04-03",
+"n": "Eid al-Adha",
+"e": 1
+},
+{
+"d": "2031-04-11",
+"n": "Good Friday",
+"e": 1
+},
+{
+"d": "2031-05-01",
+"n": "Labor Day",
+"e": 1
+},
+{
+"d": "2031-06-04",
+"n": "Vesak Day",
+"e": 1
+},
+{
+"d": "2031-08-09",
+"n": "National Day",
+"e": 1
+},
+{
+"d": "2031-11-14",
+"n": "Diwali",
+"e": 1
+},
+{
+"d": "2031-12-25",
+"n": "Christmas Day",
+"e": 1
+},
+{
+"d": "2032-01-01",
+"n": "New Year's Day",
+"e": 1
+},
+{
+"d": "2032-01-14",
+"n": "Eid al-Fitr",
+"e": 1
+},
+{
+"d": "2032-02-11",
+"n": "Chinese New Year",
+"e": 1
+},
+{
+"d": "2032-02-12",
+"n": "Chinese New Year",
+"e": 1
+},
+{
+"d": "2032-03-22",
+"n": "Eid al-Adha",
+"e": 1
+},
+{
+"d": "2032-03-26",
+"n": "Good Friday",
+"e": 1
+},
+{
+"d": "2032-05-01",
+"n": "Labor Day",
+"e": 1
+},
+{
+"d": "2032-05-23",
+"n": "Vesak Day",
+"e": 1
+},
+{
+"d": "2032-05-24",
+"n": "Vesak Day (observed, estimated)",
+"e": 1
+},
+{
+"d": "2032-08-09",
+"n": "National Day",
+"e": 1
+},
+{
+"d": "2032-11-02",
+"n": "Diwali",
+"e": 1
+},
+{
+"d": "2032-12-25",
+"n": "Christmas Day",
+"e": 1
+},
+{
+"d": "2033-01-01",
+"n": "New Year's Day",
+"e": 1
+},
+{
+"d": "2033-01-03",
+"n": "Eid al-Fitr",
+"e": 1
+},
+{
+"d": "2033-01-31",
+"n": "Chinese New Year",
+"e": 1
+},
+{
+"d": "2033-02-01",
+"n": "Chinese New Year",
+"e": 1
+},
+{
+"d": "2033-03-12",
+"n": "Eid al-Adha",
+"e": 1
+},
+{
+"d": "2033-04-15",
+"n": "Good Friday",
+"e": 1
+},
+{
+"d": "2033-05-01",
+"n": "Labor Day",
+"e": 1
+},
+{
+"d": "2033-05-02",
+"n": "Labor Day (observed)",
+"e": 1
+},
+{
+"d": "2033-05-13",
+"n": "Vesak Day",
+"e": 1
+},
+{
+"d": "2033-08-09",
+"n": "National Day",
+"e": 1
+},
+{
+"d": "2033-10-22",
+"n": "Diwali",
+"e": 1
+},
+{
+"d": "2033-12-23",
+"n": "Eid al-Fitr",
+"e": 1
+},
+{
+"d": "2033-12-25",
+"n": "Christmas Day",
+"e": 1
+},
+{
+"d": "2033-12-26",
+"n": "Christmas Day (observed)",
+"e": 1
+},
+{
+"d": "2034-01-01",
+"n": "New Year's Day",
+"e": 1
+},
+{
+"d": "2034-01-02",
+"n": "New Year's Day (observed)",
+"e": 1
+},
+{
+"d": "2034-02-19",
+"n": "Chinese New Year",
+"e": 1
+},
+{
+"d": "2034-02-20",
+"n": "Chinese New Year",
+"e": 1
+},
+{
+"d": "2034-02-21",
+"n": "Chinese New Year (observed, estimated)",
+"e": 1
+},
+{
+"d": "2034-03-01",
+"n": "Eid al-Adha",
+"e": 1
+},
+{
+"d": "2034-04-07",
+"n": "Good Friday",
+"e": 1
+},
+{
+"d": "2034-05-01",
+"n": "Labor Day",
+"e": 1
+},
+{
+"d": "2034-06-01",
+"n": "Vesak Day",
+"e": 1
+},
+{
+"d": "2034-08-09",
+"n": "National Day",
+"e": 1
+},
+{
+"d": "2034-11-10",
+"n": "Diwali",
+"e": 1
+},
+{
+"d": "2034-12-12",
+"n": "Eid al-Fitr",
+"e": 1
+},
+{
+"d": "2034-12-25",
+"n": "Christmas Day",
+"e": 1
+},
+{
+"d": "2035-01-01",
+"n": "New Year's Day",
+"e": 1
+},
+{
+"d": "2035-02-08",
+"n": "Chinese New Year",
+"e": 1
+},
+{
+"d": "2035-02-09",
+"n": "Chinese New Year",
+"e": 1
+},
+{
+"d": "2035-02-19",
+"n": "Eid al-Adha",
+"e": 1
+},
+{
+"d": "2035-03-23",
+"n": "Good Friday",
+"e": 1
+},
+{
+"d": "2035-05-01",
+"n": "Labor Day",
+"e": 1
+},
+{
+"d": "2035-05-22",
+"n": "Vesak Day",
+"e": 1
+},
+{
+"d": "2035-08-09",
+"n": "National Day",
+"e": 1
+},
+{
+"d": "2035-10-30",
+"n": "Diwali",
+"e": 1
+},
+{
+"d": "2035-12-01",
+"n": "Eid al-Fitr",
+"e": 1
+},
+{
+"d": "2035-12-25",
+"n": "Christmas Day",
+"e": 1
+}
+]
+},
+{
+"id": "PH",
+"name": "Philippines",
+"flag": "🇵🇭",
+"detail": "Regular holidays + special non-working days",
+"confirmedThrough": 2027,
+"holidays": [
+{
+"d": "2020-01-01",
+"n": "New Year's Day"
+},
+{
+"d": "2020-01-25",
+"n": "Chinese New Year"
+},
+{
+"d": "2020-02-25",
+"n": "EDSA People Power Revolution Anniversary"
+},
+{
+"d": "2020-04-09",
+"n": "Day of Valor; Maundy Thursday"
+},
+{
+"d": "2020-04-10",
+"n": "Good Friday"
+},
+{
+"d": "2020-04-11",
+"n": "Black Saturday"
+},
+{
+"d": "2020-05-01",
+"n": "Labor Day"
+},
+{
+"d": "2020-05-25",
+"n": "Eid al-Fitr"
+},
+{
+"d": "2020-06-12",
+"n": "Independence Day"
+},
+{
+"d": "2020-07-31",
+"n": "Eid al-Adha"
+},
+{
+"d": "2020-08-21",
+"n": "Ninoy Aquino Day"
+},
+{
+"d": "2020-08-31",
+"n": "National Heroes Day"
+},
+{
+"d": "2020-11-01",
+"n": "All Saints' Day"
+},
+{
+"d": "2020-11-02",
+"n": "Additional special (non-working) day"
+},
+{
+"d": "2020-11-30",
+"n": "Bonifacio Day"
+},
+{
+"d": "2020-12-08",
+"n": "Immaculate Conception"
+},
+{
+"d": "2020-12-24",
+"n": "Additional special (non-working) day"
+},
+{
+"d": "2020-12-25",
+"n": "Christmas Day"
+},
+{
+"d": "2020-12-30",
+"n": "Rizal Day"
+},
+{
+"d": "2020-12-31",
+"n": "New Year's Eve"
+},
+{
+"d": "2021-01-01",
+"n": "New Year's Day"
+},
+{
+"d": "2021-02-12",
+"n": "Chinese New Year"
+},
+{
+"d": "2021-02-25",
+"n": "EDSA People Power Revolution Anniversary"
+},
+{
+"d": "2021-04-01",
+"n": "Maundy Thursday"
+},
+{
+"d": "2021-04-02",
+"n": "Good Friday"
+},
+{
+"d": "2021-04-03",
+"n": "Black Saturday"
+},
+{
+"d": "2021-04-09",
+"n": "Day of Valor"
+},
+{
+"d": "2021-05-01",
+"n": "Labor Day"
+},
+{
+"d": "2021-05-13",
+"n": "Eid al-Fitr"
+},
+{
+"d": "2021-06-12",
+"n": "Independence Day"
+},
+{
+"d": "2021-07-20",
+"n": "Eid al-Adha"
+},
+{
+"d": "2021-08-21",
+"n": "Ninoy Aquino Day"
+},
+{
+"d": "2021-08-30",
+"n": "National Heroes Day"
+},
+{
+"d": "2021-11-01",
+"n": "All Saints' Day"
+},
+{
+"d": "2021-11-30",
+"n": "Bonifacio Day"
+},
+{
+"d": "2021-12-08",
+"n": "Immaculate Conception"
+},
+{
+"d": "2021-12-25",
+"n": "Christmas Day"
+},
+{
+"d": "2021-12-30",
+"n": "Rizal Day"
+},
+{
+"d": "2022-01-01",
+"n": "New Year's Day"
+},
+{
+"d": "2022-02-01",
+"n": "Chinese New Year"
+},
+{
+"d": "2022-02-25",
+"n": "EDSA People Power Revolution Anniversary"
+},
+{
+"d": "2022-04-09",
+"n": "Day of Valor"
+},
+{
+"d": "2022-04-14",
+"n": "Maundy Thursday"
+},
+{
+"d": "2022-04-15",
+"n": "Good Friday"
+},
+{
+"d": "2022-04-16",
+"n": "Black Saturday"
+},
+{
+"d": "2022-05-01",
+"n": "Labor Day"
+},
+{
+"d": "2022-05-03",
+"n": "Eid al-Fitr"
+},
+{
+"d": "2022-05-09",
+"n": "Elections special (non-working) day"
+},
+{
+"d": "2022-06-12",
+"n": "Independence Day"
+},
+{
+"d": "2022-07-09",
+"n": "Eid al-Adha"
+},
+{
+"d": "2022-08-21",
+"n": "Ninoy Aquino Day"
+},
+{
+"d": "2022-08-29",
+"n": "National Heroes Day"
+},
+{
+"d": "2022-10-31",
+"n": "Additional special (non-working) day"
+},
+{
+"d": "2022-11-01",
+"n": "All Saints' Day"
+},
+{
+"d": "2022-11-30",
+"n": "Bonifacio Day"
+},
+{
+"d": "2022-12-08",
+"n": "Immaculate Conception"
+},
+{
+"d": "2022-12-25",
+"n": "Christmas Day"
+},
+{
+"d": "2022-12-30",
+"n": "Rizal Day"
+},
+{
+"d": "2023-01-01",
+"n": "New Year's Day"
+},
+{
+"d": "2023-01-02",
+"n": "Additional special (non-working) day"
+},
+{
+"d": "2023-02-24",
+"n": "EDSA People Power Revolution Anniversary"
+},
+{
+"d": "2023-04-06",
+"n": "Maundy Thursday"
+},
+{
+"d": "2023-04-07",
+"n": "Good Friday"
+},
+{
+"d": "2023-04-08",
+"n": "Black Saturday"
+},
+{
+"d": "2023-04-10",
+"n": "Day of Valor"
+},
+{
+"d": "2023-04-21",
+"n": "Eid al-Fitr"
+},
+{
+"d": "2023-05-01",
+"n": "Labor Day"
+},
+{
+"d": "2023-06-12",
+"n": "Independence Day"
+},
+{
+"d": "2023-06-28",
+"n": "Eid al-Adha"
+},
+{
+"d": "2023-08-21",
+"n": "Ninoy Aquino Day"
+},
+{
+"d": "2023-08-28",
+"n": "National Heroes Day"
+},
+{
+"d": "2023-10-30",
+"n": "Elections special (non-working) day"
+},
+{
+"d": "2023-11-01",
+"n": "All Saints' Day"
+},
+{
+"d": "2023-11-02",
+"n": "Additional special (non-working) day"
+},
+{
+"d": "2023-11-27",
+"n": "Bonifacio Day"
+},
+{
+"d": "2023-12-08",
+"n": "Immaculate Conception"
+},
+{
+"d": "2023-12-25",
+"n": "Christmas Day"
+},
+{
+"d": "2023-12-26",
+"n": "Additional special (non-working) day"
+},
+{
+"d": "2023-12-30",
+"n": "Rizal Day"
+},
+{
+"d": "2023-12-31",
+"n": "New Year's Eve"
+},
+{
+"d": "2024-01-01",
+"n": "New Year's Day"
+},
+{
+"d": "2024-02-09",
+"n": "Additional special (non-working) day"
+},
+{
+"d": "2024-02-10",
+"n": "Chinese New Year"
+},
+{
+"d": "2024-03-28",
+"n": "Maundy Thursday"
+},
+{
+"d": "2024-03-29",
+"n": "Good Friday"
+},
+{
+"d": "2024-03-30",
+"n": "Black Saturday"
+},
+{
+"d": "2024-04-09",
+"n": "Day of Valor"
+},
+{
+"d": "2024-04-10",
+"n": "Eid al-Fitr"
+},
+{
+"d": "2024-05-01",
+"n": "Labor Day"
+},
+{
+"d": "2024-06-12",
+"n": "Independence Day"
+},
+{
+"d": "2024-06-17",
+"n": "Eid al-Adha"
+},
+{
+"d": "2024-08-23",
+"n": "Ninoy Aquino Day"
+},
+{
+"d": "2024-08-26",
+"n": "National Heroes Day"
+},
+{
+"d": "2024-11-01",
+"n": "All Saints' Day"
+},
+{
+"d": "2024-11-02",
+"n": "Additional special (non-working) day"
+},
+{
+"d": "2024-11-30",
+"n": "Bonifacio Day"
+},
+{
+"d": "2024-12-08",
+"n": "Immaculate Conception"
+},
+{
+"d": "2024-12-24",
+"n": "Additional special (non-working) day"
+},
+{
+"d": "2024-12-25",
+"n": "Christmas Day"
+},
+{
+"d": "2024-12-30",
+"n": "Rizal Day"
+},
+{
+"d": "2024-12-31",
+"n": "New Year's Eve"
+},
+{
+"d": "2025-01-01",
+"n": "New Year's Day"
+},
+{
+"d": "2025-01-29",
+"n": "Chinese New Year"
+},
+{
+"d": "2025-04-01",
+"n": "Eid al-Fitr"
+},
+{
+"d": "2025-04-09",
+"n": "Day of Valor"
+},
+{
+"d": "2025-04-17",
+"n": "Maundy Thursday"
+},
+{
+"d": "2025-04-18",
+"n": "Good Friday"
+},
+{
+"d": "2025-04-19",
+"n": "Black Saturday"
+},
+{
+"d": "2025-05-01",
+"n": "Labor Day"
+},
+{
+"d": "2025-05-12",
+"n": "Elections special (non-working) day"
+},
+{
+"d": "2025-06-06",
+"n": "Eid al-Adha"
+},
+{
+"d": "2025-06-12",
+"n": "Independence Day"
+},
+{
+"d": "2025-07-27",
+"n": "Additional special (non-working) day"
+},
+{
+"d": "2025-08-21",
+"n": "Ninoy Aquino Day"
+},
+{
+"d": "2025-08-25",
+"n": "National Heroes Day"
+},
+{
+"d": "2025-10-31",
+"n": "All Saints' Eve"
+},
+{
+"d": "2025-11-01",
+"n": "All Saints' Day"
+},
+{
+"d": "2025-11-30",
+"n": "Bonifacio Day"
+},
+{
+"d": "2025-12-08",
+"n": "Immaculate Conception"
+},
+{
+"d": "2025-12-24",
+"n": "Christmas Eve"
+},
+{
+"d": "2025-12-25",
+"n": "Christmas Day"
+},
+{
+"d": "2025-12-30",
+"n": "Rizal Day"
+},
+{
+"d": "2025-12-31",
+"n": "New Year's Eve"
+},
+{
+"d": "2026-01-01",
+"n": "New Year's Day"
+},
+{
+"d": "2026-02-17",
+"n": "Chinese New Year"
+},
+{
+"d": "2026-03-20",
+"n": "Eid al-Fitr"
+},
+{
+"d": "2026-04-02",
+"n": "Maundy Thursday"
+},
+{
+"d": "2026-04-03",
+"n": "Good Friday"
+},
+{
+"d": "2026-04-04",
+"n": "Black Saturday"
+},
+{
+"d": "2026-04-09",
+"n": "Day of Valor"
+},
+{
+"d": "2026-05-01",
+"n": "Labor Day"
+},
+{
+"d": "2026-05-27",
+"n": "Eid al-Adha"
+},
+{
+"d": "2026-06-12",
+"n": "Independence Day"
+},
+{
+"d": "2026-08-21",
+"n": "Ninoy Aquino Day"
+},
+{
+"d": "2026-08-31",
+"n": "National Heroes Day"
+},
+{
+"d": "2026-11-01",
+"n": "All Saints' Day"
+},
+{
+"d": "2026-11-02",
+"n": "All Souls' Day"
+},
+{
+"d": "2026-11-30",
+"n": "Bonifacio Day"
+},
+{
+"d": "2026-12-08",
+"n": "Immaculate Conception"
+},
+{
+"d": "2026-12-24",
+"n": "Christmas Eve"
+},
+{
+"d": "2026-12-25",
+"n": "Christmas Day"
+},
+{
+"d": "2026-12-30",
+"n": "Rizal Day"
+},
+{
+"d": "2026-12-31",
+"n": "New Year's Eve"
+},
+{
+"d": "2027-01-01",
+"n": "New Year's Day"
+},
+{
+"d": "2027-02-06",
+"n": "Chinese New Year"
+},
+{
+"d": "2027-03-10",
+"n": "Eid'l Fitr (estimated, pending proclamation)",
+"e": 1
+},
+{
+"d": "2027-03-25",
+"n": "Maundy Thursday"
+},
+{
+"d": "2027-03-26",
+"n": "Good Friday"
+},
+{
+"d": "2027-03-27",
+"n": "Black Saturday"
+},
+{
+"d": "2027-04-09",
+"n": "Day of Valor"
+},
+{
+"d": "2027-05-01",
+"n": "Labor Day"
+},
+{
+"d": "2027-05-17",
+"n": "Eid'l Adha (estimated, pending proclamation)",
+"e": 1
+},
+{
+"d": "2027-06-12",
+"n": "Independence Day"
+},
+{
+"d": "2027-08-21",
+"n": "Ninoy Aquino Day"
+},
+{
+"d": "2027-08-30",
+"n": "National Heroes Day"
+},
+{
+"d": "2027-11-01",
+"n": "All Saints' Day"
+},
+{
+"d": "2027-11-02",
+"n": "All Souls' Day"
+},
+{
+"d": "2027-11-30",
+"n": "Bonifacio Day"
+},
+{
+"d": "2027-12-08",
+"n": "Immaculate Conception"
+},
+{
+"d": "2027-12-24",
+"n": "Christmas Eve"
+},
+{
+"d": "2027-12-25",
+"n": "Christmas Day"
+},
+{
+"d": "2027-12-30",
+"n": "Rizal Day"
+},
+{
+"d": "2027-12-31",
+"n": "New Year's Eve"
+},
+{
+"d": "2028-01-01",
+"n": "New Year's Day",
+"e": 1
+},
+{
+"d": "2028-01-26",
+"n": "Chinese New Year",
+"e": 1
+},
+{
+"d": "2028-02-26",
+"n": "Eid al-Fitr",
+"e": 1
+},
+{
+"d": "2028-04-09",
+"n": "Day of Valor",
+"e": 1
+},
+{
+"d": "2028-04-13",
+"n": "Maundy Thursday",
+"e": 1
+},
+{
+"d": "2028-04-14",
+"n": "Good Friday",
+"e": 1
+},
+{
+"d": "2028-04-15",
+"n": "Black Saturday",
+"e": 1
+},
+{
+"d": "2028-05-01",
+"n": "Labor Day",
+"e": 1
+},
+{
+"d": "2028-05-05",
+"n": "Eid al-Adha",
+"e": 1
+},
+{
+"d": "2028-06-12",
+"n": "Independence Day",
+"e": 1
+},
+{
+"d": "2028-08-21",
+"n": "Ninoy Aquino Day",
+"e": 1
+},
+{
+"d": "2028-08-28",
+"n": "National Heroes Day",
+"e": 1
+},
+{
+"d": "2028-11-01",
+"n": "All Saints' Day",
+"e": 1
+},
+{
+"d": "2028-11-30",
+"n": "Bonifacio Day",
+"e": 1
+},
+{
+"d": "2028-12-08",
+"n": "Immaculate Conception",
+"e": 1
+},
+{
+"d": "2028-12-25",
+"n": "Christmas Day",
+"e": 1
+},
+{
+"d": "2028-12-30",
+"n": "Rizal Day",
+"e": 1
+},
+{
+"d": "2028-12-31",
+"n": "New Year's Eve",
+"e": 1
+},
+{
+"d": "2029-01-01",
+"n": "New Year's Day",
+"e": 1
+},
+{
+"d": "2029-02-13",
+"n": "Chinese New Year",
+"e": 1
+},
+{
+"d": "2029-02-14",
+"n": "Eid al-Fitr",
+"e": 1
+},
+{
+"d": "2029-03-29",
+"n": "Maundy Thursday",
+"e": 1
+},
+{
+"d": "2029-03-30",
+"n": "Good Friday",
+"e": 1
+},
+{
+"d": "2029-03-31",
+"n": "Black Saturday",
+"e": 1
+},
+{
+"d": "2029-04-09",
+"n": "Day of Valor",
+"e": 1
+},
+{
+"d": "2029-04-24",
+"n": "Eid al-Adha",
+"e": 1
+},
+{
+"d": "2029-05-01",
+"n": "Labor Day",
+"e": 1
+},
+{
+"d": "2029-06-12",
+"n": "Independence Day",
+"e": 1
+},
+{
+"d": "2029-08-21",
+"n": "Ninoy Aquino Day",
+"e": 1
+},
+{
+"d": "2029-08-27",
+"n": "National Heroes Day",
+"e": 1
+},
+{
+"d": "2029-11-01",
+"n": "All Saints' Day",
+"e": 1
+},
+{
+"d": "2029-11-30",
+"n": "Bonifacio Day",
+"e": 1
+},
+{
+"d": "2029-12-08",
+"n": "Immaculate Conception",
+"e": 1
+},
+{
+"d": "2029-12-25",
+"n": "Christmas Day",
+"e": 1
+},
+{
+"d": "2029-12-30",
+"n": "Rizal Day",
+"e": 1
+},
+{
+"d": "2029-12-31",
+"n": "New Year's Eve",
+"e": 1
+},
+{
+"d": "2030-01-01",
+"n": "New Year's Day",
+"e": 1
+},
+{
+"d": "2030-02-03",
+"n": "Chinese New Year",
+"e": 1
+},
+{
+"d": "2030-02-04",
+"n": "Eid al-Fitr",
+"e": 1
+},
+{
+"d": "2030-04-09",
+"n": "Day of Valor",
+"e": 1
+},
+{
+"d": "2030-04-13",
+"n": "Eid al-Adha",
+"e": 1
+},
+{
+"d": "2030-04-18",
+"n": "Maundy Thursday",
+"e": 1
+},
+{
+"d": "2030-04-19",
+"n": "Good Friday",
+"e": 1
+},
+{
+"d": "2030-04-20",
+"n": "Black Saturday",
+"e": 1
+},
+{
+"d": "2030-05-01",
+"n": "Labor Day",
+"e": 1
+},
+{
+"d": "2030-06-12",
+"n": "Independence Day",
+"e": 1
+},
+{
+"d": "2030-08-21",
+"n": "Ninoy Aquino Day",
+"e": 1
+},
+{
+"d": "2030-08-26",
+"n": "National Heroes Day",
+"e": 1
+},
+{
+"d": "2030-11-01",
+"n": "All Saints' Day",
+"e": 1
+},
+{
+"d": "2030-11-30",
+"n": "Bonifacio Day",
+"e": 1
+},
+{
+"d": "2030-12-08",
+"n": "Immaculate Conception",
+"e": 1
+},
+{
+"d": "2030-12-25",
+"n": "Christmas Day",
+"e": 1
+},
+{
+"d": "2030-12-30",
+"n": "Rizal Day",
+"e": 1
+},
+{
+"d": "2030-12-31",
+"n": "New Year's Eve",
+"e": 1
+},
+{
+"d": "2031-01-01",
+"n": "New Year's Day",
+"e": 1
+},
+{
+"d": "2031-01-23",
+"n": "Chinese New Year",
+"e": 1
+},
+{
+"d": "2031-01-24",
+"n": "Eid al-Fitr",
+"e": 1
+},
+{
+"d": "2031-04-02",
+"n": "Eid al-Adha",
+"e": 1
+},
+{
+"d": "2031-04-09",
+"n": "Day of Valor",
+"e": 1
+},
+{
+"d": "2031-04-10",
+"n": "Maundy Thursday",
+"e": 1
+},
+{
+"d": "2031-04-11",
+"n": "Good Friday",
+"e": 1
+},
+{
+"d": "2031-04-12",
+"n": "Black Saturday",
+"e": 1
+},
+{
+"d": "2031-05-01",
+"n": "Labor Day",
+"e": 1
+},
+{
+"d": "2031-06-12",
+"n": "Independence Day",
+"e": 1
+},
+{
+"d": "2031-08-21",
+"n": "Ninoy Aquino Day",
+"e": 1
+},
+{
+"d": "2031-08-25",
+"n": "National Heroes Day",
+"e": 1
+},
+{
+"d": "2031-11-01",
+"n": "All Saints' Day",
+"e": 1
+},
+{
+"d": "2031-11-30",
+"n": "Bonifacio Day",
+"e": 1
+},
+{
+"d": "2031-12-08",
+"n": "Immaculate Conception",
+"e": 1
+},
+{
+"d": "2031-12-25",
+"n": "Christmas Day",
+"e": 1
+},
+{
+"d": "2031-12-30",
+"n": "Rizal Day",
+"e": 1
+},
+{
+"d": "2031-12-31",
+"n": "New Year's Eve",
+"e": 1
+},
+{
+"d": "2032-01-01",
+"n": "New Year's Day",
+"e": 1
+},
+{
+"d": "2032-01-14",
+"n": "Eid al-Fitr",
+"e": 1
+},
+{
+"d": "2032-02-11",
+"n": "Chinese New Year",
+"e": 1
+},
+{
+"d": "2032-03-22",
+"n": "Eid al-Adha",
+"e": 1
+},
+{
+"d": "2032-03-25",
+"n": "Maundy Thursday",
+"e": 1
+},
+{
+"d": "2032-03-26",
+"n": "Good Friday",
+"e": 1
+},
+{
+"d": "2032-03-27",
+"n": "Black Saturday",
+"e": 1
+},
+{
+"d": "2032-04-09",
+"n": "Day of Valor",
+"e": 1
+},
+{
+"d": "2032-05-01",
+"n": "Labor Day",
+"e": 1
+},
+{
+"d": "2032-06-12",
+"n": "Independence Day",
+"e": 1
+},
+{
+"d": "2032-08-21",
+"n": "Ninoy Aquino Day",
+"e": 1
+},
+{
+"d": "2032-08-30",
+"n": "National Heroes Day",
+"e": 1
+},
+{
+"d": "2032-11-01",
+"n": "All Saints' Day",
+"e": 1
+},
+{
+"d": "2032-11-30",
+"n": "Bonifacio Day",
+"e": 1
+},
+{
+"d": "2032-12-08",
+"n": "Immaculate Conception",
+"e": 1
+},
+{
+"d": "2032-12-25",
+"n": "Christmas Day",
+"e": 1
+},
+{
+"d": "2032-12-30",
+"n": "Rizal Day",
+"e": 1
+},
+{
+"d": "2032-12-31",
+"n": "New Year's Eve",
+"e": 1
+},
+{
+"d": "2033-01-01",
+"n": "New Year's Day",
+"e": 1
+},
+{
+"d": "2033-01-02",
+"n": "Eid al-Fitr",
+"e": 1
+},
+{
+"d": "2033-01-31",
+"n": "Chinese New Year",
+"e": 1
+},
+{
+"d": "2033-03-11",
+"n": "Eid al-Adha",
+"e": 1
+},
+{
+"d": "2033-04-09",
+"n": "Day of Valor",
+"e": 1
+},
+{
+"d": "2033-04-14",
+"n": "Maundy Thursday",
+"e": 1
+},
+{
+"d": "2033-04-15",
+"n": "Good Friday",
+"e": 1
+},
+{
+"d": "2033-04-16",
+"n": "Black Saturday",
+"e": 1
+},
+{
+"d": "2033-05-01",
+"n": "Labor Day",
+"e": 1
+},
+{
+"d": "2033-06-12",
+"n": "Independence Day",
+"e": 1
+},
+{
+"d": "2033-08-21",
+"n": "Ninoy Aquino Day",
+"e": 1
+},
+{
+"d": "2033-08-29",
+"n": "National Heroes Day",
+"e": 1
+},
+{
+"d": "2033-11-01",
+"n": "All Saints' Day",
+"e": 1
+},
+{
+"d": "2033-11-30",
+"n": "Bonifacio Day",
+"e": 1
+},
+{
+"d": "2033-12-08",
+"n": "Immaculate Conception",
+"e": 1
+},
+{
+"d": "2033-12-23",
+"n": "Eid al-Fitr",
+"e": 1
+},
+{
+"d": "2033-12-25",
+"n": "Christmas Day",
+"e": 1
+},
+{
+"d": "2033-12-30",
+"n": "Rizal Day",
+"e": 1
+},
+{
+"d": "2033-12-31",
+"n": "New Year's Eve",
+"e": 1
+},
+{
+"d": "2034-01-01",
+"n": "New Year's Day",
+"e": 1
+},
+{
+"d": "2034-02-19",
+"n": "Chinese New Year",
+"e": 1
+},
+{
+"d": "2034-03-01",
+"n": "Eid al-Adha",
+"e": 1
+},
+{
+"d": "2034-04-06",
+"n": "Maundy Thursday",
+"e": 1
+},
+{
+"d": "2034-04-07",
+"n": "Good Friday",
+"e": 1
+},
+{
+"d": "2034-04-08",
+"n": "Black Saturday",
+"e": 1
+},
+{
+"d": "2034-04-09",
+"n": "Day of Valor",
+"e": 1
+},
+{
+"d": "2034-05-01",
+"n": "Labor Day",
+"e": 1
+},
+{
+"d": "2034-06-12",
+"n": "Independence Day",
+"e": 1
+},
+{
+"d": "2034-08-21",
+"n": "Ninoy Aquino Day",
+"e": 1
+},
+{
+"d": "2034-08-28",
+"n": "National Heroes Day",
+"e": 1
+},
+{
+"d": "2034-11-01",
+"n": "All Saints' Day",
+"e": 1
+},
+{
+"d": "2034-11-30",
+"n": "Bonifacio Day",
+"e": 1
+},
+{
+"d": "2034-12-08",
+"n": "Immaculate Conception",
+"e": 1
+},
+{
+"d": "2034-12-12",
+"n": "Eid al-Fitr",
+"e": 1
+},
+{
+"d": "2034-12-25",
+"n": "Christmas Day",
+"e": 1
+},
+{
+"d": "2034-12-30",
+"n": "Rizal Day",
+"e": 1
+},
+{
+"d": "2034-12-31",
+"n": "New Year's Eve",
+"e": 1
+},
+{
+"d": "2035-01-01",
+"n": "New Year's Day",
+"e": 1
+},
+{
+"d": "2035-02-08",
+"n": "Chinese New Year",
+"e": 1
+},
+{
+"d": "2035-02-18",
+"n": "Eid al-Adha",
+"e": 1
+},
+{
+"d": "2035-03-22",
+"n": "Maundy Thursday",
+"e": 1
+},
+{
+"d": "2035-03-23",
+"n": "Good Friday",
+"e": 1
+},
+{
+"d": "2035-03-24",
+"n": "Black Saturday",
+"e": 1
+},
+{
+"d": "2035-04-09",
+"n": "Day of Valor",
+"e": 1
+},
+{
+"d": "2035-05-01",
+"n": "Labor Day",
+"e": 1
+},
+{
+"d": "2035-06-12",
+"n": "Independence Day",
+"e": 1
+},
+{
+"d": "2035-08-21",
+"n": "Ninoy Aquino Day",
+"e": 1
+},
+{
+"d": "2035-08-27",
+"n": "National Heroes Day",
+"e": 1
+},
+{
+"d": "2035-11-01",
+"n": "All Saints' Day",
+"e": 1
+},
+{
+"d": "2035-11-30",
+"n": "Bonifacio Day",
+"e": 1
+},
+{
+"d": "2035-12-01",
+"n": "Eid al-Fitr",
+"e": 1
+},
+{
+"d": "2035-12-08",
+"n": "Immaculate Conception",
+"e": 1
+},
+{
+"d": "2035-12-25",
+"n": "Christmas Day",
+"e": 1
+},
+{
+"d": "2035-12-30",
+"n": "Rizal Day",
+"e": 1
+},
+{
+"d": "2035-12-31",
+"n": "New Year's Eve",
+"e": 1
+}
+]
+},
+{
+"id": "ID",
+"name": "Indonesia",
+"flag": "🇮🇩",
+"detail": "Libur nasional + cuti bersama (Jakarta)",
+"confirmedThrough": 2027,
+"holidays": [
+{
+"d": "2020-01-01",
+"n": "New Year's Day"
+},
+{
+"d": "2020-01-25",
+"n": "Lunar New Year"
+},
+{
+"d": "2020-03-22",
+"n": "Isra' and Mi'raj"
+},
+{
+"d": "2020-03-25",
+"n": "Day of Silence"
+},
+{
+"d": "2020-04-10",
+"n": "Good Friday"
+},
+{
+"d": "2020-05-01",
+"n": "International Labor Day"
+},
+{
+"d": "2020-05-07",
+"n": "Vesak Day"
+},
+{
+"d": "2020-05-21",
+"n": "Ascension Day"
+},
+{
+"d": "2020-05-24",
+"n": "Eid al-Fitr"
+},
+{
+"d": "2020-05-25",
+"n": "Eid al-Fitr Second Day"
+},
+{
+"d": "2020-06-01",
+"n": "Pancasila Day"
+},
+{
+"d": "2020-07-31",
+"n": "Eid al-Adha"
+},
+{
+"d": "2020-08-17",
+"n": "Independence Day"
+},
+{
+"d": "2020-08-20",
+"n": "Islamic New Year"
+},
+{
+"d": "2020-08-21",
+"n": "Islamic New Year Joint Holiday"
+},
+{
+"d": "2020-10-28",
+"n": "Prophet's Birthday Joint Holiday"
+},
+{
+"d": "2020-10-29",
+"n": "Prophet's Birthday"
+},
+{
+"d": "2020-10-30",
+"n": "Prophet's Birthday Joint Holiday"
+},
+{
+"d": "2020-12-09",
+"n": "Local Election Day"
+},
+{
+"d": "2020-12-24",
+"n": "Christmas Joint Holiday"
+},
+{
+"d": "2020-12-25",
+"n": "Christmas Day"
+},
+{
+"d": "2020-12-31",
+"n": "Eid al-Fitr Joint Holiday (observed)"
+},
+{
+"d": "2021-01-01",
+"n": "New Year's Day"
+},
+{
+"d": "2021-02-12",
+"n": "Lunar New Year"
+},
+{
+"d": "2021-03-11",
+"n": "Isra' and Mi'raj"
+},
+{
+"d": "2021-03-14",
+"n": "Day of Silence"
+},
+{
+"d": "2021-04-02",
+"n": "Good Friday"
+},
+{
+"d": "2021-05-01",
+"n": "International Labor Day"
+},
+{
+"d": "2021-05-12",
+"n": "Eid al-Fitr Joint Holiday"
+},
+{
+"d": "2021-05-13",
+"n": "Ascension Day; Eid al-Fitr"
+},
+{
+"d": "2021-05-14",
+"n": "Eid al-Fitr Second Day"
+},
+{
+"d": "2021-05-26",
+"n": "Vesak Day"
+},
+{
+"d": "2021-06-01",
+"n": "Pancasila Day"
+},
+{
+"d": "2021-07-20",
+"n": "Eid al-Adha"
+},
+{
+"d": "2021-08-11",
+"n": "Islamic New Year"
+},
+{
+"d": "2021-08-17",
+"n": "Independence Day"
+},
+{
+"d": "2021-10-20",
+"n": "Prophet's Birthday"
+},
+{
+"d": "2021-12-25",
+"n": "Christmas Day"
+},
+{
+"d": "2022-01-01",
+"n": "New Year's Day"
+},
+{
+"d": "2022-02-01",
+"n": "Lunar New Year"
+},
+{
+"d": "2022-02-28",
+"n": "Isra' and Mi'raj"
+},
+{
+"d": "2022-03-03",
+"n": "Day of Silence"
+},
+{
+"d": "2022-04-15",
+"n": "Good Friday"
+},
+{
+"d": "2022-04-29",
+"n": "Eid al-Fitr Joint Holiday"
+},
+{
+"d": "2022-05-01",
+"n": "International Labor Day"
+},
+{
+"d": "2022-05-02",
+"n": "Eid al-Fitr"
+},
+{
+"d": "2022-05-03",
+"n": "Eid al-Fitr Second Day"
+},
+{
+"d": "2022-05-04",
+"n": "Eid al-Fitr Joint Holiday"
+},
+{
+"d": "2022-05-05",
+"n": "Eid al-Fitr Joint Holiday"
+},
+{
+"d": "2022-05-06",
+"n": "Eid al-Fitr Joint Holiday"
+},
+{
+"d": "2022-05-16",
+"n": "Vesak Day"
+},
+{
+"d": "2022-05-26",
+"n": "Ascension Day"
+},
+{
+"d": "2022-06-01",
+"n": "Pancasila Day"
+},
+{
+"d": "2022-07-10",
+"n": "Eid al-Adha"
+},
+{
+"d": "2022-07-30",
+"n": "Islamic New Year"
+},
+{
+"d": "2022-08-17",
+"n": "Independence Day"
+},
+{
+"d": "2022-10-08",
+"n": "Prophet's Birthday"
+},
+{
+"d": "2022-12-25",
+"n": "Christmas Day"
+},
+{
+"d": "2023-01-01",
+"n": "New Year's Day"
+},
+{
+"d": "2023-01-22",
+"n": "Lunar New Year"
+},
+{
+"d": "2023-01-23",
+"n": "Lunar New Year Joint Holiday"
+},
+{
+"d": "2023-02-18",
+"n": "Isra' and Mi'raj"
+},
+{
+"d": "2023-03-22",
+"n": "Day of Silence"
+},
+{
+"d": "2023-03-23",
+"n": "Day of Silence Joint Holiday"
+},
+{
+"d": "2023-04-07",
+"n": "Good Friday"
+},
+{
+"d": "2023-04-19",
+"n": "Eid al-Fitr Joint Holiday"
+},
+{
+"d": "2023-04-20",
+"n": "Eid al-Fitr Joint Holiday"
+},
+{
+"d": "2023-04-21",
+"n": "Eid al-Fitr Joint Holiday"
+},
+{
+"d": "2023-04-22",
+"n": "Eid al-Fitr"
+},
+{
+"d": "2023-04-23",
+"n": "Eid al-Fitr Second Day"
+},
+{
+"d": "2023-04-24",
+"n": "Eid al-Fitr Joint Holiday"
+},
+{
+"d": "2023-04-25",
+"n": "Eid al-Fitr Joint Holiday"
+},
+{
+"d": "2023-05-01",
+"n": "International Labor Day"
+},
+{
+"d": "2023-05-18",
+"n": "Ascension Day"
+},
+{
+"d": "2023-06-01",
+"n": "Pancasila Day"
+},
+{
+"d": "2023-06-02",
+"n": "Vesak Joint Holiday"
+},
+{
+"d": "2023-06-04",
+"n": "Vesak Day"
+},
+{
+"d": "2023-06-28",
+"n": "Eid al-Adha Joint Holiday"
+},
+{
+"d": "2023-06-29",
+"n": "Eid al-Adha"
+},
+{
+"d": "2023-06-30",
+"n": "Eid al-Adha Joint Holiday"
+},
+{
+"d": "2023-07-19",
+"n": "Islamic New Year"
+},
+{
+"d": "2023-08-17",
+"n": "Independence Day"
+},
+{
+"d": "2023-09-28",
+"n": "Prophet's Birthday"
+},
+{
+"d": "2023-12-25",
+"n": "Christmas Day"
+},
+{
+"d": "2023-12-26",
+"n": "Christmas Joint Holiday"
+},
+{
+"d": "2024-01-01",
+"n": "New Year's Day"
+},
+{
+"d": "2024-02-08",
+"n": "Isra' and Mi'raj"
+},
+{
+"d": "2024-02-09",
+"n": "Lunar New Year Joint Holiday"
+},
+{
+"d": "2024-02-10",
+"n": "Lunar New Year"
+},
+{
+"d": "2024-02-14",
+"n": "General Election Day"
+},
+{
+"d": "2024-03-11",
+"n": "Day of Silence"
+},
+{
+"d": "2024-03-12",
+"n": "Day of Silence Joint Holiday"
+},
+{
+"d": "2024-03-29",
+"n": "Good Friday"
+},
+{
+"d": "2024-03-31",
+"n": "Easter Sunday"
+},
+{
+"d": "2024-04-08",
+"n": "Eid al-Fitr Joint Holiday"
+},
+{
+"d": "2024-04-09",
+"n": "Eid al-Fitr Joint Holiday"
+},
+{
+"d": "2024-04-10",
+"n": "Eid al-Fitr"
+},
+{
+"d": "2024-04-11",
+"n": "Eid al-Fitr Second Day"
+},
+{
+"d": "2024-04-12",
+"n": "Eid al-Fitr Joint Holiday"
+},
+{
+"d": "2024-04-15",
+"n": "Eid al-Fitr Joint Holiday"
+},
+{
+"d": "2024-05-01",
+"n": "International Labor Day"
+},
+{
+"d": "2024-05-09",
+"n": "Ascension Day"
+},
+{
+"d": "2024-05-10",
+"n": "Ascension Joint Holiday"
+},
+{
+"d": "2024-05-23",
+"n": "Vesak Day"
+},
+{
+"d": "2024-05-24",
+"n": "Vesak Joint Holiday"
+},
+{
+"d": "2024-06-01",
+"n": "Pancasila Day"
+},
+{
+"d": "2024-06-17",
+"n": "Eid al-Adha"
+},
+{
+"d": "2024-06-18",
+"n": "Eid al-Adha Joint Holiday"
+},
+{
+"d": "2024-07-07",
+"n": "Islamic New Year"
+},
+{
+"d": "2024-08-17",
+"n": "Independence Day"
+},
+{
+"d": "2024-09-16",
+"n": "Prophet's Birthday"
+},
+{
+"d": "2024-11-27",
+"n": "Local Election Day"
+},
+{
+"d": "2024-12-25",
+"n": "Christmas Day"
+},
+{
+"d": "2024-12-26",
+"n": "Christmas Joint Holiday"
+},
+{
+"d": "2025-01-01",
+"n": "New Year's Day"
+},
+{
+"d": "2025-01-27",
+"n": "Isra' and Mi'raj"
+},
+{
+"d": "2025-01-28",
+"n": "Lunar New Year Joint Holiday"
+},
+{
+"d": "2025-01-29",
+"n": "Lunar New Year"
+},
+{
+"d": "2025-03-28",
+"n": "Day of Silence Joint Holiday"
+},
+{
+"d": "2025-03-29",
+"n": "Day of Silence"
+},
+{
+"d": "2025-03-31",
+"n": "Eid al-Fitr"
+},
+{
+"d": "2025-04-01",
+"n": "Eid al-Fitr Second Day"
+},
+{
+"d": "2025-04-02",
+"n": "Eid al-Fitr Joint Holiday"
+},
+{
+"d": "2025-04-03",
+"n": "Eid al-Fitr Joint Holiday"
+},
+{
+"d": "2025-04-04",
+"n": "Eid al-Fitr Joint Holiday"
+},
+{
+"d": "2025-04-07",
+"n": "Eid al-Fitr Joint Holiday"
+},
+{
+"d": "2025-04-18",
+"n": "Good Friday"
+},
+{
+"d": "2025-04-20",
+"n": "Easter Sunday"
+},
+{
+"d": "2025-05-01",
+"n": "International Labor Day"
+},
+{
+"d": "2025-05-12",
+"n": "Vesak Day"
+},
+{
+"d": "2025-05-13",
+"n": "Vesak Joint Holiday"
+},
+{
+"d": "2025-05-29",
+"n": "Ascension Day"
+},
+{
+"d": "2025-05-30",
+"n": "Ascension Joint Holiday"
+},
+{
+"d": "2025-06-01",
+"n": "Pancasila Day"
+},
+{
+"d": "2025-06-06",
+"n": "Eid al-Adha"
+},
+{
+"d": "2025-06-09",
+"n": "Eid al-Adha Joint Holiday"
+},
+{
+"d": "2025-06-27",
+"n": "Islamic New Year"
+},
+{
+"d": "2025-08-17",
+"n": "Independence Day"
+},
+{
+"d": "2025-08-18",
+"n": "Independence Day Joint Holiday"
+},
+{
+"d": "2025-09-05",
+"n": "Prophet's Birthday"
+},
+{
+"d": "2025-12-25",
+"n": "Christmas Day"
+},
+{
+"d": "2025-12-26",
+"n": "Christmas Joint Holiday"
+},
+{
+"d": "2026-01-01",
+"n": "New Year's Day"
+},
+{
+"d": "2026-01-16",
+"n": "Isra' and Mi'raj"
+},
+{
+"d": "2026-02-16",
+"n": "Lunar New Year Joint Holiday"
+},
+{
+"d": "2026-02-17",
+"n": "Lunar New Year"
+},
+{
+"d": "2026-03-18",
+"n": "Day of Silence Joint Holiday"
+},
+{
+"d": "2026-03-19",
+"n": "Day of Silence"
+},
+{
+"d": "2026-03-20",
+"n": "Eid al-Fitr Joint Holiday"
+},
+{
+"d": "2026-03-21",
+"n": "Eid al-Fitr"
+},
+{
+"d": "2026-03-22",
+"n": "Eid al-Fitr Second Day"
+},
+{
+"d": "2026-03-23",
+"n": "Eid al-Fitr Joint Holiday"
+},
+{
+"d": "2026-03-24",
+"n": "Eid al-Fitr Joint Holiday"
+},
+{
+"d": "2026-04-03",
+"n": "Good Friday"
+},
+{
+"d": "2026-04-05",
+"n": "Easter Sunday"
+},
+{
+"d": "2026-05-01",
+"n": "International Labor Day"
+},
+{
+"d": "2026-05-14",
+"n": "Ascension Day"
+},
+{
+"d": "2026-05-15",
+"n": "Ascension Joint Holiday"
+},
+{
+"d": "2026-05-27",
+"n": "Eid al-Adha"
+},
+{
+"d": "2026-05-28",
+"n": "Eid al-Adha Joint Holiday"
+},
+{
+"d": "2026-05-31",
+"n": "Vesak Day"
+},
+{
+"d": "2026-06-01",
+"n": "Pancasila Day"
+},
+{
+"d": "2026-06-16",
+"n": "Islamic New Year"
+},
+{
+"d": "2026-08-17",
+"n": "Independence Day"
+},
+{
+"d": "2026-08-25",
+"n": "Prophet's Birthday"
+},
+{
+"d": "2026-12-24",
+"n": "Christmas Joint Holiday"
+},
+{
+"d": "2026-12-25",
+"n": "Christmas Day"
+},
+{
+"d": "2027-01-01",
+"n": "New Year's Day"
+},
+{
+"d": "2027-01-05",
+"n": "Isra' and Mi'raj"
+},
+{
+"d": "2027-02-05",
+"n": "Lunar New Year Joint Holiday"
+},
+{
+"d": "2027-02-06",
+"n": "Lunar New Year"
+},
+{
+"d": "2027-03-08",
+"n": "Day of Silence"
+},
+{
+"d": "2027-03-09",
+"n": "Eid al-Fitr Joint Holiday"
+},
+{
+"d": "2027-03-10",
+"n": "Eid al-Fitr"
+},
+{
+"d": "2027-03-11",
+"n": "Eid al-Fitr Second Day"
+},
+{
+"d": "2027-03-12",
+"n": "Eid al-Fitr Joint Holiday"
+},
+{
+"d": "2027-03-15",
+"n": "Eid al-Fitr Joint Holiday"
+},
+{
+"d": "2027-03-25",
+"n": "Good Friday Joint Holiday"
+},
+{
+"d": "2027-03-26",
+"n": "Good Friday"
+},
+{
+"d": "2027-03-28",
+"n": "Easter Sunday"
+},
+{
+"d": "2027-05-01",
+"n": "International Labor Day"
+},
+{
+"d": "2027-05-06",
+"n": "Ascension Day"
+},
+{
+"d": "2027-05-17",
+"n": "Eid al-Adha"
+},
+{
+"d": "2027-05-18",
+"n": "Eid al-Adha Joint Holiday"
+},
+{
+"d": "2027-05-19",
+"n": "Vesak Joint Holiday"
+},
+{
+"d": "2027-05-20",
+"n": "Vesak Day"
+},
+{
+"d": "2027-06-01",
+"n": "Pancasila Day"
+},
+{
+"d": "2027-06-06",
+"n": "Islamic New Year"
+},
+{
+"d": "2027-08-15",
+"n": "Prophet's Birthday"
+},
+{
+"d": "2027-08-17",
+"n": "Independence Day"
+},
+{
+"d": "2027-12-24",
+"n": "Christmas Joint Holiday"
+},
+{
+"d": "2027-12-25",
+"n": "Christmas Day"
+},
+{
+"d": "2027-12-26",
+"n": "Isra' and Mi'raj"
+},
+{
+"d": "2028-01-01",
+"n": "New Year's Day",
+"e": 1
+},
+{
+"d": "2028-01-26",
+"n": "Lunar New Year",
+"e": 1
+},
+{
+"d": "2028-02-27",
+"n": "Eid al-Fitr",
+"e": 1
+},
+{
+"d": "2028-02-28",
+"n": "Eid al-Fitr Second Day",
+"e": 1
+},
+{
+"d": "2028-03-26",
+"n": "Day of Silence",
+"e": 1
+},
+{
+"d": "2028-04-14",
+"n": "Good Friday",
+"e": 1
+},
+{
+"d": "2028-04-16",
+"n": "Easter Sunday",
+"e": 1
+},
+{
+"d": "2028-05-01",
+"n": "International Labor Day",
+"e": 1
+},
+{
+"d": "2028-05-05",
+"n": "Eid al-Adha",
+"e": 1
+},
+{
+"d": "2028-05-09",
+"n": "Vesak Day",
+"e": 1
+},
+{
+"d": "2028-05-25",
+"n": "Ascension Day",
+"e": 1
+},
+{
+"d": "2028-05-26",
+"n": "Islamic New Year",
+"e": 1
+},
+{
+"d": "2028-06-01",
+"n": "Pancasila Day",
+"e": 1
+},
+{
+"d": "2028-08-04",
+"n": "Prophet's Birthday",
+"e": 1
+},
+{
+"d": "2028-08-17",
+"n": "Independence Day",
+"e": 1
+},
+{
+"d": "2028-12-14",
+"n": "Isra' and Mi'raj",
+"e": 1
+},
+{
+"d": "2028-12-25",
+"n": "Christmas Day",
+"e": 1
+},
+{
+"d": "2029-01-01",
+"n": "New Year's Day",
+"e": 1
+},
+{
+"d": "2029-02-13",
+"n": "Lunar New Year",
+"e": 1
+},
+{
+"d": "2029-02-15",
+"n": "Eid al-Fitr",
+"e": 1
+},
+{
+"d": "2029-02-16",
+"n": "Eid al-Fitr Second Day",
+"e": 1
+},
+{
+"d": "2029-03-15",
+"n": "Day of Silence",
+"e": 1
+},
+{
+"d": "2029-03-30",
+"n": "Good Friday",
+"e": 1
+},
+{
+"d": "2029-04-01",
+"n": "Easter Sunday",
+"e": 1
+},
+{
+"d": "2029-04-25",
+"n": "Eid al-Adha",
+"e": 1
+},
+{
+"d": "2029-05-01",
+"n": "International Labor Day",
+"e": 1
+},
+{
+"d": "2029-05-10",
+"n": "Ascension Day",
+"e": 1
+},
+{
+"d": "2029-05-15",
+"n": "Islamic New Year",
+"e": 1
+},
+{
+"d": "2029-05-27",
+"n": "Vesak Day",
+"e": 1
+},
+{
+"d": "2029-06-01",
+"n": "Pancasila Day",
+"e": 1
+},
+{
+"d": "2029-07-24",
+"n": "Prophet's Birthday",
+"e": 1
+},
+{
+"d": "2029-08-17",
+"n": "Independence Day",
+"e": 1
+},
+{
+"d": "2029-12-04",
+"n": "Isra' and Mi'raj",
+"e": 1
+},
+{
+"d": "2029-12-25",
+"n": "Christmas Day",
+"e": 1
+},
+{
+"d": "2030-01-01",
+"n": "New Year's Day",
+"e": 1
+},
+{
+"d": "2030-02-03",
+"n": "Lunar New Year",
+"e": 1
+},
+{
+"d": "2030-02-04",
+"n": "Eid al-Fitr",
+"e": 1
+},
+{
+"d": "2030-02-05",
+"n": "Eid al-Fitr Second Day",
+"e": 1
+},
+{
+"d": "2030-03-05",
+"n": "Day of Silence",
+"e": 1
+},
+{
+"d": "2030-04-14",
+"n": "Eid al-Adha",
+"e": 1
+},
+{
+"d": "2030-04-19",
+"n": "Good Friday",
+"e": 1
+},
+{
+"d": "2030-04-21",
+"n": "Easter Sunday",
+"e": 1
+},
+{
+"d": "2030-05-01",
+"n": "International Labor Day",
+"e": 1
+},
+{
+"d": "2030-05-04",
+"n": "Islamic New Year",
+"e": 1
+},
+{
+"d": "2030-05-16",
+"n": "Vesak Day",
+"e": 1
+},
+{
+"d": "2030-05-30",
+"n": "Ascension Day",
+"e": 1
+},
+{
+"d": "2030-06-01",
+"n": "Pancasila Day",
+"e": 1
+},
+{
+"d": "2030-07-13",
+"n": "Prophet's Birthday",
+"e": 1
+},
+{
+"d": "2030-08-17",
+"n": "Independence Day",
+"e": 1
+},
+{
+"d": "2030-11-23",
+"n": "Isra' and Mi'raj",
+"e": 1
+},
+{
+"d": "2030-12-25",
+"n": "Christmas Day",
+"e": 1
+},
+{
+"d": "2031-01-01",
+"n": "New Year's Day",
+"e": 1
+},
+{
+"d": "2031-01-23",
+"n": "Lunar New Year",
+"e": 1
+},
+{
+"d": "2031-01-25",
+"n": "Eid al-Fitr",
+"e": 1
+},
+{
+"d": "2031-01-26",
+"n": "Eid al-Fitr Second Day",
+"e": 1
+},
+{
+"d": "2031-03-24",
+"n": "Day of Silence",
+"e": 1
+},
+{
+"d": "2031-04-03",
+"n": "Eid al-Adha",
+"e": 1
+},
+{
+"d": "2031-04-11",
+"n": "Good Friday",
+"e": 1
+},
+{
+"d": "2031-04-13",
+"n": "Easter Sunday",
+"e": 1
+},
+{
+"d": "2031-04-23",
+"n": "Islamic New Year",
+"e": 1
+},
+{
+"d": "2031-05-01",
+"n": "International Labor Day",
+"e": 1
+},
+{
+"d": "2031-05-22",
+"n": "Ascension Day",
+"e": 1
+},
+{
+"d": "2031-06-01",
+"n": "Pancasila Day",
+"e": 1
+},
+{
+"d": "2031-06-04",
+"n": "Vesak Day",
+"e": 1
+},
+{
+"d": "2031-07-02",
+"n": "Prophet's Birthday",
+"e": 1
+},
+{
+"d": "2031-08-17",
+"n": "Independence Day",
+"e": 1
+},
+{
+"d": "2031-11-13",
+"n": "Isra' and Mi'raj",
+"e": 1
+},
+{
+"d": "2031-12-25",
+"n": "Christmas Day",
+"e": 1
+},
+{
+"d": "2032-01-01",
+"n": "New Year's Day",
+"e": 1
+},
+{
+"d": "2032-01-14",
+"n": "Eid al-Fitr",
+"e": 1
+},
+{
+"d": "2032-01-15",
+"n": "Eid al-Fitr Second Day",
+"e": 1
+},
+{
+"d": "2032-02-11",
+"n": "Lunar New Year",
+"e": 1
+},
+{
+"d": "2032-03-12",
+"n": "Day of Silence",
+"e": 1
+},
+{
+"d": "2032-03-22",
+"n": "Eid al-Adha",
+"e": 1
+},
+{
+"d": "2032-03-26",
+"n": "Good Friday",
+"e": 1
+},
+{
+"d": "2032-03-28",
+"n": "Easter Sunday",
+"e": 1
+},
+{
+"d": "2032-04-12",
+"n": "Islamic New Year",
+"e": 1
+},
+{
+"d": "2032-05-01",
+"n": "International Labor Day",
+"e": 1
+},
+{
+"d": "2032-05-06",
+"n": "Ascension Day",
+"e": 1
+},
+{
+"d": "2032-05-23",
+"n": "Vesak Day",
+"e": 1
+},
+{
+"d": "2032-06-01",
+"n": "Pancasila Day",
+"e": 1
+},
+{
+"d": "2032-06-21",
+"n": "Prophet's Birthday",
+"e": 1
+},
+{
+"d": "2032-08-17",
+"n": "Independence Day",
+"e": 1
+},
+{
+"d": "2032-11-01",
+"n": "Isra' and Mi'raj",
+"e": 1
+},
+{
+"d": "2032-12-25",
+"n": "Christmas Day",
+"e": 1
+},
+{
+"d": "2033-01-01",
+"n": "New Year's Day",
+"e": 1
+},
+{
+"d": "2033-01-03",
+"n": "Eid al-Fitr",
+"e": 1
+},
+{
+"d": "2033-01-04",
+"n": "Eid al-Fitr Second Day",
+"e": 1
+},
+{
+"d": "2033-01-31",
+"n": "Lunar New Year",
+"e": 1
+},
+{
+"d": "2033-03-12",
+"n": "Eid al-Adha",
+"e": 1
+},
+{
+"d": "2033-03-31",
+"n": "Day of Silence",
+"e": 1
+},
+{
+"d": "2033-04-01",
+"n": "Islamic New Year",
+"e": 1
+},
+{
+"d": "2033-04-15",
+"n": "Good Friday",
+"e": 1
+},
+{
+"d": "2033-04-17",
+"n": "Easter Sunday",
+"e": 1
+},
+{
+"d": "2033-05-01",
+"n": "International Labor Day",
+"e": 1
+},
+{
+"d": "2033-05-13",
+"n": "Vesak Day",
+"e": 1
+},
+{
+"d": "2033-05-26",
+"n": "Ascension Day",
+"e": 1
+},
+{
+"d": "2033-06-01",
+"n": "Pancasila Day",
+"e": 1
+},
+{
+"d": "2033-06-10",
+"n": "Prophet's Birthday",
+"e": 1
+},
+{
+"d": "2033-08-17",
+"n": "Independence Day",
+"e": 1
+},
+{
+"d": "2033-10-21",
+"n": "Isra' and Mi'raj",
+"e": 1
+},
+{
+"d": "2033-12-23",
+"n": "Eid al-Fitr",
+"e": 1
+},
+{
+"d": "2033-12-24",
+"n": "Eid al-Fitr Second Day",
+"e": 1
+},
+{
+"d": "2033-12-25",
+"n": "Christmas Day",
+"e": 1
+},
+{
+"d": "2034-01-01",
+"n": "New Year's Day",
+"e": 1
+},
+{
+"d": "2034-02-19",
+"n": "Lunar New Year",
+"e": 1
+},
+{
+"d": "2034-03-01",
+"n": "Eid al-Adha",
+"e": 1
+},
+{
+"d": "2034-03-20",
+"n": "Day of Silence",
+"e": 1
+},
+{
+"d": "2034-03-22",
+"n": "Islamic New Year",
+"e": 1
+},
+{
+"d": "2034-04-07",
+"n": "Good Friday",
+"e": 1
+},
+{
+"d": "2034-04-09",
+"n": "Easter Sunday",
+"e": 1
+},
+{
+"d": "2034-05-01",
+"n": "International Labor Day",
+"e": 1
+},
+{
+"d": "2034-05-18",
+"n": "Ascension Day",
+"e": 1
+},
+{
+"d": "2034-05-30",
+"n": "Prophet's Birthday",
+"e": 1
+},
+{
+"d": "2034-06-01",
+"n": "Pancasila Day; Vesak Day",
+"e": 1
+},
+{
+"d": "2034-08-17",
+"n": "Independence Day",
+"e": 1
+},
+{
+"d": "2034-10-10",
+"n": "Isra' and Mi'raj",
+"e": 1
+},
+{
+"d": "2034-12-12",
+"n": "Eid al-Fitr",
+"e": 1
+},
+{
+"d": "2034-12-13",
+"n": "Eid al-Fitr Second Day",
+"e": 1
+},
+{
+"d": "2034-12-25",
+"n": "Christmas Day",
+"e": 1
+},
+{
+"d": "2035-01-01",
+"n": "New Year's Day",
+"e": 1
+},
+{
+"d": "2035-02-08",
+"n": "Lunar New Year",
+"e": 1
+},
+{
+"d": "2035-02-19",
+"n": "Eid al-Adha",
+"e": 1
+},
+{
+"d": "2035-03-10",
+"n": "Day of Silence",
+"e": 1
+},
+{
+"d": "2035-03-11",
+"n": "Islamic New Year",
+"e": 1
+},
+{
+"d": "2035-03-23",
+"n": "Good Friday",
+"e": 1
+},
+{
+"d": "2035-03-25",
+"n": "Easter Sunday",
+"e": 1
+},
+{
+"d": "2035-05-01",
+"n": "International Labor Day",
+"e": 1
+},
+{
+"d": "2035-05-03",
+"n": "Ascension Day",
+"e": 1
+},
+{
+"d": "2035-05-20",
+"n": "Prophet's Birthday",
+"e": 1
+},
+{
+"d": "2035-05-22",
+"n": "Vesak Day",
+"e": 1
+},
+{
+"d": "2035-06-01",
+"n": "Pancasila Day",
+"e": 1
+},
+{
+"d": "2035-08-17",
+"n": "Independence Day",
+"e": 1
+},
+{
+"d": "2035-09-30",
+"n": "Isra' and Mi'raj",
+"e": 1
+},
+{
+"d": "2035-12-01",
+"n": "Eid al-Fitr",
+"e": 1
+},
+{
+"d": "2035-12-02",
+"n": "Eid al-Fitr Second Day",
+"e": 1
+},
+{
+"d": "2035-12-25",
+"n": "Christmas Day",
+"e": 1
+}
+]
+},
+{
+"id": "VN",
+"name": "Vietnam",
+"flag": "🇻🇳",
+"detail": "Public holidays incl. Tet and swapped days (civil-service schedule)",
+"confirmedThrough": 2027,
+"holidays": [
+{
+"d": "2020-01-01",
+"n": "New Year's Day"
+},
+{
+"d": "2020-01-23",
+"n": "29 of Lunar New Year"
+},
+{
+"d": "2020-01-24",
+"n": "Lunar New Year's Eve"
+},
+{
+"d": "2020-01-25",
+"n": "Lunar New Year"
+},
+{
+"d": "2020-01-26",
+"n": "Second Day of Lunar New Year"
+},
+{
+"d": "2020-01-27",
+"n": "Third Day of Lunar New Year"
+},
+{
+"d": "2020-01-28",
+"n": "Fourth Day of Lunar New Year"
+},
+{
+"d": "2020-01-29",
+"n": "Fifth Day of Lunar New Year"
+},
+{
+"d": "2020-04-02",
+"n": "Hung Kings' Commemoration Day"
+},
+{
+"d": "2020-04-30",
+"n": "Liberation Day/Reunification Day"
+},
+{
+"d": "2020-05-01",
+"n": "International Labor Day"
+},
+{
+"d": "2020-09-02",
+"n": "National Day"
+},
+{
+"d": "2021-01-01",
+"n": "New Year's Day"
+},
+{
+"d": "2021-02-10",
+"n": "29 of Lunar New Year"
+},
+{
+"d": "2021-02-11",
+"n": "Lunar New Year's Eve"
+},
+{
+"d": "2021-02-12",
+"n": "Lunar New Year"
+},
+{
+"d": "2021-02-13",
+"n": "Second Day of Lunar New Year"
+},
+{
+"d": "2021-02-14",
+"n": "Third Day of Lunar New Year"
+},
+{
+"d": "2021-02-15",
+"n": "Fourth Day of Lunar New Year"
+},
+{
+"d": "2021-02-16",
+"n": "Fifth Day of Lunar New Year"
+},
+{
+"d": "2021-04-21",
+"n": "Hung Kings' Commemoration Day"
+},
+{
+"d": "2021-04-30",
+"n": "Liberation Day/Reunification Day"
+},
+{
+"d": "2021-05-01",
+"n": "International Labor Day"
+},
+{
+"d": "2021-05-03",
+"n": "International Labor Day (observed)"
+},
+{
+"d": "2021-09-02",
+"n": "National Day"
+},
+{
+"d": "2021-09-03",
+"n": "National Day"
+},
+{
+"d": "2022-01-01",
+"n": "New Year's Day"
+},
+{
+"d": "2022-01-03",
+"n": "New Year's Day (observed)"
+},
+{
+"d": "2022-01-31",
+"n": "Lunar New Year's Eve"
+},
+{
+"d": "2022-02-01",
+"n": "Lunar New Year"
+},
+{
+"d": "2022-02-02",
+"n": "Second Day of Lunar New Year"
+},
+{
+"d": "2022-02-03",
+"n": "Third Day of Lunar New Year"
+},
+{
+"d": "2022-02-04",
+"n": "Fourth Day of Lunar New Year"
+},
+{
+"d": "2022-04-10",
+"n": "Hung Kings' Commemoration Day"
+},
+{
+"d": "2022-04-11",
+"n": "Hung Kings' Commemoration Day (observed)"
+},
+{
+"d": "2022-04-30",
+"n": "Liberation Day/Reunification Day"
+},
+{
+"d": "2022-05-01",
+"n": "International Labor Day"
+},
+{
+"d": "2022-05-02",
+"n": "Liberation Day/Reunification Day (observed)"
+},
+{
+"d": "2022-05-03",
+"n": "International Labor Day (observed)"
+},
+{
+"d": "2022-09-01",
+"n": "National Day"
+},
+{
+"d": "2022-09-02",
+"n": "National Day"
+},
+{
+"d": "2023-01-01",
+"n": "New Year's Day"
+},
+{
+"d": "2023-01-02",
+"n": "New Year's Day (observed)"
+},
+{
+"d": "2023-01-20",
+"n": "29 of Lunar New Year"
+},
+{
+"d": "2023-01-21",
+"n": "Lunar New Year's Eve"
+},
+{
+"d": "2023-01-22",
+"n": "Lunar New Year"
+},
+{
+"d": "2023-01-23",
+"n": "Second Day of Lunar New Year"
+},
+{
+"d": "2023-01-24",
+"n": "Third Day of Lunar New Year"
+},
+{
+"d": "2023-01-25",
+"n": "Fourth Day of Lunar New Year"
+},
+{
+"d": "2023-01-26",
+"n": "Fifth Day of Lunar New Year"
+},
+{
+"d": "2023-04-29",
+"n": "Hung Kings' Commemoration Day"
+},
+{
+"d": "2023-04-30",
+"n": "Liberation Day/Reunification Day"
+},
+{
+"d": "2023-05-01",
+"n": "International Labor Day"
+},
+{
+"d": "2023-05-02",
+"n": "Hung Kings' Commemoration Day (observed)"
+},
+{
+"d": "2023-05-03",
+"n": "Liberation Day/Reunification Day (observed)"
+},
+{
+"d": "2023-09-01",
+"n": "National Day"
+},
+{
+"d": "2023-09-02",
+"n": "National Day"
+},
+{
+"d": "2023-09-04",
+"n": "National Day (observed)"
+},
+{
+"d": "2024-01-01",
+"n": "New Year's Day"
+},
+{
+"d": "2024-02-08",
+"n": "29 of Lunar New Year"
+},
+{
+"d": "2024-02-09",
+"n": "Lunar New Year's Eve"
+},
+{
+"d": "2024-02-10",
+"n": "Lunar New Year"
+},
+{
+"d": "2024-02-11",
+"n": "Second Day of Lunar New Year"
+},
+{
+"d": "2024-02-12",
+"n": "Third Day of Lunar New Year"
+},
+{
+"d": "2024-02-13",
+"n": "Fourth Day of Lunar New Year"
+},
+{
+"d": "2024-02-14",
+"n": "Fifth Day of Lunar New Year"
+},
+{
+"d": "2024-04-18",
+"n": "Hung Kings' Commemoration Day"
+},
+{
+"d": "2024-04-29",
+"n": "Day off (substituted from 05/04/2024)"
+},
+{
+"d": "2024-04-30",
+"n": "Liberation Day/Reunification Day"
+},
+{
+"d": "2024-05-01",
+"n": "International Labor Day"
+},
+{
+"d": "2024-09-02",
+"n": "National Day"
+},
+{
+"d": "2024-09-03",
+"n": "National Day"
+},
+{
+"d": "2025-01-01",
+"n": "New Year's Day"
+},
+{
+"d": "2025-01-27",
+"n": "29 of Lunar New Year"
+},
+{
+"d": "2025-01-28",
+"n": "Lunar New Year's Eve"
+},
+{
+"d": "2025-01-29",
+"n": "Lunar New Year"
+},
+{
+"d": "2025-01-30",
+"n": "Second Day of Lunar New Year"
+},
+{
+"d": "2025-01-31",
+"n": "Third Day of Lunar New Year"
+},
+{
+"d": "2025-02-01",
+"n": "Fourth Day of Lunar New Year"
+},
+{
+"d": "2025-04-07",
+"n": "Hung Kings' Commemoration Day"
+},
+{
+"d": "2025-04-30",
+"n": "Liberation Day/Reunification Day"
+},
+{
+"d": "2025-05-01",
+"n": "International Labor Day"
+},
+{
+"d": "2025-05-02",
+"n": "Day off (substituted from 04/26/2025)"
+},
+{
+"d": "2025-09-01",
+"n": "National Day"
+},
+{
+"d": "2025-09-02",
+"n": "National Day"
+},
+{
+"d": "2026-01-01",
+"n": "New Year's Day"
+},
+{
+"d": "2026-02-16",
+"n": "Lunar New Year's Eve"
+},
+{
+"d": "2026-02-17",
+"n": "Lunar New Year"
+},
+{
+"d": "2026-02-18",
+"n": "Second Day of Lunar New Year"
+},
+{
+"d": "2026-02-19",
+"n": "Third Day of Lunar New Year"
+},
+{
+"d": "2026-02-20",
+"n": "Fourth Day of Lunar New Year"
+},
+{
+"d": "2026-04-26",
+"n": "Hung Kings' Commemoration Day"
+},
+{
+"d": "2026-04-27",
+"n": "Hung Kings' Commemoration Day (observed)"
+},
+{
+"d": "2026-04-30",
+"n": "Liberation Day/Reunification Day"
+},
+{
+"d": "2026-05-01",
+"n": "International Labor Day"
+},
+{
+"d": "2026-08-31",
+"n": "Day off (substituted from 08/22/2026)"
+},
+{
+"d": "2026-09-01",
+"n": "National Day"
+},
+{
+"d": "2026-09-02",
+"n": "National Day"
+},
+{
+"d": "2026-11-23",
+"n": "Day off (swapped, work Sat 28 Nov)"
+},
+{
+"d": "2026-11-24",
+"n": "Vietnam Cultural Day"
+},
+{
+"d": "2027-01-01",
+"n": "New Year's Day"
+},
+{
+"d": "2027-02-04",
+"n": "29 of Lunar New Year"
+},
+{
+"d": "2027-02-05",
+"n": "Lunar New Year's Eve"
+},
+{
+"d": "2027-02-06",
+"n": "Lunar New Year"
+},
+{
+"d": "2027-02-07",
+"n": "Second Day of Lunar New Year"
+},
+{
+"d": "2027-02-08",
+"n": "Third Day of Lunar New Year"
+},
+{
+"d": "2027-02-09",
+"n": "Fourth Day of Lunar New Year"
+},
+{
+"d": "2027-02-10",
+"n": "Fifth Day of Lunar New Year"
+},
+{
+"d": "2027-04-16",
+"n": "Hung Kings' Commemoration Day"
+},
+{
+"d": "2027-04-30",
+"n": "Liberation Day/Reunification Day"
+},
+{
+"d": "2027-05-01",
+"n": "International Labor Day"
+},
+{
+"d": "2027-05-03",
+"n": "International Labor Day (observed)"
+},
+{
+"d": "2027-07-27",
+"n": "Fatherland Gratitude Day (War Invalids and Martyrs Day)"
+},
+{
+"d": "2027-09-02",
+"n": "National Day"
+},
+{
+"d": "2027-09-03",
+"n": "National Day"
+},
+{
+"d": "2027-11-24",
+"n": "Vietnam Cultural Day"
+},
+{
+"d": "2028-01-01",
+"n": "New Year's Day",
+"e": 1
+},
+{
+"d": "2028-01-03",
+"n": "New Year's Day (observed)",
+"e": 1
+},
+{
+"d": "2028-01-24",
+"n": "29 of Lunar New Year",
+"e": 1
+},
+{
+"d": "2028-01-25",
+"n": "Lunar New Year's Eve",
+"e": 1
+},
+{
+"d": "2028-01-26",
+"n": "Lunar New Year",
+"e": 1
+},
+{
+"d": "2028-01-27",
+"n": "Second Day of Lunar New Year",
+"e": 1
+},
+{
+"d": "2028-01-28",
+"n": "Third Day of Lunar New Year",
+"e": 1
+},
+{
+"d": "2028-01-29",
+"n": "Fourth Day of Lunar New Year",
+"e": 1
+},
+{
+"d": "2028-04-04",
+"n": "Hung Kings' Commemoration Day",
+"e": 1
+},
+{
+"d": "2028-04-30",
+"n": "Liberation Day/Reunification Day",
+"e": 1
+},
+{
+"d": "2028-05-01",
+"n": "International Labor Day",
+"e": 1
+},
+{
+"d": "2028-05-02",
+"n": "Liberation Day/Reunification Day (observed)",
+"e": 1
+},
+{
+"d": "2028-07-27",
+"n": "Fatherland Gratitude Day (War Invalids and Martyrs Day)",
+"e": 1
+},
+{
+"d": "2028-09-01",
+"n": "National Day",
+"e": 1
+},
+{
+"d": "2028-09-02",
+"n": "National Day",
+"e": 1
+},
+{
+"d": "2028-09-04",
+"n": "National Day (observed)",
+"e": 1
+},
+{
+"d": "2028-11-24",
+"n": "Vietnam Cultural Day",
+"e": 1
+},
+{
+"d": "2029-01-01",
+"n": "New Year's Day",
+"e": 1
+},
+{
+"d": "2029-02-12",
+"n": "Lunar New Year's Eve",
+"e": 1
+},
+{
+"d": "2029-02-13",
+"n": "Lunar New Year",
+"e": 1
+},
+{
+"d": "2029-02-14",
+"n": "Second Day of Lunar New Year",
+"e": 1
+},
+{
+"d": "2029-02-15",
+"n": "Third Day of Lunar New Year",
+"e": 1
+},
+{
+"d": "2029-02-16",
+"n": "Fourth Day of Lunar New Year",
+"e": 1
+},
+{
+"d": "2029-04-23",
+"n": "Hung Kings' Commemoration Day",
+"e": 1
+},
+{
+"d": "2029-04-30",
+"n": "Liberation Day/Reunification Day",
+"e": 1
+},
+{
+"d": "2029-05-01",
+"n": "International Labor Day",
+"e": 1
+},
+{
+"d": "2029-07-27",
+"n": "Fatherland Gratitude Day (War Invalids and Martyrs Day)",
+"e": 1
+},
+{
+"d": "2029-09-02",
+"n": "National Day",
+"e": 1
+},
+{
+"d": "2029-09-03",
+"n": "National Day",
+"e": 1
+},
+{
+"d": "2029-09-04",
+"n": "National Day (observed)",
+"e": 1
+},
+{
+"d": "2029-11-24",
+"n": "Vietnam Cultural Day",
+"e": 1
+},
+{
+"d": "2029-11-26",
+"n": "Vietnam Cultural Day (observed)",
+"e": 1
+},
+{
+"d": "2030-01-01",
+"n": "New Year's Day",
+"e": 1
+},
+{
+"d": "2030-01-31",
+"n": "29 of Lunar New Year",
+"e": 1
+},
+{
+"d": "2030-02-01",
+"n": "Lunar New Year's Eve",
+"e": 1
+},
+{
+"d": "2030-02-02",
+"n": "Lunar New Year",
+"e": 1
+},
+{
+"d": "2030-02-03",
+"n": "Second Day of Lunar New Year",
+"e": 1
+},
+{
+"d": "2030-02-04",
+"n": "Third Day of Lunar New Year",
+"e": 1
+},
+{
+"d": "2030-02-05",
+"n": "Fourth Day of Lunar New Year",
+"e": 1
+},
+{
+"d": "2030-02-06",
+"n": "Fifth Day of Lunar New Year",
+"e": 1
+},
+{
+"d": "2030-04-12",
+"n": "Hung Kings' Commemoration Day",
+"e": 1
+},
+{
+"d": "2030-04-30",
+"n": "Liberation Day/Reunification Day",
+"e": 1
+},
+{
+"d": "2030-05-01",
+"n": "International Labor Day",
+"e": 1
+},
+{
+"d": "2030-07-27",
+"n": "Fatherland Gratitude Day (War Invalids and Martyrs Day)",
+"e": 1
+},
+{
+"d": "2030-09-02",
+"n": "National Day",
+"e": 1
+},
+{
+"d": "2030-09-03",
+"n": "National Day",
+"e": 1
+},
+{
+"d": "2030-11-24",
+"n": "Vietnam Cultural Day",
+"e": 1
+},
+{
+"d": "2030-11-25",
+"n": "Vietnam Cultural Day (observed)",
+"e": 1
+},
+{
+"d": "2031-01-01",
+"n": "New Year's Day",
+"e": 1
+},
+{
+"d": "2031-01-21",
+"n": "29 of Lunar New Year",
+"e": 1
+},
+{
+"d": "2031-01-22",
+"n": "Lunar New Year's Eve",
+"e": 1
+},
+{
+"d": "2031-01-23",
+"n": "Lunar New Year",
+"e": 1
+},
+{
+"d": "2031-01-24",
+"n": "Second Day of Lunar New Year",
+"e": 1
+},
+{
+"d": "2031-01-25",
+"n": "Third Day of Lunar New Year",
+"e": 1
+},
+{
+"d": "2031-01-26",
+"n": "Fourth Day of Lunar New Year",
+"e": 1
+},
+{
+"d": "2031-01-27",
+"n": "Fifth Day of Lunar New Year",
+"e": 1
+},
+{
+"d": "2031-04-01",
+"n": "Hung Kings' Commemoration Day",
+"e": 1
+},
+{
+"d": "2031-04-30",
+"n": "Liberation Day/Reunification Day",
+"e": 1
+},
+{
+"d": "2031-05-01",
+"n": "International Labor Day",
+"e": 1
+},
+{
+"d": "2031-07-27",
+"n": "Fatherland Gratitude Day (War Invalids and Martyrs Day)",
+"e": 1
+},
+{
+"d": "2031-09-01",
+"n": "National Day",
+"e": 1
+},
+{
+"d": "2031-09-02",
+"n": "National Day",
+"e": 1
+},
+{
+"d": "2031-11-24",
+"n": "Vietnam Cultural Day",
+"e": 1
+},
+{
+"d": "2032-01-01",
+"n": "New Year's Day",
+"e": 1
+},
+{
+"d": "2032-02-09",
+"n": "29 of Lunar New Year",
+"e": 1
+},
+{
+"d": "2032-02-10",
+"n": "Lunar New Year's Eve",
+"e": 1
+},
+{
+"d": "2032-02-11",
+"n": "Lunar New Year",
+"e": 1
+},
+{
+"d": "2032-02-12",
+"n": "Second Day of Lunar New Year",
+"e": 1
+},
+{
+"d": "2032-02-13",
+"n": "Third Day of Lunar New Year",
+"e": 1
+},
+{
+"d": "2032-02-14",
+"n": "Fourth Day of Lunar New Year",
+"e": 1
+},
+{
+"d": "2032-04-19",
+"n": "Hung Kings' Commemoration Day",
+"e": 1
+},
+{
+"d": "2032-04-30",
+"n": "Liberation Day/Reunification Day",
+"e": 1
+},
+{
+"d": "2032-05-01",
+"n": "International Labor Day",
+"e": 1
+},
+{
+"d": "2032-05-03",
+"n": "International Labor Day (observed)",
+"e": 1
+},
+{
+"d": "2032-07-27",
+"n": "Fatherland Gratitude Day (War Invalids and Martyrs Day)",
+"e": 1
+},
+{
+"d": "2032-09-02",
+"n": "National Day",
+"e": 1
+},
+{
+"d": "2032-09-03",
+"n": "National Day",
+"e": 1
+},
+{
+"d": "2032-11-24",
+"n": "Vietnam Cultural Day",
+"e": 1
+},
+{
+"d": "2033-01-01",
+"n": "New Year's Day",
+"e": 1
+},
+{
+"d": "2033-01-03",
+"n": "New Year's Day (observed)",
+"e": 1
+},
+{
+"d": "2033-01-30",
+"n": "Lunar New Year's Eve",
+"e": 1
+},
+{
+"d": "2033-01-31",
+"n": "Lunar New Year",
+"e": 1
+},
+{
+"d": "2033-02-01",
+"n": "Second Day of Lunar New Year",
+"e": 1
+},
+{
+"d": "2033-02-02",
+"n": "Third Day of Lunar New Year",
+"e": 1
+},
+{
+"d": "2033-02-03",
+"n": "Fourth Day of Lunar New Year",
+"e": 1
+},
+{
+"d": "2033-02-04",
+"n": "Fifth Day of Lunar New Year",
+"e": 1
+},
+{
+"d": "2033-04-09",
+"n": "Hung Kings' Commemoration Day",
+"e": 1
+},
+{
+"d": "2033-04-11",
+"n": "Hung Kings' Commemoration Day (observed)",
+"e": 1
+},
+{
+"d": "2033-04-30",
+"n": "Liberation Day/Reunification Day",
+"e": 1
+},
+{
+"d": "2033-05-01",
+"n": "International Labor Day",
+"e": 1
+},
+{
+"d": "2033-05-02",
+"n": "Liberation Day/Reunification Day (observed)",
+"e": 1
+},
+{
+"d": "2033-05-03",
+"n": "International Labor Day (observed)",
+"e": 1
+},
+{
+"d": "2033-07-27",
+"n": "Fatherland Gratitude Day (War Invalids and Martyrs Day)",
+"e": 1
+},
+{
+"d": "2033-09-01",
+"n": "National Day",
+"e": 1
+},
+{
+"d": "2033-09-02",
+"n": "National Day",
+"e": 1
+},
+{
+"d": "2033-11-24",
+"n": "Vietnam Cultural Day",
+"e": 1
+},
+{
+"d": "2034-01-01",
+"n": "New Year's Day",
+"e": 1
+},
+{
+"d": "2034-01-02",
+"n": "New Year's Day (observed)",
+"e": 1
+},
+{
+"d": "2034-02-17",
+"n": "29 of Lunar New Year",
+"e": 1
+},
+{
+"d": "2034-02-18",
+"n": "Lunar New Year's Eve",
+"e": 1
+},
+{
+"d": "2034-02-19",
+"n": "Lunar New Year",
+"e": 1
+},
+{
+"d": "2034-02-20",
+"n": "Second Day of Lunar New Year",
+"e": 1
+},
+{
+"d": "2034-02-21",
+"n": "Third Day of Lunar New Year",
+"e": 1
+},
+{
+"d": "2034-02-22",
+"n": "Fourth Day of Lunar New Year",
+"e": 1
+},
+{
+"d": "2034-02-23",
+"n": "Fifth Day of Lunar New Year",
+"e": 1
+},
+{
+"d": "2034-04-28",
+"n": "Hung Kings' Commemoration Day",
+"e": 1
+},
+{
+"d": "2034-04-30",
+"n": "Liberation Day/Reunification Day",
+"e": 1
+},
+{
+"d": "2034-05-01",
+"n": "International Labor Day",
+"e": 1
+},
+{
+"d": "2034-05-02",
+"n": "Liberation Day/Reunification Day (observed)",
+"e": 1
+},
+{
+"d": "2034-07-27",
+"n": "Fatherland Gratitude Day (War Invalids and Martyrs Day)",
+"e": 1
+},
+{
+"d": "2034-09-01",
+"n": "National Day",
+"e": 1
+},
+{
+"d": "2034-09-02",
+"n": "National Day",
+"e": 1
+},
+{
+"d": "2034-09-04",
+"n": "National Day (observed)",
+"e": 1
+},
+{
+"d": "2034-11-24",
+"n": "Vietnam Cultural Day",
+"e": 1
+},
+{
+"d": "2035-01-01",
+"n": "New Year's Day",
+"e": 1
+},
+{
+"d": "2035-02-06",
+"n": "29 of Lunar New Year",
+"e": 1
+},
+{
+"d": "2035-02-07",
+"n": "Lunar New Year's Eve",
+"e": 1
+},
+{
+"d": "2035-02-08",
+"n": "Lunar New Year",
+"e": 1
+},
+{
+"d": "2035-02-09",
+"n": "Second Day of Lunar New Year",
+"e": 1
+},
+{
+"d": "2035-02-10",
+"n": "Third Day of Lunar New Year",
+"e": 1
+},
+{
+"d": "2035-02-11",
+"n": "Fourth Day of Lunar New Year",
+"e": 1
+},
+{
+"d": "2035-02-12",
+"n": "Fifth Day of Lunar New Year",
+"e": 1
+},
+{
+"d": "2035-04-17",
+"n": "Hung Kings' Commemoration Day",
+"e": 1
+},
+{
+"d": "2035-04-30",
+"n": "Liberation Day/Reunification Day",
+"e": 1
+},
+{
+"d": "2035-05-01",
+"n": "International Labor Day",
+"e": 1
+},
+{
+"d": "2035-07-27",
+"n": "Fatherland Gratitude Day (War Invalids and Martyrs Day)",
+"e": 1
+},
+{
+"d": "2035-09-02",
+"n": "National Day",
+"e": 1
+},
+{
+"d": "2035-09-03",
+"n": "National Day",
+"e": 1
+},
+{
+"d": "2035-09-04",
+"n": "National Day (observed)",
+"e": 1
+},
+{
+"d": "2035-11-24",
+"n": "Vietnam Cultural Day",
+"e": 1
+},
+{
+"d": "2035-11-26",
+"n": "Vietnam Cultural Day (observed)",
+"e": 1
+}
+]
+},
+{
+"id": "MY",
+"name": "Malaysia",
+"flag": "🇲🇾",
+"detail": "Kuala Lumpur public holidays incl. replacement days",
+"confirmedThrough": 2027,
+"holidays": [
+{
+"d": "2020-01-01",
+"n": "New Year's Day"
+},
+{
+"d": "2020-01-25",
+"n": "Chinese New Year"
+},
+{
+"d": "2020-01-26",
+"n": "Chinese New Year (Second Day)"
+},
+{
+"d": "2020-01-27",
+"n": "Chinese New Year (Second Day) (observed)"
+},
+{
+"d": "2020-02-01",
+"n": "Federal Territory Day"
+},
+{
+"d": "2020-02-08",
+"n": "Thaipusam"
+},
+{
+"d": "2020-05-01",
+"n": "Labor Day"
+},
+{
+"d": "2020-05-07",
+"n": "Vesak Day"
+},
+{
+"d": "2020-05-10",
+"n": "Nuzul Al-Quran Day"
+},
+{
+"d": "2020-05-11",
+"n": "Nuzul Al-Quran Day (observed)"
+},
+{
+"d": "2020-05-24",
+"n": "Eid al-Fitr"
+},
+{
+"d": "2020-05-25",
+"n": "Eid al-Fitr (Second Day)"
+},
+{
+"d": "2020-05-26",
+"n": "Eid al-Fitr (observed)"
+},
+{
+"d": "2020-06-08",
+"n": "Birthday of HM Yang di-Pertuan Agong"
+},
+{
+"d": "2020-07-31",
+"n": "Eid al-Adha"
+},
+{
+"d": "2020-08-20",
+"n": "Islamic New Year"
+},
+{
+"d": "2020-08-31",
+"n": "National Day"
+},
+{
+"d": "2020-09-16",
+"n": "Malaysia Day"
+},
+{
+"d": "2020-10-29",
+"n": "Prophet Muhammad's Birthday"
+},
+{
+"d": "2020-11-14",
+"n": "Diwali"
+},
+{
+"d": "2020-12-25",
+"n": "Christmas Day"
+},
+{
+"d": "2021-01-01",
+"n": "New Year's Day"
+},
+{
+"d": "2021-01-28",
+"n": "Thaipusam"
+},
+{
+"d": "2021-02-01",
+"n": "Federal Territory Day"
+},
+{
+"d": "2021-02-12",
+"n": "Chinese New Year"
+},
+{
+"d": "2021-02-13",
+"n": "Chinese New Year (Second Day)"
+},
+{
+"d": "2021-04-29",
+"n": "Nuzul Al-Quran Day"
+},
+{
+"d": "2021-05-01",
+"n": "Labor Day"
+},
+{
+"d": "2021-05-13",
+"n": "Eid al-Fitr"
+},
+{
+"d": "2021-05-14",
+"n": "Eid al-Fitr (Second Day)"
+},
+{
+"d": "2021-05-26",
+"n": "Vesak Day"
+},
+{
+"d": "2021-06-07",
+"n": "Birthday of HM Yang di-Pertuan Agong"
+},
+{
+"d": "2021-07-20",
+"n": "Eid al-Adha"
+},
+{
+"d": "2021-08-10",
+"n": "Islamic New Year"
+},
+{
+"d": "2021-08-31",
+"n": "National Day"
+},
+{
+"d": "2021-09-16",
+"n": "Malaysia Day"
+},
+{
+"d": "2021-10-19",
+"n": "Prophet Muhammad's Birthday"
+},
+{
+"d": "2021-11-04",
+"n": "Diwali"
+},
+{
+"d": "2021-12-03",
+"n": "Malaysia Cup Holiday"
+},
+{
+"d": "2021-12-25",
+"n": "Christmas Day"
+},
+{
+"d": "2022-01-01",
+"n": "New Year's Day"
+},
+{
+"d": "2022-01-18",
+"n": "Thaipusam"
+},
+{
+"d": "2022-02-01",
+"n": "Chinese New Year; Federal Territory Day"
+},
+{
+"d": "2022-02-02",
+"n": "Chinese New Year (Second Day)"
+},
+{
+"d": "2022-04-19",
+"n": "Nuzul Al-Quran Day"
+},
+{
+"d": "2022-05-01",
+"n": "Labor Day"
+},
+{
+"d": "2022-05-02",
+"n": "Eid al-Fitr"
+},
+{
+"d": "2022-05-03",
+"n": "Eid al-Fitr (Second Day)"
+},
+{
+"d": "2022-05-04",
+"n": "Labor Day (observed)"
+},
+{
+"d": "2022-05-15",
+"n": "Vesak Day"
+},
+{
+"d": "2022-05-16",
+"n": "Vesak Day (observed)"
+},
+{
+"d": "2022-06-06",
+"n": "Birthday of HM Yang di-Pertuan Agong"
+},
+{
+"d": "2022-07-10",
+"n": "Eid al-Adha"
+},
+{
+"d": "2022-07-11",
+"n": "Eid al-Adha (observed)"
+},
+{
+"d": "2022-07-30",
+"n": "Islamic New Year"
+},
+{
+"d": "2022-08-31",
+"n": "National Day"
+},
+{
+"d": "2022-09-16",
+"n": "Malaysia Day"
+},
+{
+"d": "2022-10-10",
+"n": "Prophet Muhammad's Birthday"
+},
+{
+"d": "2022-10-24",
+"n": "Diwali"
+},
+{
+"d": "2022-11-18",
+"n": "General election additional holiday"
+},
+{
+"d": "2022-11-19",
+"n": "General election additional holiday"
+},
+{
+"d": "2022-11-28",
+"n": "Additional holiday"
+},
+{
+"d": "2022-12-25",
+"n": "Christmas Day"
+},
+{
+"d": "2022-12-26",
+"n": "Christmas Day (observed)"
+},
+{
+"d": "2023-01-01",
+"n": "New Year's Day"
+},
+{
+"d": "2023-01-02",
+"n": "New Year's Day (observed)"
+},
+{
+"d": "2023-01-22",
+"n": "Chinese New Year"
+},
+{
+"d": "2023-01-23",
+"n": "Chinese New Year (Second Day)"
+},
+{
+"d": "2023-01-24",
+"n": "Chinese New Year (observed)"
+},
+{
+"d": "2023-02-01",
+"n": "Federal Territory Day"
+},
+{
+"d": "2023-02-05",
+"n": "Thaipusam"
+},
+{
+"d": "2023-02-06",
+"n": "Thaipusam (observed)"
+},
+{
+"d": "2023-04-08",
+"n": "Nuzul Al-Quran Day"
+},
+{
+"d": "2023-04-21",
+"n": "Eid al-Fitr (additional holiday)"
+},
+{
+"d": "2023-04-22",
+"n": "Eid al-Fitr"
+},
+{
+"d": "2023-04-23",
+"n": "Eid al-Fitr (Second Day)"
+},
+{
+"d": "2023-04-24",
+"n": "Eid al-Fitr (Second Day) (observed)"
+},
+{
+"d": "2023-05-01",
+"n": "Labor Day"
+},
+{
+"d": "2023-05-04",
+"n": "Vesak Day"
+},
+{
+"d": "2023-06-05",
+"n": "Birthday of HM Yang di-Pertuan Agong"
+},
+{
+"d": "2023-06-29",
+"n": "Eid al-Adha"
+},
+{
+"d": "2023-07-19",
+"n": "Islamic New Year"
+},
+{
+"d": "2023-08-31",
+"n": "National Day"
+},
+{
+"d": "2023-09-16",
+"n": "Malaysia Day"
+},
+{
+"d": "2023-09-28",
+"n": "Prophet Muhammad's Birthday"
+},
+{
+"d": "2023-11-12",
+"n": "Diwali"
+},
+{
+"d": "2023-11-13",
+"n": "Diwali (observed)"
+},
+{
+"d": "2023-12-25",
+"n": "Christmas Day"
+},
+{
+"d": "2024-01-01",
+"n": "New Year's Day"
+},
+{
+"d": "2024-01-25",
+"n": "Thaipusam"
+},
+{
+"d": "2024-02-01",
+"n": "Federal Territory Day"
+},
+{
+"d": "2024-02-10",
+"n": "Chinese New Year"
+},
+{
+"d": "2024-02-11",
+"n": "Chinese New Year (Second Day)"
+},
+{
+"d": "2024-02-12",
+"n": "Chinese New Year (Second Day) (observed)"
+},
+{
+"d": "2024-03-28",
+"n": "Nuzul Al-Quran Day"
+},
+{
+"d": "2024-04-10",
+"n": "Eid al-Fitr"
+},
+{
+"d": "2024-04-11",
+"n": "Eid al-Fitr (Second Day)"
+},
+{
+"d": "2024-05-01",
+"n": "Labor Day"
+},
+{
+"d": "2024-05-22",
+"n": "Vesak Day"
+},
+{
+"d": "2024-06-03",
+"n": "Birthday of HM Yang di-Pertuan Agong"
+},
+{
+"d": "2024-06-17",
+"n": "Eid al-Adha"
+},
+{
+"d": "2024-07-07",
+"n": "Islamic New Year"
+},
+{
+"d": "2024-08-31",
+"n": "National Day"
+},
+{
+"d": "2024-09-16",
+"n": "Malaysia Day; Prophet Muhammad's Birthday"
+},
+{
+"d": "2024-10-31",
+"n": "Diwali"
+},
+{
+"d": "2024-12-25",
+"n": "Christmas Day"
+},
+{
+"d": "2025-01-01",
+"n": "New Year's Day"
+},
+{
+"d": "2025-01-29",
+"n": "Chinese New Year"
+},
+{
+"d": "2025-01-30",
+"n": "Chinese New Year (Second Day)"
+},
+{
+"d": "2025-02-01",
+"n": "Federal Territory Day"
+},
+{
+"d": "2025-02-11",
+"n": "Thaipusam"
+},
+{
+"d": "2025-03-18",
+"n": "Nuzul Al-Quran Day"
+},
+{
+"d": "2025-03-31",
+"n": "Eid al-Fitr"
+},
+{
+"d": "2025-04-01",
+"n": "Eid al-Fitr (Second Day)"
+},
+{
+"d": "2025-05-01",
+"n": "Labor Day"
+},
+{
+"d": "2025-05-12",
+"n": "Vesak Day"
+},
+{
+"d": "2025-06-02",
+"n": "Birthday of HM Yang di-Pertuan Agong"
+},
+{
+"d": "2025-06-07",
+"n": "Eid al-Adha"
+},
+{
+"d": "2025-06-27",
+"n": "Islamic New Year"
+},
+{
+"d": "2025-08-31",
+"n": "National Day"
+},
+{
+"d": "2025-09-01",
+"n": "National Day (observed)"
+},
+{
+"d": "2025-09-05",
+"n": "Prophet Muhammad's Birthday"
+},
+{
+"d": "2025-09-15",
+"n": "Additional holiday"
+},
+{
+"d": "2025-09-16",
+"n": "Malaysia Day"
+},
+{
+"d": "2025-10-20",
+"n": "Diwali"
+},
+{
+"d": "2025-12-25",
+"n": "Christmas Day"
+},
+{
+"d": "2026-01-01",
+"n": "New Year's Day"
+},
+{
+"d": "2026-02-01",
+"n": "Federal Territory Day; Thaipusam"
+},
+{
+"d": "2026-02-02",
+"n": "Federal Territory Day (observed); Thaipusam (observed)"
+},
+{
+"d": "2026-02-17",
+"n": "Chinese New Year"
+},
+{
+"d": "2026-02-18",
+"n": "Chinese New Year (Second Day)"
+},
+{
+"d": "2026-03-07",
+"n": "Nuzul Al-Quran Day"
+},
+{
+"d": "2026-03-20",
+"n": "Eid al-Fitr (additional holiday)"
+},
+{
+"d": "2026-03-21",
+"n": "Eid al-Fitr"
+},
+{
+"d": "2026-03-22",
+"n": "Eid al-Fitr (Second Day)"
+},
+{
+"d": "2026-03-23",
+"n": "Eid al-Fitr (Second Day) (observed)"
+},
+{
+"d": "2026-05-01",
+"n": "Labor Day"
+},
+{
+"d": "2026-05-27",
+"n": "Eid al-Adha"
+},
+{
+"d": "2026-05-31",
+"n": "Vesak Day"
+},
+{
+"d": "2026-06-01",
+"n": "Birthday of HM Yang di-Pertuan Agong"
+},
+{
+"d": "2026-06-02",
+"n": "Vesak Day (observed)"
+},
+{
+"d": "2026-06-17",
+"n": "Islamic New Year"
+},
+{
+"d": "2026-08-25",
+"n": "Prophet Muhammad's Birthday"
+},
+{
+"d": "2026-08-31",
+"n": "National Day"
+},
+{
+"d": "2026-09-16",
+"n": "Malaysia Day"
+},
+{
+"d": "2026-11-08",
+"n": "Diwali"
+},
+{
+"d": "2026-11-09",
+"n": "Diwali (observed)"
+},
+{
+"d": "2026-12-25",
+"n": "Christmas Day"
+},
+{
+"d": "2027-01-01",
+"n": "New Year's Day"
+},
+{
+"d": "2027-01-22",
+"n": "Thaipusam"
+},
+{
+"d": "2027-02-01",
+"n": "Federal Territory Day"
+},
+{
+"d": "2027-02-06",
+"n": "Chinese New Year"
+},
+{
+"d": "2027-02-07",
+"n": "Chinese New Year (Second Day)"
+},
+{
+"d": "2027-02-08",
+"n": "Chinese New Year (Second Day) (observed)"
+},
+{
+"d": "2027-02-24",
+"n": "Nuzul Al-Quran Day"
+},
+{
+"d": "2027-03-10",
+"n": "Eid al-Fitr"
+},
+{
+"d": "2027-03-11",
+"n": "Eid al-Fitr (Second Day)"
+},
+{
+"d": "2027-05-01",
+"n": "Labor Day"
+},
+{
+"d": "2027-05-17",
+"n": "Eid al-Adha"
+},
+{
+"d": "2027-05-20",
+"n": "Vesak Day"
+},
+{
+"d": "2027-06-06",
+"n": "Islamic New Year"
+},
+{
+"d": "2027-06-07",
+"n": "Birthday of HM Yang di-Pertuan Agong"
+},
+{
+"d": "2027-06-08",
+"n": "Awal Muharram (replacement)"
+},
+{
+"d": "2027-08-15",
+"n": "Prophet Muhammad's Birthday"
+},
+{
+"d": "2027-08-16",
+"n": "Prophet Muhammad's Birthday (observed)"
+},
+{
+"d": "2027-08-31",
+"n": "National Day"
+},
+{
+"d": "2027-09-16",
+"n": "Malaysia Day"
+},
+{
+"d": "2027-10-28",
+"n": "Diwali"
+},
+{
+"d": "2027-12-25",
+"n": "Christmas Day"
+},
+{
+"d": "2028-01-01",
+"n": "New Year's Day",
+"e": 1
+},
+{
+"d": "2028-01-26",
+"n": "Chinese New Year",
+"e": 1
+},
+{
+"d": "2028-01-27",
+"n": "Chinese New Year (Second Day)",
+"e": 1
+},
+{
+"d": "2028-02-01",
+"n": "Federal Territory Day",
+"e": 1
+},
+{
+"d": "2028-02-09",
+"n": "Thaipusam",
+"e": 1
+},
+{
+"d": "2028-02-13",
+"n": "Nuzul Al-Quran Day",
+"e": 1
+},
+{
+"d": "2028-02-14",
+"n": "Nuzul Al-Quran Day (observed, estimated)",
+"e": 1
+},
+{
+"d": "2028-02-27",
+"n": "Eid al-Fitr",
+"e": 1
+},
+{
+"d": "2028-02-28",
+"n": "Eid al-Fitr (Second Day)",
+"e": 1
+},
+{
+"d": "2028-02-29",
+"n": "Eid al-Fitr (observed, estimated)",
+"e": 1
+},
+{
+"d": "2028-05-01",
+"n": "Labor Day",
+"e": 1
+},
+{
+"d": "2028-05-05",
+"n": "Eid al-Adha",
+"e": 1
+},
+{
+"d": "2028-05-09",
+"n": "Vesak Day",
+"e": 1
+},
+{
+"d": "2028-05-26",
+"n": "Islamic New Year",
+"e": 1
+},
+{
+"d": "2028-06-05",
+"n": "Birthday of HM Yang di-Pertuan Agong",
+"e": 1
+},
+{
+"d": "2028-08-04",
+"n": "Prophet Muhammad's Birthday",
+"e": 1
+},
+{
+"d": "2028-08-31",
+"n": "National Day",
+"e": 1
+},
+{
+"d": "2028-09-16",
+"n": "Malaysia Day",
+"e": 1
+},
+{
+"d": "2028-11-15",
+"n": "Diwali",
+"e": 1
+},
+{
+"d": "2028-12-25",
+"n": "Christmas Day",
+"e": 1
+},
+{
+"d": "2029-01-01",
+"n": "New Year's Day",
+"e": 1
+},
+{
+"d": "2029-01-29",
+"n": "Thaipusam",
+"e": 1
+},
+{
+"d": "2029-02-01",
+"n": "Federal Territory Day; Nuzul Al-Quran Day",
+"e": 1
+},
+{
+"d": "2029-02-13",
+"n": "Chinese New Year",
+"e": 1
+},
+{
+"d": "2029-02-14",
+"n": "Chinese New Year (Second Day)",
+"e": 1
+},
+{
+"d": "2029-02-15",
+"n": "Eid al-Fitr",
+"e": 1
+},
+{
+"d": "2029-02-16",
+"n": "Eid al-Fitr (Second Day)",
+"e": 1
+},
+{
+"d": "2029-04-25",
+"n": "Eid al-Adha",
+"e": 1
+},
+{
+"d": "2029-05-01",
+"n": "Labor Day",
+"e": 1
+},
+{
+"d": "2029-05-15",
+"n": "Islamic New Year",
+"e": 1
+},
+{
+"d": "2029-05-27",
+"n": "Vesak Day",
+"e": 1
+},
+{
+"d": "2029-05-28",
+"n": "Vesak Day (observed, estimated)",
+"e": 1
+},
+{
+"d": "2029-06-04",
+"n": "Birthday of HM Yang di-Pertuan Agong",
+"e": 1
+},
+{
+"d": "2029-07-24",
+"n": "Prophet Muhammad's Birthday",
+"e": 1
+},
+{
+"d": "2029-08-31",
+"n": "National Day",
+"e": 1
+},
+{
+"d": "2029-09-16",
+"n": "Malaysia Day",
+"e": 1
+},
+{
+"d": "2029-09-17",
+"n": "Malaysia Day (observed)",
+"e": 1
+},
+{
+"d": "2029-11-05",
+"n": "Diwali",
+"e": 1
+},
+{
+"d": "2029-12-25",
+"n": "Christmas Day",
+"e": 1
+},
+{
+"d": "2030-01-01",
+"n": "New Year's Day",
+"e": 1
+},
+{
+"d": "2030-01-18",
+"n": "Thaipusam",
+"e": 1
+},
+{
+"d": "2030-01-22",
+"n": "Nuzul Al-Quran Day",
+"e": 1
+},
+{
+"d": "2030-02-01",
+"n": "Federal Territory Day",
+"e": 1
+},
+{
+"d": "2030-02-03",
+"n": "Chinese New Year",
+"e": 1
+},
+{
+"d": "2030-02-04",
+"n": "Chinese New Year (Second Day); Eid al-Fitr",
+"e": 1
+},
+{
+"d": "2030-02-05",
+"n": "Eid al-Fitr (Second Day)",
+"e": 1
+},
+{
+"d": "2030-02-06",
+"n": "Chinese New Year (observed, estimated)",
+"e": 1
+},
+{
+"d": "2030-04-14",
+"n": "Eid al-Adha",
+"e": 1
+},
+{
+"d": "2030-04-15",
+"n": "Eid al-Adha (observed, estimated)",
+"e": 1
+},
+{
+"d": "2030-05-01",
+"n": "Labor Day",
+"e": 1
+},
+{
+"d": "2030-05-04",
+"n": "Islamic New Year",
+"e": 1
+},
+{
+"d": "2030-05-16",
+"n": "Vesak Day",
+"e": 1
+},
+{
+"d": "2030-06-03",
+"n": "Birthday of HM Yang di-Pertuan Agong",
+"e": 1
+},
+{
+"d": "2030-07-13",
+"n": "Prophet Muhammad's Birthday",
+"e": 1
+},
+{
+"d": "2030-08-31",
+"n": "National Day",
+"e": 1
+},
+{
+"d": "2030-09-16",
+"n": "Malaysia Day",
+"e": 1
+},
+{
+"d": "2030-10-26",
+"n": "Diwali",
+"e": 1
+},
+{
+"d": "2030-12-25",
+"n": "Christmas Day",
+"e": 1
+},
+{
+"d": "2031-01-01",
+"n": "New Year's Day",
+"e": 1
+},
+{
+"d": "2031-01-11",
+"n": "Nuzul Al-Quran Day",
+"e": 1
+},
+{
+"d": "2031-01-23",
+"n": "Chinese New Year",
+"e": 1
+},
+{
+"d": "2031-01-24",
+"n": "Chinese New Year (Second Day)",
+"e": 1
+},
+{
+"d": "2031-01-25",
+"n": "Eid al-Fitr",
+"e": 1
+},
+{
+"d": "2031-01-26",
+"n": "Eid al-Fitr (Second Day)",
+"e": 1
+},
+{
+"d": "2031-01-27",
+"n": "Eid al-Fitr (Second Day) (observed, estimated)",
+"e": 1
+},
+{
+"d": "2031-02-01",
+"n": "Federal Territory Day",
+"e": 1
+},
+{
+"d": "2031-02-06",
+"n": "Thaipusam",
+"e": 1
+},
+{
+"d": "2031-04-03",
+"n": "Eid al-Adha",
+"e": 1
+},
+{
+"d": "2031-04-23",
+"n": "Islamic New Year",
+"e": 1
+},
+{
+"d": "2031-05-01",
+"n": "Labor Day",
+"e": 1
+},
+{
+"d": "2031-05-06",
+"n": "Vesak Day",
+"e": 1
+},
+{
+"d": "2031-06-02",
+"n": "Birthday of HM Yang di-Pertuan Agong",
+"e": 1
+},
+{
+"d": "2031-07-02",
+"n": "Prophet Muhammad's Birthday",
+"e": 1
+},
+{
+"d": "2031-08-31",
+"n": "National Day",
+"e": 1
+},
+{
+"d": "2031-09-01",
+"n": "National Day (observed)",
+"e": 1
+},
+{
+"d": "2031-09-16",
+"n": "Malaysia Day",
+"e": 1
+},
+{
+"d": "2031-11-14",
+"n": "Diwali",
+"e": 1
+},
+{
+"d": "2031-12-25",
+"n": "Christmas Day",
+"e": 1
+},
+{
+"d": "2032-01-01",
+"n": "New Year's Day; Nuzul Al-Quran Day",
+"e": 1
+},
+{
+"d": "2032-01-14",
+"n": "Eid al-Fitr",
+"e": 1
+},
+{
+"d": "2032-01-15",
+"n": "Eid al-Fitr (Second Day)",
+"e": 1
+},
+{
+"d": "2032-01-27",
+"n": "Thaipusam",
+"e": 1
+},
+{
+"d": "2032-02-01",
+"n": "Federal Territory Day",
+"e": 1
+},
+{
+"d": "2032-02-02",
+"n": "Federal Territory Day (observed)",
+"e": 1
+},
+{
+"d": "2032-02-11",
+"n": "Chinese New Year",
+"e": 1
+},
+{
+"d": "2032-02-12",
+"n": "Chinese New Year (Second Day)",
+"e": 1
+},
+{
+"d": "2032-03-22",
+"n": "Eid al-Adha",
+"e": 1
+},
+{
+"d": "2032-04-12",
+"n": "Islamic New Year",
+"e": 1
+},
+{
+"d": "2032-05-01",
+"n": "Labor Day",
+"e": 1
+},
+{
+"d": "2032-05-23",
+"n": "Vesak Day",
+"e": 1
+},
+{
+"d": "2032-05-24",
+"n": "Vesak Day (observed, estimated)",
+"e": 1
+},
+{
+"d": "2032-06-07",
+"n": "Birthday of HM Yang di-Pertuan Agong",
+"e": 1
+},
+{
+"d": "2032-06-21",
+"n": "Prophet Muhammad's Birthday",
+"e": 1
+},
+{
+"d": "2032-08-31",
+"n": "National Day",
+"e": 1
+},
+{
+"d": "2032-09-16",
+"n": "Malaysia Day",
+"e": 1
+},
+{
+"d": "2032-11-02",
+"n": "Diwali",
+"e": 1
+},
+{
+"d": "2032-12-20",
+"n": "Nuzul Al-Quran Day",
+"e": 1
+},
+{
+"d": "2032-12-25",
+"n": "Christmas Day",
+"e": 1
+},
+{
+"d": "2033-01-01",
+"n": "New Year's Day",
+"e": 1
+},
+{
+"d": "2033-01-03",
+"n": "Eid al-Fitr",
+"e": 1
+},
+{
+"d": "2033-01-04",
+"n": "Eid al-Fitr (Second Day)",
+"e": 1
+},
+{
+"d": "2033-01-31",
+"n": "Chinese New Year",
+"e": 1
+},
+{
+"d": "2033-02-01",
+"n": "Chinese New Year (Second Day); Federal Territory Day",
+"e": 1
+},
+{
+"d": "2033-02-14",
+"n": "Thaipusam",
+"e": 1
+},
+{
+"d": "2033-03-12",
+"n": "Eid al-Adha",
+"e": 1
+},
+{
+"d": "2033-04-01",
+"n": "Islamic New Year",
+"e": 1
+},
+{
+"d": "2033-05-01",
+"n": "Labor Day",
+"e": 1
+},
+{
+"d": "2033-05-02",
+"n": "Labor Day (observed)",
+"e": 1
+},
+{
+"d": "2033-05-13",
+"n": "Vesak Day",
+"e": 1
+},
+{
+"d": "2033-06-06",
+"n": "Birthday of HM Yang di-Pertuan Agong",
+"e": 1
+},
+{
+"d": "2033-06-10",
+"n": "Prophet Muhammad's Birthday",
+"e": 1
+},
+{
+"d": "2033-08-31",
+"n": "National Day",
+"e": 1
+},
+{
+"d": "2033-09-16",
+"n": "Malaysia Day",
+"e": 1
+},
+{
+"d": "2033-10-22",
+"n": "Diwali",
+"e": 1
+},
+{
+"d": "2033-12-10",
+"n": "Nuzul Al-Quran Day",
+"e": 1
+},
+{
+"d": "2033-12-23",
+"n": "Eid al-Fitr",
+"e": 1
+},
+{
+"d": "2033-12-24",
+"n": "Eid al-Fitr (Second Day)",
+"e": 1
+},
+{
+"d": "2033-12-25",
+"n": "Christmas Day",
+"e": 1
+},
+{
+"d": "2033-12-26",
+"n": "Christmas Day (observed)",
+"e": 1
+},
+{
+"d": "2034-01-01",
+"n": "New Year's Day",
+"e": 1
+},
+{
+"d": "2034-01-02",
+"n": "New Year's Day (observed)",
+"e": 1
+},
+{
+"d": "2034-02-01",
+"n": "Federal Territory Day",
+"e": 1
+},
+{
+"d": "2034-02-03",
+"n": "Thaipusam",
+"e": 1
+},
+{
+"d": "2034-02-19",
+"n": "Chinese New Year",
+"e": 1
+},
+{
+"d": "2034-02-20",
+"n": "Chinese New Year (Second Day)",
+"e": 1
+},
+{
+"d": "2034-02-21",
+"n": "Chinese New Year (observed, estimated)",
+"e": 1
+},
+{
+"d": "2034-03-01",
+"n": "Eid al-Adha",
+"e": 1
+},
+{
+"d": "2034-03-22",
+"n": "Islamic New Year",
+"e": 1
+},
+{
+"d": "2034-05-01",
+"n": "Labor Day",
+"e": 1
+},
+{
+"d": "2034-05-03",
+"n": "Vesak Day",
+"e": 1
+},
+{
+"d": "2034-05-30",
+"n": "Prophet Muhammad's Birthday",
+"e": 1
+},
+{
+"d": "2034-06-05",
+"n": "Birthday of HM Yang di-Pertuan Agong",
+"e": 1
+},
+{
+"d": "2034-08-31",
+"n": "National Day",
+"e": 1
+},
+{
+"d": "2034-09-16",
+"n": "Malaysia Day",
+"e": 1
+},
+{
+"d": "2034-11-10",
+"n": "Diwali",
+"e": 1
+},
+{
+"d": "2034-11-29",
+"n": "Nuzul Al-Quran Day",
+"e": 1
+},
+{
+"d": "2034-12-12",
+"n": "Eid al-Fitr",
+"e": 1
+},
+{
+"d": "2034-12-13",
+"n": "Eid al-Fitr (Second Day)",
+"e": 1
+},
+{
+"d": "2034-12-25",
+"n": "Christmas Day",
+"e": 1
+},
+{
+"d": "2035-01-01",
+"n": "New Year's Day",
+"e": 1
+},
+{
+"d": "2035-01-23",
+"n": "Thaipusam",
+"e": 1
+},
+{
+"d": "2035-02-01",
+"n": "Federal Territory Day",
+"e": 1
+},
+{
+"d": "2035-02-08",
+"n": "Chinese New Year",
+"e": 1
+},
+{
+"d": "2035-02-09",
+"n": "Chinese New Year (Second Day)",
+"e": 1
+},
+{
+"d": "2035-02-19",
+"n": "Eid al-Adha",
+"e": 1
+},
+{
+"d": "2035-03-11",
+"n": "Islamic New Year",
+"e": 1
+},
+{
+"d": "2035-05-01",
+"n": "Labor Day",
+"e": 1
+},
+{
+"d": "2035-05-20",
+"n": "Prophet Muhammad's Birthday",
+"e": 1
+},
+{
+"d": "2035-05-21",
+"n": "Prophet Muhammad's Birthday (observed, estimated)",
+"e": 1
+},
+{
+"d": "2035-05-22",
+"n": "Vesak Day",
+"e": 1
+},
+{
+"d": "2035-06-04",
+"n": "Birthday of HM Yang di-Pertuan Agong",
+"e": 1
+},
+{
+"d": "2035-08-31",
+"n": "National Day",
+"e": 1
+},
+{
+"d": "2035-09-16",
+"n": "Malaysia Day",
+"e": 1
+},
+{
+"d": "2035-09-17",
+"n": "Malaysia Day (observed)",
+"e": 1
+},
+{
+"d": "2035-10-30",
+"n": "Diwali",
+"e": 1
+},
+{
+"d": "2035-11-18",
+"n": "Nuzul Al-Quran Day",
+"e": 1
+},
+{
+"d": "2035-11-19",
+"n": "Nuzul Al-Quran Day (observed, estimated)",
+"e": 1
+},
+{
+"d": "2035-12-01",
+"n": "Eid al-Fitr",
+"e": 1
+},
+{
+"d": "2035-12-02",
+"n": "Eid al-Fitr (Second Day)",
+"e": 1
+},
+{
+"d": "2035-12-03",
+"n": "Eid al-Fitr (Second Day) (observed, estimated)",
+"e": 1
+},
+{
+"d": "2035-12-25",
+"n": "Christmas Day",
+"e": 1
+}
+]
+},
+{
+"id": "AU",
+"name": "Australia (Sydney)",
+"flag": "🇦🇺",
+"detail": "New South Wales public holidays + NSW Bank Holiday",
+"confirmedThrough": 2031,
+"holidays": [
+{
+"d": "2020-01-01",
+"n": "New Year's Day"
+},
+{
+"d": "2020-01-27",
+"n": "Australia Day"
+},
+{
+"d": "2020-04-10",
+"n": "Good Friday"
+},
+{
+"d": "2020-04-11",
+"n": "Easter Saturday"
+},
+{
+"d": "2020-04-12",
+"n": "Easter Sunday"
+},
+{
+"d": "2020-04-13",
+"n": "Easter Monday"
+},
+{
+"d": "2020-04-25",
+"n": "ANZAC Day"
+},
+{
+"d": "2020-06-08",
+"n": "Queen's Birthday"
+},
+{
+"d": "2020-08-03",
+"n": "Bank Holiday"
+},
+{
+"d": "2020-10-05",
+"n": "Labor Day"
+},
+{
+"d": "2020-12-25",
+"n": "Christmas Day"
+},
+{
+"d": "2020-12-26",
+"n": "Boxing Day"
+},
+{
+"d": "2020-12-28",
+"n": "Boxing Day (observed)"
+},
+{
+"d": "2021-01-01",
+"n": "New Year's Day"
+},
+{
+"d": "2021-01-26",
+"n": "Australia Day"
+},
+{
+"d": "2021-04-02",
+"n": "Good Friday"
+},
+{
+"d": "2021-04-03",
+"n": "Easter Saturday"
+},
+{
+"d": "2021-04-04",
+"n": "Easter Sunday"
+},
+{
+"d": "2021-04-05",
+"n": "Easter Monday"
+},
+{
+"d": "2021-04-25",
+"n": "ANZAC Day"
+},
+{
+"d": "2021-06-14",
+"n": "Queen's Birthday"
+},
+{
+"d": "2021-08-02",
+"n": "Bank Holiday"
+},
+{
+"d": "2021-10-04",
+"n": "Labor Day"
+},
+{
+"d": "2021-12-25",
+"n": "Christmas Day"
+},
+{
+"d": "2021-12-26",
+"n": "Boxing Day"
+},
+{
+"d": "2021-12-27",
+"n": "Christmas Day (observed)"
+},
+{
+"d": "2021-12-28",
+"n": "Boxing Day (observed)"
+},
+{
+"d": "2022-01-01",
+"n": "New Year's Day"
+},
+{
+"d": "2022-01-03",
+"n": "New Year's Day (observed)"
+},
+{
+"d": "2022-01-26",
+"n": "Australia Day"
+},
+{
+"d": "2022-04-15",
+"n": "Good Friday"
+},
+{
+"d": "2022-04-16",
+"n": "Easter Saturday"
+},
+{
+"d": "2022-04-17",
+"n": "Easter Sunday"
+},
+{
+"d": "2022-04-18",
+"n": "Easter Monday"
+},
+{
+"d": "2022-04-25",
+"n": "ANZAC Day"
+},
+{
+"d": "2022-06-13",
+"n": "Queen's Birthday"
+},
+{
+"d": "2022-08-01",
+"n": "Bank Holiday"
+},
+{
+"d": "2022-09-22",
+"n": "National Day of Mourning for Queen Elizabeth II"
+},
+{
+"d": "2022-10-03",
+"n": "Labor Day"
+},
+{
+"d": "2022-12-25",
+"n": "Christmas Day"
+},
+{
+"d": "2022-12-26",
+"n": "Boxing Day"
+},
+{
+"d": "2022-12-27",
+"n": "Christmas Day (observed)"
+},
+{
+"d": "2023-01-01",
+"n": "New Year's Day"
+},
+{
+"d": "2023-01-02",
+"n": "New Year's Day (observed)"
+},
+{
+"d": "2023-01-26",
+"n": "Australia Day"
+},
+{
+"d": "2023-04-07",
+"n": "Good Friday"
+},
+{
+"d": "2023-04-08",
+"n": "Easter Saturday"
+},
+{
+"d": "2023-04-09",
+"n": "Easter Sunday"
+},
+{
+"d": "2023-04-10",
+"n": "Easter Monday"
+},
+{
+"d": "2023-04-25",
+"n": "ANZAC Day"
+},
+{
+"d": "2023-06-12",
+"n": "King's Birthday"
+},
+{
+"d": "2023-08-07",
+"n": "Bank Holiday"
+},
+{
+"d": "2023-10-02",
+"n": "Labor Day"
+},
+{
+"d": "2023-12-25",
+"n": "Christmas Day"
+},
+{
+"d": "2023-12-26",
+"n": "Boxing Day"
+},
+{
+"d": "2024-01-01",
+"n": "New Year's Day"
+},
+{
+"d": "2024-01-26",
+"n": "Australia Day"
+},
+{
+"d": "2024-03-29",
+"n": "Good Friday"
+},
+{
+"d": "2024-03-30",
+"n": "Easter Saturday"
+},
+{
+"d": "2024-03-31",
+"n": "Easter Sunday"
+},
+{
+"d": "2024-04-01",
+"n": "Easter Monday"
+},
+{
+"d": "2024-04-25",
+"n": "ANZAC Day"
+},
+{
+"d": "2024-06-10",
+"n": "King's Birthday"
+},
+{
+"d": "2024-08-05",
+"n": "Bank Holiday"
+},
+{
+"d": "2024-10-07",
+"n": "Labor Day"
+},
+{
+"d": "2024-12-25",
+"n": "Christmas Day"
+},
+{
+"d": "2024-12-26",
+"n": "Boxing Day"
+},
+{
+"d": "2025-01-01",
+"n": "New Year's Day"
+},
+{
+"d": "2025-01-27",
+"n": "Australia Day"
+},
+{
+"d": "2025-04-18",
+"n": "Good Friday"
+},
+{
+"d": "2025-04-19",
+"n": "Easter Saturday"
+},
+{
+"d": "2025-04-20",
+"n": "Easter Sunday"
+},
+{
+"d": "2025-04-21",
+"n": "Easter Monday"
+},
+{
+"d": "2025-04-25",
+"n": "ANZAC Day"
+},
+{
+"d": "2025-06-09",
+"n": "King's Birthday"
+},
+{
+"d": "2025-08-04",
+"n": "Bank Holiday"
+},
+{
+"d": "2025-10-06",
+"n": "Labor Day"
+},
+{
+"d": "2025-12-25",
+"n": "Christmas Day"
+},
+{
+"d": "2025-12-26",
+"n": "Boxing Day"
+},
+{
+"d": "2026-01-01",
+"n": "New Year's Day"
+},
+{
+"d": "2026-01-26",
+"n": "Australia Day"
+},
+{
+"d": "2026-04-03",
+"n": "Good Friday"
+},
+{
+"d": "2026-04-04",
+"n": "Easter Saturday"
+},
+{
+"d": "2026-04-05",
+"n": "Easter Sunday"
+},
+{
+"d": "2026-04-06",
+"n": "Easter Monday"
+},
+{
+"d": "2026-04-25",
+"n": "ANZAC Day"
+},
+{
+"d": "2026-04-27",
+"n": "ANZAC Day (observed)"
+},
+{
+"d": "2026-06-08",
+"n": "King's Birthday"
+},
+{
+"d": "2026-08-03",
+"n": "Bank Holiday"
+},
+{
+"d": "2026-10-05",
+"n": "Labor Day"
+},
+{
+"d": "2026-12-25",
+"n": "Christmas Day"
+},
+{
+"d": "2026-12-26",
+"n": "Boxing Day"
+},
+{
+"d": "2026-12-28",
+"n": "Boxing Day (observed)"
+},
+{
+"d": "2027-01-01",
+"n": "New Year's Day"
+},
+{
+"d": "2027-01-26",
+"n": "Australia Day"
+},
+{
+"d": "2027-03-26",
+"n": "Good Friday"
+},
+{
+"d": "2027-03-27",
+"n": "Easter Saturday"
+},
+{
+"d": "2027-03-28",
+"n": "Easter Sunday"
+},
+{
+"d": "2027-03-29",
+"n": "Easter Monday"
+},
+{
+"d": "2027-04-25",
+"n": "ANZAC Day"
+},
+{
+"d": "2027-04-26",
+"n": "ANZAC Day (observed)"
+},
+{
+"d": "2027-06-14",
+"n": "King's Birthday"
+},
+{
+"d": "2027-08-02",
+"n": "Bank Holiday"
+},
+{
+"d": "2027-10-04",
+"n": "Labor Day"
+},
+{
+"d": "2027-12-25",
+"n": "Christmas Day"
+},
+{
+"d": "2027-12-26",
+"n": "Boxing Day"
+},
+{
+"d": "2027-12-27",
+"n": "Christmas Day (observed)"
+},
+{
+"d": "2027-12-28",
+"n": "Boxing Day (observed)"
+},
+{
+"d": "2028-01-01",
+"n": "New Year's Day"
+},
+{
+"d": "2028-01-03",
+"n": "New Year's Day (observed)"
+},
+{
+"d": "2028-01-26",
+"n": "Australia Day"
+},
+{
+"d": "2028-04-14",
+"n": "Good Friday"
+},
+{
+"d": "2028-04-15",
+"n": "Easter Saturday"
+},
+{
+"d": "2028-04-16",
+"n": "Easter Sunday"
+},
+{
+"d": "2028-04-17",
+"n": "Easter Monday"
+},
+{
+"d": "2028-04-25",
+"n": "ANZAC Day"
+},
+{
+"d": "2028-06-12",
+"n": "King's Birthday"
+},
+{
+"d": "2028-08-07",
+"n": "Bank Holiday"
+},
+{
+"d": "2028-10-02",
+"n": "Labor Day"
+},
+{
+"d": "2028-12-25",
+"n": "Christmas Day"
+},
+{
+"d": "2028-12-26",
+"n": "Boxing Day"
+},
+{
+"d": "2029-01-01",
+"n": "New Year's Day"
+},
+{
+"d": "2029-01-26",
+"n": "Australia Day"
+},
+{
+"d": "2029-03-30",
+"n": "Good Friday"
+},
+{
+"d": "2029-03-31",
+"n": "Easter Saturday"
+},
+{
+"d": "2029-04-01",
+"n": "Easter Sunday"
+},
+{
+"d": "2029-04-02",
+"n": "Easter Monday"
+},
+{
+"d": "2029-04-25",
+"n": "ANZAC Day"
+},
+{
+"d": "2029-06-11",
+"n": "King's Birthday"
+},
+{
+"d": "2029-08-06",
+"n": "Bank Holiday"
+},
+{
+"d": "2029-10-01",
+"n": "Labor Day"
+},
+{
+"d": "2029-12-25",
+"n": "Christmas Day"
+},
+{
+"d": "2029-12-26",
+"n": "Boxing Day"
+},
+{
+"d": "2030-01-01",
+"n": "New Year's Day"
+},
+{
+"d": "2030-01-28",
+"n": "Australia Day"
+},
+{
+"d": "2030-04-19",
+"n": "Good Friday"
+},
+{
+"d": "2030-04-20",
+"n": "Easter Saturday"
+},
+{
+"d": "2030-04-21",
+"n": "Easter Sunday"
+},
+{
+"d": "2030-04-22",
+"n": "Easter Monday"
+},
+{
+"d": "2030-04-25",
+"n": "ANZAC Day"
+},
+{
+"d": "2030-06-10",
+"n": "King's Birthday"
+},
+{
+"d": "2030-08-05",
+"n": "Bank Holiday"
+},
+{
+"d": "2030-10-07",
+"n": "Labor Day"
+},
+{
+"d": "2030-12-25",
+"n": "Christmas Day"
+},
+{
+"d": "2030-12-26",
+"n": "Boxing Day"
+},
+{
+"d": "2031-01-01",
+"n": "New Year's Day"
+},
+{
+"d": "2031-01-27",
+"n": "Australia Day"
+},
+{
+"d": "2031-04-11",
+"n": "Good Friday"
+},
+{
+"d": "2031-04-12",
+"n": "Easter Saturday"
+},
+{
+"d": "2031-04-13",
+"n": "Easter Sunday"
+},
+{
+"d": "2031-04-14",
+"n": "Easter Monday"
+},
+{
+"d": "2031-04-25",
+"n": "ANZAC Day"
+},
+{
+"d": "2031-06-09",
+"n": "King's Birthday"
+},
+{
+"d": "2031-08-04",
+"n": "Bank Holiday"
+},
+{
+"d": "2031-10-06",
+"n": "Labor Day"
+},
+{
+"d": "2031-12-25",
+"n": "Christmas Day"
+},
+{
+"d": "2031-12-26",
+"n": "Boxing Day"
+},
+{
+"d": "2032-01-01",
+"n": "New Year's Day",
+"e": 1
+},
+{
+"d": "2032-01-26",
+"n": "Australia Day",
+"e": 1
+},
+{
+"d": "2032-03-26",
+"n": "Good Friday",
+"e": 1
+},
+{
+"d": "2032-03-27",
+"n": "Easter Saturday",
+"e": 1
+},
+{
+"d": "2032-03-28",
+"n": "Easter Sunday",
+"e": 1
+},
+{
+"d": "2032-03-29",
+"n": "Easter Monday",
+"e": 1
+},
+{
+"d": "2032-04-25",
+"n": "ANZAC Day",
+"e": 1
+},
+{
+"d": "2032-06-14",
+"n": "King's Birthday",
+"e": 1
+},
+{
+"d": "2032-08-02",
+"n": "Bank Holiday",
+"e": 1
+},
+{
+"d": "2032-10-04",
+"n": "Labor Day",
+"e": 1
+},
+{
+"d": "2032-12-25",
+"n": "Christmas Day",
+"e": 1
+},
+{
+"d": "2032-12-26",
+"n": "Boxing Day",
+"e": 1
+},
+{
+"d": "2032-12-27",
+"n": "Christmas Day (observed)",
+"e": 1
+},
+{
+"d": "2032-12-28",
+"n": "Boxing Day (observed)",
+"e": 1
+},
+{
+"d": "2033-01-01",
+"n": "New Year's Day",
+"e": 1
+},
+{
+"d": "2033-01-03",
+"n": "New Year's Day (observed)",
+"e": 1
+},
+{
+"d": "2033-01-26",
+"n": "Australia Day",
+"e": 1
+},
+{
+"d": "2033-04-15",
+"n": "Good Friday",
+"e": 1
+},
+{
+"d": "2033-04-16",
+"n": "Easter Saturday",
+"e": 1
+},
+{
+"d": "2033-04-17",
+"n": "Easter Sunday",
+"e": 1
+},
+{
+"d": "2033-04-18",
+"n": "Easter Monday",
+"e": 1
+},
+{
+"d": "2033-04-25",
+"n": "ANZAC Day",
+"e": 1
+},
+{
+"d": "2033-06-13",
+"n": "King's Birthday",
+"e": 1
+},
+{
+"d": "2033-08-01",
+"n": "Bank Holiday",
+"e": 1
+},
+{
+"d": "2033-10-03",
+"n": "Labor Day",
+"e": 1
+},
+{
+"d": "2033-12-25",
+"n": "Christmas Day",
+"e": 1
+},
+{
+"d": "2033-12-26",
+"n": "Boxing Day",
+"e": 1
+},
+{
+"d": "2033-12-27",
+"n": "Christmas Day (observed)",
+"e": 1
+},
+{
+"d": "2034-01-01",
+"n": "New Year's Day",
+"e": 1
+},
+{
+"d": "2034-01-02",
+"n": "New Year's Day (observed)",
+"e": 1
+},
+{
+"d": "2034-01-26",
+"n": "Australia Day",
+"e": 1
+},
+{
+"d": "2034-04-07",
+"n": "Good Friday",
+"e": 1
+},
+{
+"d": "2034-04-08",
+"n": "Easter Saturday",
+"e": 1
+},
+{
+"d": "2034-04-09",
+"n": "Easter Sunday",
+"e": 1
+},
+{
+"d": "2034-04-10",
+"n": "Easter Monday",
+"e": 1
+},
+{
+"d": "2034-04-25",
+"n": "ANZAC Day",
+"e": 1
+},
+{
+"d": "2034-06-12",
+"n": "King's Birthday",
+"e": 1
+},
+{
+"d": "2034-08-07",
+"n": "Bank Holiday",
+"e": 1
+},
+{
+"d": "2034-10-02",
+"n": "Labor Day",
+"e": 1
+},
+{
+"d": "2034-12-25",
+"n": "Christmas Day",
+"e": 1
+},
+{
+"d": "2034-12-26",
+"n": "Boxing Day",
+"e": 1
+},
+{
+"d": "2035-01-01",
+"n": "New Year's Day",
+"e": 1
+},
+{
+"d": "2035-01-26",
+"n": "Australia Day",
+"e": 1
+},
+{
+"d": "2035-03-23",
+"n": "Good Friday",
+"e": 1
+},
+{
+"d": "2035-03-24",
+"n": "Easter Saturday",
+"e": 1
+},
+{
+"d": "2035-03-25",
+"n": "Easter Sunday",
+"e": 1
+},
+{
+"d": "2035-03-26",
+"n": "Easter Monday",
+"e": 1
+},
+{
+"d": "2035-04-25",
+"n": "ANZAC Day",
+"e": 1
+},
+{
+"d": "2035-06-11",
+"n": "King's Birthday",
+"e": 1
+},
+{
+"d": "2035-08-06",
+"n": "Bank Holiday",
+"e": 1
+},
+{
+"d": "2035-10-01",
+"n": "Labor Day",
+"e": 1
+},
+{
+"d": "2035-12-25",
+"n": "Christmas Day",
+"e": 1
+},
+{
+"d": "2035-12-26",
+"n": "Boxing Day",
+"e": 1
+}
+]
+}
+]
+}
