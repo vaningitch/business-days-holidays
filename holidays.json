@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-11T12:21Z",
+"generated": "2026-12-11T12:23Z",
 "source": "python-holidays 0.110 + official announcements",
 "firstYear": 2020,
 "lastYear": 2035,
@@ -2783,7 +2783,7 @@
 },
 {
 "id": "UK",
-"name": "United Kingdom (London)",
+"name": "UK (London)",
 "flag": "🇬🇧",
 "detail": "England & Wales bank holidays (GOV.UK)",
 "confirmedThrough": 2031,
@@ -3413,7 +3413,7 @@
 },
 {
 "id": "CN",
-"name": "China (banks / interbank)",
+"name": "China (banks)",
 "flag": "🇨🇳",
 "detail": "State Council holidays; weekend make-up working days (调休) count as business days",
 "confirmedThrough": 2027,
@@ -4861,7 +4861,7 @@
 },
 {
 "id": "CNSE",
-"name": "China (SSE / SZSE)",
+"name": "China (SSE/SZSE)",
 "flag": "🇨🇳",
 "detail": "Shanghai & Shenzhen exchange holidays; weekends always closed",
 "confirmedThrough": 2027,
