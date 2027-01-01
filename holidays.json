@@ -1,8 +1,8 @@
 {
-"generated": "2026-12-11T12:23Z",
-"source": "python-holidays 0.110 + official announcements",
+"generated": "2027-01-01T07:53Z",
+"source": "python-holidays 0.111 + official announcements",
 "firstYear": 2020,
-"lastYear": 2035,
+"lastYear": 2036,
 "markets": [
 {
 "id": "HK",
@@ -1353,6 +1353,91 @@
 "d": "2035-12-26",
 "n": "The first weekday after Christmas Day",
 "e": 1
+},
+{
+"d": "2036-01-01",
+"n": "The first day of January",
+"e": 1
+},
+{
+"d": "2036-01-28",
+"n": "Lunar New Year's Day",
+"e": 1
+},
+{
+"d": "2036-01-29",
+"n": "The second day of Lunar New Year",
+"e": 1
+},
+{
+"d": "2036-01-30",
+"n": "The third day of Lunar New Year",
+"e": 1
+},
+{
+"d": "2036-04-04",
+"n": "Ching Ming Festival",
+"e": 1
+},
+{
+"d": "2036-04-11",
+"n": "Good Friday",
+"e": 1
+},
+{
+"d": "2036-04-12",
+"n": "The day following Good Friday",
+"e": 1
+},
+{
+"d": "2036-04-14",
+"n": "Easter Monday",
+"e": 1
+},
+{
+"d": "2036-05-01",
+"n": "Labour Day",
+"e": 1
+},
+{
+"d": "2036-05-03",
+"n": "The Birthday of the Buddha",
+"e": 1
+},
+{
+"d": "2036-05-30",
+"n": "Tuen Ng Festival",
+"e": 1
+},
+{
+"d": "2036-07-01",
+"n": "Hong Kong Special Administrative Region Establishment Day",
+"e": 1
+},
+{
+"d": "2036-10-01",
+"n": "National Day",
+"e": 1
+},
+{
+"d": "2036-10-06",
+"n": "The second day following the Chinese Mid-Autumn Festival",
+"e": 1
+},
+{
+"d": "2036-10-27",
+"n": "Chung Yeung Festival",
+"e": 1
+},
+{
+"d": "2036-12-25",
+"n": "Christmas Day",
+"e": 1
+},
+{
+"d": "2036-12-26",
+"n": "The first weekday after Christmas Day",
+"e": 1
 }
 ]
 },
@@ -1361,7 +1446,7 @@
 "name": "New York",
 "flag": "🇺🇸",
 "detail": "US Federal Reserve bank holidays (New York banking days)",
-"confirmedThrough": 2031,
+"confirmedThrough": 2032,
 "holidays": [
 {
 "d": "2020-01-01",
@@ -1889,58 +1974,47 @@
 },
 {
 "d": "2032-01-01",
-"n": "New Year's Day",
-"e": 1
+"n": "New Year's Day"
 },
 {
 "d": "2032-01-19",
-"n": "Birthday of Martin Luther King, Jr.",
-"e": 1
+"n": "Birthday of Martin Luther King, Jr."
 },
 {
 "d": "2032-02-16",
-"n": "Washington's Birthday",
-"e": 1
+"n": "Washington's Birthday"
 },
 {
 "d": "2032-05-31",
-"n": "Memorial Day",
-"e": 1
+"n": "Memorial Day"
 },
 {
 "d": "2032-06-19",
-"n": "Juneteenth National Independence Day",
-"e": 1
+"n": "Juneteenth National Independence Day"
 },
 {
 "d": "2032-07-05",
-"n": "Independence Day (observed)",
-"e": 1
+"n": "Independence Day (observed)"
 },
 {
 "d": "2032-09-06",
-"n": "Labor Day",
-"e": 1
+"n": "Labor Day"
 },
 {
 "d": "2032-10-11",
-"n": "Columbus Day",
-"e": 1
+"n": "Columbus Day"
 },
 {
 "d": "2032-11-11",
-"n": "Veterans Day",
-"e": 1
+"n": "Veterans Day"
 },
 {
 "d": "2032-11-25",
-"n": "Thanksgiving Day",
-"e": 1
+"n": "Thanksgiving Day"
 },
 {
 "d": "2032-12-25",
-"n": "Christmas Day",
-"e": 1
+"n": "Christmas Day"
 },
 {
 "d": "2033-01-01",
@@ -2106,6 +2180,61 @@
 "d": "2035-12-25",
 "n": "Christmas Day",
 "e": 1
+},
+{
+"d": "2036-01-01",
+"n": "New Year's Day",
+"e": 1
+},
+{
+"d": "2036-01-21",
+"n": "Birthday of Martin Luther King, Jr.",
+"e": 1
+},
+{
+"d": "2036-02-18",
+"n": "Washington's Birthday",
+"e": 1
+},
+{
+"d": "2036-05-26",
+"n": "Memorial Day",
+"e": 1
+},
+{
+"d": "2036-06-19",
+"n": "Juneteenth National Independence Day",
+"e": 1
+},
+{
+"d": "2036-07-04",
+"n": "Independence Day",
+"e": 1
+},
+{
+"d": "2036-09-01",
+"n": "Labor Day",
+"e": 1
+},
+{
+"d": "2036-10-13",
+"n": "Columbus Day",
+"e": 1
+},
+{
+"d": "2036-11-11",
+"n": "Veterans Day",
+"e": 1
+},
+{
+"d": "2036-11-27",
+"n": "Thanksgiving Day",
+"e": 1
+},
+{
+"d": "2036-12-25",
+"n": "Christmas Day",
+"e": 1
 }
 ]
 },
@@ -2114,7 +2243,7 @@
 "name": "New York (NYSE)",
 "flag": "🇺🇸",
 "detail": "New York Stock Exchange trading holidays",
-"confirmedThrough": 2031,
+"confirmedThrough": 2032,
 "holidays": [
 {
 "d": "2020-01-01",
@@ -2586,53 +2715,43 @@
 },
 {
 "d": "2032-01-01",
-"n": "New Year's Day",
-"e": 1
+"n": "New Year's Day"
 },
 {
 "d": "2032-01-19",
-"n": "Martin Luther King Jr. Day",
-"e": 1
+"n": "Martin Luther King Jr. Day"
 },
 {
 "d": "2032-02-16",
-"n": "Washington's Birthday",
-"e": 1
+"n": "Washington's Birthday"
 },
 {
 "d": "2032-03-26",
-"n": "Good Friday",
-"e": 1
+"n": "Good Friday"
 },
 {
 "d": "2032-05-31",
-"n": "Memorial Day",
-"e": 1
+"n": "Memorial Day"
 },
 {
 "d": "2032-06-18",
-"n": "Juneteenth National Independence Day (observed)",
-"e": 1
+"n": "Juneteenth National Independence Day (observed)"
 },
 {
 "d": "2032-07-05",
-"n": "Independence Day (observed)",
-"e": 1
+"n": "Independence Day (observed)"
 },
 {
 "d": "2032-09-06",
-"n": "Labor Day",
-"e": 1
+"n": "Labor Day"
 },
 {
 "d": "2032-11-25",
-"n": "Thanksgiving Day",
-"e": 1
+"n": "Thanksgiving Day"
 },
 {
 "d": "2032-12-24",
-"n": "Christmas Day (observed)",
-"e": 1
+"n": "Christmas Day (observed)"
 },
 {
 "d": "2033-01-17",
@@ -2778,6 +2897,56 @@
 "d": "2035-12-25",
 "n": "Christmas Day",
 "e": 1
+},
+{
+"d": "2036-01-01",
+"n": "New Year's Day",
+"e": 1
+},
+{
+"d": "2036-01-21",
+"n": "Martin Luther King Jr. Day",
+"e": 1
+},
+{
+"d": "2036-02-18",
+"n": "Washington's Birthday",
+"e": 1
+},
+{
+"d": "2036-04-11",
+"n": "Good Friday",
+"e": 1
+},
+{
+"d": "2036-05-26",
+"n": "Memorial Day",
+"e": 1
+},
+{
+"d": "2036-06-19",
+"n": "Juneteenth National Independence Day",
+"e": 1
+},
+{
+"d": "2036-07-04",
+"n": "Independence Day",
+"e": 1
+},
+{
+"d": "2036-09-01",
+"n": "Labor Day",
+"e": 1
+},
+{
+"d": "2036-11-27",
+"n": "Thanksgiving Day",
+"e": 1
+},
+{
+"d": "2036-12-25",
+"n": "Christmas Day",
+"e": 1
 }
 ]
 },
@@ -2786,7 +2955,7 @@
 "name": "UK (London)",
 "flag": "🇬🇧",
 "detail": "England & Wales bank holidays (GOV.UK)",
-"confirmedThrough": 2031,
+"confirmedThrough": 2032,
 "holidays": [
 {
 "d": "2020-01-01",
@@ -3226,53 +3395,43 @@
 },
 {
 "d": "2032-01-01",
-"n": "New Year's Day",
-"e": 1
+"n": "New Year's Day"
 },
 {
 "d": "2032-03-26",
-"n": "Good Friday",
-"e": 1
+"n": "Good Friday"
 },
 {
 "d": "2032-03-29",
-"n": "Easter Monday",
-"e": 1
+"n": "Easter Monday"
 },
 {
 "d": "2032-05-03",
-"n": "May Day",
-"e": 1
+"n": "May Day"
 },
 {
 "d": "2032-05-31",
-"n": "Spring Bank Holiday",
-"e": 1
+"n": "Spring Bank Holiday"
 },
 {
 "d": "2032-08-30",
-"n": "Late Summer Bank Holiday",
-"e": 1
+"n": "Late Summer Bank Holiday"
 },
 {
 "d": "2032-12-25",
-"n": "Christmas Day",
-"e": 1
+"n": "Christmas Day"
 },
 {
 "d": "2032-12-26",
-"n": "Boxing Day",
-"e": 1
+"n": "Boxing Day"
 },
 {
 "d": "2032-12-27",
-"n": "Christmas Day (observed)",
-"e": 1
+"n": "Christmas Day (observed)"
 },
 {
 "d": "2032-12-28",
-"n": "Boxing Day (observed)",
-"e": 1
+"n": "Boxing Day (observed)"
 },
 {
 "d": "2033-01-01",
@@ -3406,6 +3565,46 @@
 },
 {
 "d": "2035-12-26",
+"n": "Boxing Day",
+"e": 1
+},
+{
+"d": "2036-01-01",
+"n": "New Year's Day",
+"e": 1
+},
+{
+"d": "2036-04-11",
+"n": "Good Friday",
+"e": 1
+},
+{
+"d": "2036-04-14",
+"n": "Easter Monday",
+"e": 1
+},
+{
+"d": "2036-05-05",
+"n": "May Day",
+"e": 1
+},
+{
+"d": "2036-05-26",
+"n": "Spring Bank Holiday",
+"e": 1
+},
+{
+"d": "2036-08-25",
+"n": "Late Summer Bank Holiday",
+"e": 1
+},
+{
+"d": "2036-12-25",
+"n": "Christmas Day",
+"e": 1
+},
+{
+"d": "2036-12-26",
 "n": "Boxing Day",
 "e": 1
 }
@@ -4802,6 +5001,81 @@
 {
 "d": "2035-10-03",
 "n": "National Day",
+"e": 1
+},
+{
+"d": "2036-01-01",
+"n": "New Year's Day",
+"e": 1
+},
+{
+"d": "2036-01-27",
+"n": "Chinese New Year's Eve",
+"e": 1
+},
+{
+"d": "2036-01-28",
+"n": "Chinese New Year (Spring Festival)",
+"e": 1
+},
+{
+"d": "2036-01-29",
+"n": "Chinese New Year (Spring Festival)",
+"e": 1
+},
+{
+"d": "2036-01-30",
+"n": "Chinese New Year (Spring Festival)",
+"e": 1
+},
+{
+"d": "2036-01-31",
+"n": "Chinese New Year's Eve (observed)",
+"e": 1
+},
+{
+"d": "2036-04-04",
+"n": "Tomb-Sweeping Day",
+"e": 1
+},
+{
+"d": "2036-05-01",
+"n": "Labor Day",
+"e": 1
+},
+{
+"d": "2036-05-02",
+"n": "Labor Day",
+"e": 1
+},
+{
+"d": "2036-05-30",
+"n": "Dragon Boat Festival",
+"e": 1
+},
+{
+"d": "2036-10-01",
+"n": "National Day",
+"e": 1
+},
+{
+"d": "2036-10-02",
+"n": "National Day",
+"e": 1
+},
+{
+"d": "2036-10-03",
+"n": "National Day",
+"e": 1
+},
+{
+"d": "2036-10-04",
+"n": "Mid-Autumn Festival",
+"e": 1
+},
+{
+"d": "2036-10-06",
+"n": "Mid-Autumn Festival (observed)",
 "e": 1
 }
 ],
@@ -6251,6 +6525,81 @@
 "d": "2035-10-03",
 "n": "National Day",
 "e": 1
+},
+{
+"d": "2036-01-01",
+"n": "New Year's Day",
+"e": 1
+},
+{
+"d": "2036-01-27",
+"n": "Chinese New Year's Eve",
+"e": 1
+},
+{
+"d": "2036-01-28",
+"n": "Chinese New Year (Spring Festival)",
+"e": 1
+},
+{
+"d": "2036-01-29",
+"n": "Chinese New Year (Spring Festival)",
+"e": 1
+},
+{
+"d": "2036-01-30",
+"n": "Chinese New Year (Spring Festival)",
+"e": 1
+},
+{
+"d": "2036-01-31",
+"n": "Chinese New Year's Eve (observed)",
+"e": 1
+},
+{
+"d": "2036-04-04",
+"n": "Tomb-Sweeping Day",
+"e": 1
+},
+{
+"d": "2036-05-01",
+"n": "Labor Day",
+"e": 1
+},
+{
+"d": "2036-05-02",
+"n": "Labor Day",
+"e": 1
+},
+{
+"d": "2036-05-30",
+"n": "Dragon Boat Festival",
+"e": 1
+},
+{
+"d": "2036-10-01",
+"n": "National Day",
+"e": 1
+},
+{
+"d": "2036-10-02",
+"n": "National Day",
+"e": 1
+},
+{
+"d": "2036-10-03",
+"n": "National Day",
+"e": 1
+},
+{
+"d": "2036-10-04",
+"n": "Mid-Autumn Festival",
+"e": 1
+},
+{
+"d": "2036-10-06",
+"n": "Mid-Autumn Festival (observed)",
+"e": 1
 }
 ]
 },
@@ -7167,6 +7516,61 @@
 },
 {
 "d": "2035-12-25",
+"n": "Christmas Day",
+"e": 1
+},
+{
+"d": "2036-01-01",
+"n": "New Year's Day",
+"e": 1
+},
+{
+"d": "2036-01-28",
+"n": "Chinese New Year",
+"e": 1
+},
+{
+"d": "2036-01-29",
+"n": "Chinese New Year",
+"e": 1
+},
+{
+"d": "2036-02-08",
+"n": "Eid al-Adha",
+"e": 1
+},
+{
+"d": "2036-04-11",
+"n": "Good Friday",
+"e": 1
+},
+{
+"d": "2036-05-01",
+"n": "Labor Day",
+"e": 1
+},
+{
+"d": "2036-05-10",
+"n": "Vesak Day",
+"e": 1
+},
+{
+"d": "2036-08-09",
+"n": "National Day",
+"e": 1
+},
+{
+"d": "2036-11-17",
+"n": "Diwali",
+"e": 1
+},
+{
+"d": "2036-11-19",
+"n": "Eid al-Fitr",
+"e": 1
+},
+{
+"d": "2036-12-25",
 "n": "Christmas Day",
 "e": 1
 }
@@ -8555,6 +8959,96 @@
 },
 {
 "d": "2035-12-31",
+"n": "New Year's Eve",
+"e": 1
+},
+{
+"d": "2036-01-01",
+"n": "New Year's Day",
+"e": 1
+},
+{
+"d": "2036-01-28",
+"n": "Chinese New Year",
+"e": 1
+},
+{
+"d": "2036-02-07",
+"n": "Eid al-Adha",
+"e": 1
+},
+{
+"d": "2036-04-09",
+"n": "Day of Valor",
+"e": 1
+},
+{
+"d": "2036-04-10",
+"n": "Maundy Thursday",
+"e": 1
+},
+{
+"d": "2036-04-11",
+"n": "Good Friday",
+"e": 1
+},
+{
+"d": "2036-04-12",
+"n": "Black Saturday",
+"e": 1
+},
+{
+"d": "2036-05-01",
+"n": "Labor Day",
+"e": 1
+},
+{
+"d": "2036-06-12",
+"n": "Independence Day",
+"e": 1
+},
+{
+"d": "2036-08-21",
+"n": "Ninoy Aquino Day",
+"e": 1
+},
+{
+"d": "2036-08-25",
+"n": "National Heroes Day",
+"e": 1
+},
+{
+"d": "2036-11-01",
+"n": "All Saints' Day",
+"e": 1
+},
+{
+"d": "2036-11-19",
+"n": "Eid al-Fitr",
+"e": 1
+},
+{
+"d": "2036-11-30",
+"n": "Bonifacio Day",
+"e": 1
+},
+{
+"d": "2036-12-08",
+"n": "Immaculate Conception",
+"e": 1
+},
+{
+"d": "2036-12-25",
+"n": "Christmas Day",
+"e": 1
+},
+{
+"d": "2036-12-30",
+"n": "Rizal Day",
+"e": 1
+},
+{
+"d": "2036-12-31",
 "n": "New Year's Eve",
 "e": 1
 }
@@ -10023,6 +10517,91 @@
 "d": "2035-12-25",
 "n": "Christmas Day",
 "e": 1
+},
+{
+"d": "2036-01-01",
+"n": "New Year's Day",
+"e": 1
+},
+{
+"d": "2036-01-28",
+"n": "Lunar New Year",
+"e": 1
+},
+{
+"d": "2036-02-08",
+"n": "Eid al-Adha",
+"e": 1
+},
+{
+"d": "2036-02-29",
+"n": "Islamic New Year",
+"e": 1
+},
+{
+"d": "2036-03-28",
+"n": "Day of Silence",
+"e": 1
+},
+{
+"d": "2036-04-11",
+"n": "Good Friday",
+"e": 1
+},
+{
+"d": "2036-04-13",
+"n": "Easter Sunday",
+"e": 1
+},
+{
+"d": "2036-05-01",
+"n": "International Labor Day",
+"e": 1
+},
+{
+"d": "2036-05-09",
+"n": "Prophet's Birthday",
+"e": 1
+},
+{
+"d": "2036-05-10",
+"n": "Vesak Day",
+"e": 1
+},
+{
+"d": "2036-05-22",
+"n": "Ascension Day",
+"e": 1
+},
+{
+"d": "2036-06-01",
+"n": "Pancasila Day",
+"e": 1
+},
+{
+"d": "2036-08-17",
+"n": "Independence Day",
+"e": 1
+},
+{
+"d": "2036-09-18",
+"n": "Isra' and Mi'raj",
+"e": 1
+},
+{
+"d": "2036-11-19",
+"n": "Eid al-Fitr",
+"e": 1
+},
+{
+"d": "2036-11-20",
+"n": "Eid al-Fitr Second Day",
+"e": 1
+},
+{
+"d": "2036-12-25",
+"n": "Christmas Day",
+"e": 1
 }
 ]
 },
@@ -10376,6 +10955,10 @@
 {
 "d": "2026-01-01",
 "n": "New Year's Day"
+},
+{
+"d": "2026-01-02",
+"n": "Day off (substituted from 01/10/2026)"
 },
 {
 "d": "2026-02-16",
@@ -11150,6 +11733,81 @@
 {
 "d": "2035-11-26",
 "n": "Vietnam Cultural Day (observed)",
+"e": 1
+},
+{
+"d": "2036-01-01",
+"n": "New Year's Day",
+"e": 1
+},
+{
+"d": "2036-01-27",
+"n": "Lunar New Year's Eve",
+"e": 1
+},
+{
+"d": "2036-01-28",
+"n": "Lunar New Year",
+"e": 1
+},
+{
+"d": "2036-01-29",
+"n": "Second Day of Lunar New Year",
+"e": 1
+},
+{
+"d": "2036-01-30",
+"n": "Third Day of Lunar New Year",
+"e": 1
+},
+{
+"d": "2036-01-31",
+"n": "Fourth Day of Lunar New Year",
+"e": 1
+},
+{
+"d": "2036-02-01",
+"n": "Fifth Day of Lunar New Year",
+"e": 1
+},
+{
+"d": "2036-04-06",
+"n": "Hung Kings' Commemoration Day",
+"e": 1
+},
+{
+"d": "2036-04-07",
+"n": "Hung Kings' Commemoration Day (observed)",
+"e": 1
+},
+{
+"d": "2036-04-30",
+"n": "Liberation Day/Reunification Day",
+"e": 1
+},
+{
+"d": "2036-05-01",
+"n": "International Labor Day",
+"e": 1
+},
+{
+"d": "2036-07-27",
+"n": "Fatherland Gratitude Day (War Invalids and Martyrs Day)",
+"e": 1
+},
+{
+"d": "2036-09-01",
+"n": "National Day",
+"e": 1
+},
+{
+"d": "2036-09-02",
+"n": "National Day",
+"e": 1
+},
+{
+"d": "2036-11-24",
+"n": "Vietnam Cultural Day",
 "e": 1
 }
 ]
@@ -12641,6 +13299,101 @@
 "d": "2035-12-25",
 "n": "Christmas Day",
 "e": 1
+},
+{
+"d": "2036-01-01",
+"n": "New Year's Day",
+"e": 1
+},
+{
+"d": "2036-01-28",
+"n": "Chinese New Year",
+"e": 1
+},
+{
+"d": "2036-01-29",
+"n": "Chinese New Year (Second Day)",
+"e": 1
+},
+{
+"d": "2036-02-01",
+"n": "Federal Territory Day",
+"e": 1
+},
+{
+"d": "2036-02-08",
+"n": "Eid al-Adha",
+"e": 1
+},
+{
+"d": "2036-02-11",
+"n": "Thaipusam",
+"e": 1
+},
+{
+"d": "2036-02-29",
+"n": "Islamic New Year",
+"e": 1
+},
+{
+"d": "2036-05-01",
+"n": "Labor Day",
+"e": 1
+},
+{
+"d": "2036-05-09",
+"n": "Prophet Muhammad's Birthday",
+"e": 1
+},
+{
+"d": "2036-05-10",
+"n": "Vesak Day",
+"e": 1
+},
+{
+"d": "2036-06-02",
+"n": "Birthday of HM Yang di-Pertuan Agong",
+"e": 1
+},
+{
+"d": "2036-08-31",
+"n": "National Day",
+"e": 1
+},
+{
+"d": "2036-09-01",
+"n": "National Day (observed)",
+"e": 1
+},
+{
+"d": "2036-09-16",
+"n": "Malaysia Day",
+"e": 1
+},
+{
+"d": "2036-11-06",
+"n": "Nuzul Al-Quran Day",
+"e": 1
+},
+{
+"d": "2036-11-17",
+"n": "Diwali",
+"e": 1
+},
+{
+"d": "2036-11-19",
+"n": "Eid al-Fitr",
+"e": 1
+},
+{
+"d": "2036-11-20",
+"n": "Eid al-Fitr (Second Day)",
+"e": 1
+},
+{
+"d": "2036-12-25",
+"n": "Christmas Day",
+"e": 1
 }
 ]
 },
@@ -13372,6 +14125,10 @@
 "n": "Constitution Day"
 },
 {
+"d": "2026-12-16",
+"n": "HM Queen Sirikit The Queen Mother's Royal Cremation Ceremony"
+},
+{
 "d": "2026-12-31",
 "n": "New Year's Eve"
 },
@@ -13441,7 +14198,7 @@
 },
 {
 "d": "2027-08-12",
-"n": "HM Queen Sirikit The Queen Mother's Birthday; National Mother's Day"
+"n": "HM Queen Sirikit The Queen Mother's Birthday Anniversary; National Mother's Day"
 },
 {
 "d": "2027-10-13",
@@ -13553,12 +14310,12 @@
 },
 {
 "d": "2028-08-12",
-"n": "HM Queen Sirikit The Queen Mother's Birthday; National Mother's Day",
+"n": "HM Queen Sirikit The Queen Mother's Birthday Anniversary; National Mother's Day",
 "e": 1
 },
 {
 "d": "2028-08-14",
-"n": "HM Queen Sirikit The Queen Mother's Birthday (in lieu); National Mother's Day (in lieu)",
+"n": "HM Queen Sirikit The Queen Mother's Birthday Anniversary (in lieu); National Mother's Day (in lieu)",
 "e": 1
 },
 {
@@ -13683,12 +14440,12 @@
 },
 {
 "d": "2029-08-12",
-"n": "HM Queen Sirikit The Queen Mother's Birthday; National Mother's Day",
+"n": "HM Queen Sirikit The Queen Mother's Birthday Anniversary; National Mother's Day",
 "e": 1
 },
 {
 "d": "2029-08-13",
-"n": "HM Queen Sirikit The Queen Mother's Birthday (in lieu); National Mother's Day (in lieu)",
+"n": "HM Queen Sirikit The Queen Mother's Birthday Anniversary (in lieu); National Mother's Day (in lieu)",
 "e": 1
 },
 {
@@ -13818,7 +14575,7 @@
 },
 {
 "d": "2030-08-12",
-"n": "HM Queen Sirikit The Queen Mother's Birthday; National Mother's Day",
+"n": "HM Queen Sirikit The Queen Mother's Birthday Anniversary; National Mother's Day",
 "e": 1
 },
 {
@@ -13938,7 +14695,7 @@
 },
 {
 "d": "2031-08-12",
-"n": "HM Queen Sirikit The Queen Mother's Birthday; National Mother's Day",
+"n": "HM Queen Sirikit The Queen Mother's Birthday Anniversary; National Mother's Day",
 "e": 1
 },
 {
@@ -14043,7 +14800,7 @@
 },
 {
 "d": "2032-08-12",
-"n": "HM Queen Sirikit The Queen Mother's Birthday; National Mother's Day",
+"n": "HM Queen Sirikit The Queen Mother's Birthday Anniversary; National Mother's Day",
 "e": 1
 },
 {
@@ -14158,7 +14915,7 @@
 },
 {
 "d": "2033-08-12",
-"n": "HM Queen Sirikit The Queen Mother's Birthday; National Mother's Day",
+"n": "HM Queen Sirikit The Queen Mother's Birthday Anniversary; National Mother's Day",
 "e": 1
 },
 {
@@ -14293,12 +15050,12 @@
 },
 {
 "d": "2034-08-12",
-"n": "HM Queen Sirikit The Queen Mother's Birthday; National Mother's Day",
+"n": "HM Queen Sirikit The Queen Mother's Birthday Anniversary; National Mother's Day",
 "e": 1
 },
 {
 "d": "2034-08-14",
-"n": "HM Queen Sirikit The Queen Mother's Birthday (in lieu); National Mother's Day (in lieu)",
+"n": "HM Queen Sirikit The Queen Mother's Birthday Anniversary (in lieu); National Mother's Day (in lieu)",
 "e": 1
 },
 {
@@ -14418,12 +15175,12 @@
 },
 {
 "d": "2035-08-12",
-"n": "HM Queen Sirikit The Queen Mother's Birthday; National Mother's Day",
+"n": "HM Queen Sirikit The Queen Mother's Birthday Anniversary; National Mother's Day",
 "e": 1
 },
 {
 "d": "2035-08-13",
-"n": "HM Queen Sirikit The Queen Mother's Birthday (in lieu); National Mother's Day (in lieu)",
+"n": "HM Queen Sirikit The Queen Mother's Birthday Anniversary (in lieu); National Mother's Day (in lieu)",
 "e": 1
 },
 {
@@ -14455,6 +15212,121 @@
 "d": "2035-12-31",
 "n": "New Year's Eve",
 "e": 1
+},
+{
+"d": "2036-01-01",
+"n": "New Year's Day",
+"e": 1
+},
+{
+"d": "2036-01-12",
+"n": "National Children's Day",
+"e": 1
+},
+{
+"d": "2036-02-12",
+"n": "Makha Bucha",
+"e": 1
+},
+{
+"d": "2036-04-06",
+"n": "Chakri Memorial Day",
+"e": 1
+},
+{
+"d": "2036-04-07",
+"n": "Chakri Memorial Day (in lieu)",
+"e": 1
+},
+{
+"d": "2036-04-13",
+"n": "Songkran Festival",
+"e": 1
+},
+{
+"d": "2036-04-14",
+"n": "Songkran Festival",
+"e": 1
+},
+{
+"d": "2036-04-15",
+"n": "Songkran Festival",
+"e": 1
+},
+{
+"d": "2036-04-16",
+"n": "Songkran Festival (in lieu)",
+"e": 1
+},
+{
+"d": "2036-05-01",
+"n": "National Labor Day",
+"e": 1
+},
+{
+"d": "2036-05-04",
+"n": "Coronation Day",
+"e": 1
+},
+{
+"d": "2036-05-05",
+"n": "Coronation Day (in lieu)",
+"e": 1
+},
+{
+"d": "2036-05-10",
+"n": "Visakha Bucha",
+"e": 1
+},
+{
+"d": "2036-05-12",
+"n": "Visakha Bucha (in lieu)",
+"e": 1
+},
+{
+"d": "2036-06-03",
+"n": "HM Queen Suthida's Birthday",
+"e": 1
+},
+{
+"d": "2036-07-08",
+"n": "Asarnha Bucha",
+"e": 1
+},
+{
+"d": "2036-07-28",
+"n": "HM King Maha Vajiralongkorn's Birthday",
+"e": 1
+},
+{
+"d": "2036-08-12",
+"n": "HM Queen Sirikit The Queen Mother's Birthday Anniversary; National Mother's Day",
+"e": 1
+},
+{
+"d": "2036-10-13",
+"n": "HM King Bhumibol Adulyadej Memorial Day",
+"e": 1
+},
+{
+"d": "2036-10-23",
+"n": "HM King Chulalongkorn Memorial Day",
+"e": 1
+},
+{
+"d": "2036-12-05",
+"n": "HM King Bhumibol Adulyadej the Great's Birthday; National Day; National Father's Day",
+"e": 1
+},
+{
+"d": "2036-12-10",
+"n": "Constitution Day",
+"e": 1
+},
+{
+"d": "2036-12-31",
+"n": "New Year's Eve",
+"e": 1
 }
 ]
 },
@@ -14463,7 +15335,7 @@
 "name": "Australia (Sydney)",
 "flag": "🇦🇺",
 "detail": "New South Wales public holidays + NSW Bank Holiday",
-"confirmedThrough": 2031,
+"confirmedThrough": 2032,
 "holidays": [
 {
 "d": "2020-01-01",
@@ -15095,73 +15967,59 @@
 },
 {
 "d": "2032-01-01",
-"n": "New Year's Day",
-"e": 1
+"n": "New Year's Day"
 },
 {
 "d": "2032-01-26",
-"n": "Australia Day",
-"e": 1
+"n": "Australia Day"
 },
 {
 "d": "2032-03-26",
-"n": "Good Friday",
-"e": 1
+"n": "Good Friday"
 },
 {
 "d": "2032-03-27",
-"n": "Easter Saturday",
-"e": 1
+"n": "Easter Saturday"
 },
 {
 "d": "2032-03-28",
-"n": "Easter Sunday",
-"e": 1
+"n": "Easter Sunday"
 },
 {
 "d": "2032-03-29",
-"n": "Easter Monday",
-"e": 1
+"n": "Easter Monday"
 },
 {
 "d": "2032-04-25",
-"n": "ANZAC Day",
-"e": 1
+"n": "ANZAC Day"
 },
 {
 "d": "2032-06-14",
-"n": "King's Birthday",
-"e": 1
+"n": "King's Birthday"
 },
 {
 "d": "2032-08-02",
-"n": "Bank Holiday",
-"e": 1
+"n": "Bank Holiday"
 },
 {
 "d": "2032-10-04",
-"n": "Labor Day",
-"e": 1
+"n": "Labor Day"
 },
 {
 "d": "2032-12-25",
-"n": "Christmas Day",
-"e": 1
+"n": "Christmas Day"
 },
 {
 "d": "2032-12-26",
-"n": "Boxing Day",
-"e": 1
+"n": "Boxing Day"
 },
 {
 "d": "2032-12-27",
-"n": "Christmas Day (observed)",
-"e": 1
+"n": "Christmas Day (observed)"
 },
 {
 "d": "2032-12-28",
-"n": "Boxing Day (observed)",
-"e": 1
+"n": "Boxing Day (observed)"
 },
 {
 "d": "2033-01-01",
@@ -15355,6 +16213,66 @@
 },
 {
 "d": "2035-12-26",
+"n": "Boxing Day",
+"e": 1
+},
+{
+"d": "2036-01-01",
+"n": "New Year's Day",
+"e": 1
+},
+{
+"d": "2036-01-28",
+"n": "Australia Day",
+"e": 1
+},
+{
+"d": "2036-04-11",
+"n": "Good Friday",
+"e": 1
+},
+{
+"d": "2036-04-12",
+"n": "Easter Saturday",
+"e": 1
+},
+{
+"d": "2036-04-13",
+"n": "Easter Sunday",
+"e": 1
+},
+{
+"d": "2036-04-14",
+"n": "Easter Monday",
+"e": 1
+},
+{
+"d": "2036-04-25",
+"n": "ANZAC Day",
+"e": 1
+},
+{
+"d": "2036-06-09",
+"n": "King's Birthday",
+"e": 1
+},
+{
+"d": "2036-08-04",
+"n": "Bank Holiday",
+"e": 1
+},
+{
+"d": "2036-10-06",
+"n": "Labor Day",
+"e": 1
+},
+{
+"d": "2036-12-25",
+"n": "Christmas Day",
+"e": 1
+},
+{
+"d": "2036-12-26",
 "n": "Boxing Day",
 "e": 1
 }
